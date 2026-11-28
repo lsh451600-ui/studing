@@ -1,5 +1,5 @@
 export const snapshot = {
-  "updated_at": "2026-11-28T06:44:50.131013+00:00",
+  "updated_at": "2026-11-28T19:39:06.558227+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
     {
@@ -15,6 +15,13 @@ export const snapshot = {
       "source": "한국공공정책신문",
       "published_at": "2026-11-28T01:38:34+00:00",
       "original_url": "https://knpp.co.kr/news/603602"
+    },
+    {
+      "title": "‘팬덤’이 ‘관광 수요’로…애니·외식·관광 경계 허무는 日문화산업",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0ySmx2bTlIZENBZWVDdmxxNjhUSEFuaDhpbDlSV1BES3ZBbW50VzU3bUlVeFRnaDVqNzRiOHBYUy15ajFsQjhMNDdnVEV5VXVvcllQQWZZZmVNekpGNFhaRlZKQkVhNVlGSml2cg?oc=5",
+      "source": "www.sideview.co.kr",
+      "published_at": "2026-11-27T03:58:52+00:00",
+      "original_url": "https://www.sideview.co.kr/news/articleView.html?idxno=20802"
     },
     {
       "title": "CJ프레시웨이, 외식사업자 초청 '고메 인사이트 투어'…성장 노하우 공유",
@@ -36,13 +43,6 @@ export const snapshot = {
       "source": "핀포인트뉴스",
       "published_at": "2026-11-26T04:18:59+00:00",
       "original_url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=508361"
-    },
-    {
-      "title": "\"물가 상승에 가계 부담..가장 먼저 줄인 건 외식\"",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BYmpqVGtCa09Ec1V3Z2JfaGEtT09LV08xWDEyUnRYRmZMLUdlbVQtS0NRa2VfTlNZS2prbF8zWFhhaFFsZTBtYQ?oc=5",
-      "source": "브레이크뉴스",
-      "published_at": "2026-11-26T01:41:00+00:00",
-      "original_url": "https://www.breaknews.com/1254186"
     }
   ],
   "history": [
@@ -995,7 +995,12 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BYmpqVGtCa09Ec1V3Z2JfaGEtT09LV08xWDEyUnRYRmZMLUdlbVQtS0NRa2VfTlNZS2prbF8zWFhhaFFsZTBtYQ?oc=5",
       "title": "\"물가 상승에 가계 부담..가장 먼저 줄인 건 외식\"",
       "published_at": "2026-11-26T01:41:00+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0ySmx2bTlIZENBZWVDdmxxNjhUSEFuaDhpbDlSV1BES3ZBbW50VzU3bUlVeFRnaDVqNzRiOHBYUy15ajFsQjhMNDdnVEV5VXVvcllQQWZZZmVNekpGNFhaRlZKQkVhNVlGSml2cg?oc=5",
+      "title": "‘팬덤’이 ‘관광 수요’로…애니·외식·관광 경계 허무는 日문화산업",
+      "published_at": "2026-11-27T03:58:52+00:00"
     }
   ],
-  "new_articles": 0
+  "new_articles": 1
 };
