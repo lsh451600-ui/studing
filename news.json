@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-11-29T20:01:56.195947+00:00",
+  "updated_at": "2026-11-30T06:46:12.575102+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
+    {
+      "title": "KFC \"외식업계, 영화·캐릭터 IP로 고객 발길 잡는다...팬덤 소비 공략\"",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10M0c3Mi1vVTkzUVotRWZtOHB1VHhDUjdUaWpzVVhsSzc4VjlBYXYyWXRyYkNGZ09NVmkyYmFYN1JOYVBZSmN1bnJRbHBuRXh1WlVvR2N6ZC11eFQ5U2tIQXRXUTF6bV92ZkNCYlpHbHNMY2s?oc=5",
+      "source": "핀포인트뉴스",
+      "published_at": "2026-11-29T23:34:37+00:00",
+      "original_url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509416"
+    },
     {
       "title": "수능 끝나자 3만명 '우르르'…수험생들 푹 빠진 외식 메뉴 [권용훈의 트렌드워치]",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HM0l5YlZyUlh6b0hQWF90dnZRSDM1NjdLaEoyMUw3enZyNDh6d2Rzc3hrRXBIbmtkbXF4YWdBakRLUzFlV09JaEtINjhrREdMRVlWaHc0YUhkZw?oc=5",
@@ -36,13 +43,6 @@
       "source": "https://www.trend-korea.co.kr/",
       "published_at": "2026-11-26T08:09:02+00:00",
       "original_url": "https://www.trend-korea.co.kr/news/articleView.html?idxno=2447"
-    },
-    {
-      "title": "CJ프레시웨이, 외식업 고객사 성장 지원 나서",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPdTl4UC01U2lBRHlWaGRLeW5oQkJyTW9DT3FtVUVBdXdBbW9wZjNmeUFRSDBQVkpCS0JyZlVlZmYtUkhMWHNINzFnZ3hsUE9xQXpkbG5fc2kyZmdIUFI0?oc=5",
-      "source": "데이터뉴스",
-      "published_at": "2026-11-26T05:56:36+00:00",
-      "original_url": "https://datanews.co.kr/news/article.html?no=147879"
     }
   ],
   "history": [
@@ -1005,6 +1005,11 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPdTl4UC01U2lBRHlWaGRLeW5oQkJyTW9DT3FtVUVBdXdBbW9wZjNmeUFRSDBQVkpCS0JyZlVlZmYtUkhMWHNINzFnZ3hsUE9xQXpkbG5fc2kyZmdIUFI0?oc=5",
       "title": "CJ프레시웨이, 외식업 고객사 성장 지원 나서",
       "published_at": "2026-11-26T05:56:36+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10M0c3Mi1vVTkzUVotRWZtOHB1VHhDUjdUaWpzVVhsSzc4VjlBYXYyWXRyYkNGZ09NVmkyYmFYN1JOYVBZSmN1bnJRbHBuRXh1WlVvR2N6ZC11eFQ5U2tIQXRXUTF6bV92ZkNCYlpHbHNMY2s?oc=5",
+      "title": "KFC \"외식업계, 영화·캐릭터 IP로 고객 발길 잡는다...팬덤 소비 공략\"",
+      "published_at": "2026-11-29T23:34:37+00:00"
     }
   ],
   "new_articles": 0
