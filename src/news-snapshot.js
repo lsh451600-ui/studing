@@ -1,48 +1,48 @@
 export const snapshot = {
-  "updated_at": "2026-12-01T01:19:51.942631+00:00",
+  "updated_at": "2026-12-02T10:18:55.493355+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
     {
-      "title": "한국치맥산업협회, 식품·외식산업 발전 공로 국무총리 표창",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rWjZaYkpjZHJycElHYzNwM0dUVTRscVpiMzhFczNpQjd0WEpTbDRDN2NFM2kwYjBmZV9wcFBlUmRESGRFZlN3d05ieWRIN2xYdzBpc2N1bHVLbkpWMGJIN0hXMDg?oc=5",
-      "source": "OMATE 시니어",
-      "published_at": "2026-11-30T12:08:21+00:00",
-      "original_url": "https://www.omate.kr/news/articleView.html?idxno=59398"
+      "title": "CJ푸드빌, 강남역 '커먼이츠' 1호점 개점…웰니스 외식 시장 진출",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40Z0JrMzNsQTJ0cDFCX2k4Z2hBa3ZmbmZLTE50QWRDQ0FZa2NQNnB3QjBnWUcyUDVERnR6MkJMSTdPLVI0bEdiYTE5VHN1bW9WdkdETWQyWEJpTGNPVnRZUTItNkxBSERqTGNGaFhkS3PSAXRBVV95cUxQX1J0TmM1aThGd0tJR19OdGh0TkppYTBud2xzemx6MlV3SzdPZGdWR19ydjMwN3JwNzY4S0txeExzcWljVzNJX1JBT0cybVIzSWlTUkM5VmNSdWNEc2RVTHA4bTNRM3RJX0lNTXFHRHFWTElXOA?oc=5",
+      "source": "주간한국",
+      "published_at": "2026-12-02T05:27:38+00:00",
+      "original_url": "https://weekly.hankooki.com/news/articleView.html?idxno=7196784"
     },
     {
-      "title": "[소비트렌드] 11월 4주, 외식 줄고 생필품 쏠림",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZcE5jU0RCbHdkZzBLUXE2MElwQ2h2eE44bVZ2RmZHVnFkVWlhdUp4c212a0xrY3VGMmZBaEJraHEtRDVybjBNUGlpTk05SmhaRi0xcHZYWmI4Z0UtNlhzMzM1dTAxeXFsbmYwSg?oc=5",
-      "source": "센머니",
-      "published_at": "2026-11-30T07:25:02+00:00",
-      "original_url": "https://www.senmoney.co.kr/news/articleView.html?idxno=38974"
+      "title": "CJ푸드빌, 커먼이츠로 간편식 외식시장 진출…강남역에 첫 매장",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16RERlUGhpQnRUOVY4dG4zazNnSUN5SmlyRDhEWThyNkZSZmxQeFQteC1WcGo1QUVaTUo3NGZWOGxXbHMwZld6Q2hnSGZfRFFKVjNTR2p4MGppMGpZSEJ6NDBjUFBLY1pBNVNsNA?oc=5",
+      "source": "뉴스락",
+      "published_at": "2026-12-02T04:41:11+00:00",
+      "original_url": "https://www.newslock.co.kr/news/articleView.html?idxno=141541"
     },
     {
-      "title": "“외식 대신 집밥인데 식비가 왜 늘었지?”… 장바구니 물가의 역습",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFByUndxdXJ2MjNueWNSdEw2V1JpRmxOTTV0MFhzS0hhYm9wVnRfWm1pQTQzaGJ1LXhlMXByTDE2UTJRUFE?oc=5",
-      "source": "한국공공정책신문",
-      "published_at": "2026-11-30T07:09:46+00:00",
-      "original_url": "https://knpp.co.kr/news/605541"
+      "title": "[현장] 오피스 점심 시장 '정조준'...CJ푸드빌, 새 외식 브랜드 '커먼이츠' 출범",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lTGhaX0c4UHhHQVZzMU9rRGxIWjNFdVBVR2ZUNVh6NmQxYkdjZmZkVFhORnFJMnJYbUZkeFVycXZuaV9TZVNmU2xHOE9DWllHZks0SmI4OUdJcmxrQ0hFdkJLdVhtRU0?oc=5",
+      "source": "청년일보",
+      "published_at": "2026-12-02T04:03:43+00:00",
+      "original_url": "https://www.youthdaily.co.kr/news/article.html?no=230639"
     },
     {
-      "title": "고물가 여파에 음식점·주점업 위축",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fbXpwOWROc1FSdHB3NFN2WTllb2w3MWpNWTVDRVZKbmJtMkkxWnJ6ZzdRTTFFREpDTzM0YWxQbno0VEZWUm9rdnllcw?oc=5",
-      "source": "뉴스1",
-      "published_at": "2026-11-30T05:42:06+00:00",
-      "original_url": "https://www.news1.kr/photos/8239571"
+      "title": "11월 소비자물가 2.7% 상승…석유류 11.1% 급등, 가공식품·외식비도 부담",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kSU50VmRSWXVmMjM3N25VLXlKYlJEWlFYa29MeGlnRUhNc2Npd2xCaXd4Q2I0UHV0bHZmWG1tRmxHdk1kOENZZVVLTl9USUx4cmdPWXhGXzNuNVkxVVVjRkM3eUJNZklZR0dOdGRVNNIBb0FVX3lxTE1kSU50VmRSWXVmMjM3N25VLXlKYlJEWlFYa29MeGlnRUhNc2Npd2xCaXd4Q2I0UHV0bHZmWG1tRmxHdk1kOENZZVVLTl9USUx4cmdPWXhGXzNuNVkxVVVjRkM3eUJNZklZR0dOdGRVNA?oc=5",
+      "source": "펜앤마이크",
+      "published_at": "2026-12-02T02:39:50+00:00",
+      "original_url": "https://www.pennmike.com/news/articleView.html?idxno=133305"
     },
     {
-      "title": "KFC \"외식업계, 영화·캐릭터 IP로 고객 발길 잡는다...팬덤 소비 공략\"",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10M0c3Mi1vVTkzUVotRWZtOHB1VHhDUjdUaWpzVVhsSzc4VjlBYXYyWXRyYkNGZ09NVmkyYmFYN1JOYVBZSmN1bnJRbHBuRXh1WlVvR2N6ZC11eFQ5U2tIQXRXUTF6bV92ZkNCYlpHbHNMY2s?oc=5",
-      "source": "핀포인트뉴스",
-      "published_at": "2026-11-29T23:34:37+00:00",
-      "original_url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509416"
+      "title": "외식·가공식품 물가 3%대 상승…세븐일레븐, 소비자부담 낮춘다",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mbVFQY1lsX3MwVmhJTGNxekh1U1FKNkRCWG5ZZjBUMGVfc2FqOUdrTmhMbk5ub1ZBZ1p2SGZCTFRCb3Z6RV82VEkwV2xzcWFlRktpaVlIY1JtSXJ4UF9RbFg1NE5MQUhWN3A3MmxQeUkyVXNZ?oc=5",
+      "source": "파이낸셜포스트",
+      "published_at": "2026-12-02T02:23:57+00:00",
+      "original_url": "https://www.financialpost.co.kr/news/articleView.html?idxno=304507"
     },
     {
-      "title": "수능 끝나자 3만명 '우르르'…수험생들 푹 빠진 외식 메뉴 [권용훈의 트렌드워치]",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HM0l5YlZyUlh6b0hQWF90dnZRSDM1NjdLaEoyMUw3enZyNDh6d2Rzc3hrRXBIbmtkbXF4YWdBakRLUzFlV09JaEtINjhrREdMRVlWaHc0YUhkZw?oc=5",
-      "source": "한국경제",
-      "published_at": "2026-11-28T02:00:06+00:00",
-      "original_url": "https://www.hankyung.com/article/202611275090i"
+      "title": "11월 물가 상승률 2.7%로 둔화…가공식품·외식은 3%대 상승",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lbTlpOEhYMTdRN0t2dW45dkhwaU9PQWplblNLX0FkbzA5dHBVOVhLU05VcWU4TEdhSDY3dkFHaFpLSUxtSUY2Z1ltUklYZDJuU21rdkZuY0R5aHphLU1ZQjgxWkp0VUhocHIyN9IBbEFVX3lxTE1lbTlpOEhYMTdRN0t2dW45dkhwaU9PQWplblNLX0FkbzA5dHBVOVhLU05VcWU4TEdhSDY3dkFHaFpLSUxtSUY2Z1ltUklYZDJuU21rdkZuY0R5aHphLU1ZQjgxWkp0VUhocHIyNw?oc=5",
+      "source": "직썰",
+      "published_at": "2026-12-02T02:11:30+00:00",
+      "original_url": "https://www.ziksir.com/news/articleView.html?idxno=155458"
     }
   ],
   "history": [
@@ -70,16 +70,6 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wUTh3VUdfenp1d2x1ZEp1Rml4by1Kb2gxUktuOUU4OWtkLTgzY2I2WHNEXzVVZ1lnT09sYW1NY2QxRldIcGVGYWhQRXVkQWtpazdxV3RBVTFxbktFWFE?oc=5",
       "title": "LA는 지금 '치맥' 열풍…한인타운 넘어 美 외식 시장 점령!",
       "published_at": "2026-10-04T10:25:00+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pamNkckp0Y01SZ2VKczZ3LWN1OGdsZ1NQYV9sYUxUaWFzUkZkakF0RWRSbHRtTWxrME1EdTFXcVg3OGRWV21aLUJrRTdkNmEyckYyLWRqSE5KUm9RRUlvbGwteS10ckY3eWQtUw?oc=5",
-      "title": "교촌치킨, 중국 장쑤성 우시에 신규 매장 ‘우시점’ 오픈... 중국 시장 공략 박차",
-      "published_at": "2026-10-02T08:37:10+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42VTVTTXM0RWJBMkExVFNfeDgxU3VVWGNPbVRTTmd2WWdoS1RiVGFaTUcyaXRTR3FjT255YmF1UVJfTTRkX0F5UEpmbXFvc0Ezcm5EOXdmaWFrT2hXNzFIRjZBT0FOOVI3OFgxYmlB?oc=5",
-      "title": "원자재ㆍ환율 급등, 식품ㆍ외식 물가 압박…농식품부 “가격 인상 최소화 총력”",
-      "published_at": "2026-10-02T02:31:09+00:00"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrVGFWamZZekdmMTJUWDMtVDk0b2JZUjMweUJwRElheEx2VUp0d1kyeWpGRXdqUURKclQwQnN0ZTJlY1FxMDlpODBiLThTNHhfNTV4R3pJNFc2ajZKZTBodDNDT1J2Uzlza3M4?oc=5",
@@ -1030,7 +1020,42 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fbXpwOWROc1FSdHB3NFN2WTllb2w3MWpNWTVDRVZKbmJtMkkxWnJ6ZzdRTTFFREpDTzM0YWxQbno0VEZWUm9rdnllcw?oc=5",
       "title": "고물가 여파에 음식점·주점업 위축",
       "published_at": "2026-11-30T05:42:06+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40Z0JrMzNsQTJ0cDFCX2k4Z2hBa3ZmbmZLTE50QWRDQ0FZa2NQNnB3QjBnWUcyUDVERnR6MkJMSTdPLVI0bEdiYTE5VHN1bW9WdkdETWQyWEJpTGNPVnRZUTItNkxBSERqTGNGaFhkS3PSAXRBVV95cUxQX1J0TmM1aThGd0tJR19OdGh0TkppYTBud2xzemx6MlV3SzdPZGdWR19ydjMwN3JwNzY4S0txeExzcWljVzNJX1JBT0cybVIzSWlTUkM5VmNSdWNEc2RVTHA4bTNRM3RJX0lNTXFHRHFWTElXOA?oc=5",
+      "title": "CJ푸드빌, 강남역 '커먼이츠' 1호점 개점…웰니스 외식 시장 진출",
+      "published_at": "2026-12-02T05:27:38+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16RERlUGhpQnRUOVY4dG4zazNnSUN5SmlyRDhEWThyNkZSZmxQeFQteC1WcGo1QUVaTUo3NGZWOGxXbHMwZld6Q2hnSGZfRFFKVjNTR2p4MGppMGpZSEJ6NDBjUFBLY1pBNVNsNA?oc=5",
+      "title": "CJ푸드빌, 커먼이츠로 간편식 외식시장 진출…강남역에 첫 매장",
+      "published_at": "2026-12-02T04:41:11+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lTGhaX0c4UHhHQVZzMU9rRGxIWjNFdVBVR2ZUNVh6NmQxYkdjZmZkVFhORnFJMnJYbUZkeFVycXZuaV9TZVNmU2xHOE9DWllHZks0SmI4OUdJcmxrQ0hFdkJLdVhtRU0?oc=5",
+      "title": "[현장] 오피스 점심 시장 '정조준'...CJ푸드빌, 새 외식 브랜드 '커먼이츠' 출범",
+      "published_at": "2026-12-02T04:03:43+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mbVFQY1lsX3MwVmhJTGNxekh1U1FKNkRCWG5ZZjBUMGVfc2FqOUdrTmhMbk5ub1ZBZ1p2SGZCTFRCb3Z6RV82VEkwV2xzcWFlRktpaVlIY1JtSXJ4UF9RbFg1NE5MQUhWN3A3MmxQeUkyVXNZ?oc=5",
+      "title": "외식·가공식품 물가 3%대 상승…세븐일레븐, 소비자부담 낮춘다",
+      "published_at": "2026-12-02T02:23:57+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lbTlpOEhYMTdRN0t2dW45dkhwaU9PQWplblNLX0FkbzA5dHBVOVhLU05VcWU4TEdhSDY3dkFHaFpLSUxtSUY2Z1ltUklYZDJuU21rdkZuY0R5aHphLU1ZQjgxWkp0VUhocHIyN9IBbEFVX3lxTE1lbTlpOEhYMTdRN0t2dW45dkhwaU9PQWplblNLX0FkbzA5dHBVOVhLU05VcWU4TEdhSDY3dkFHaFpLSUxtSUY2Z1ltUklYZDJuU21rdkZuY0R5aHphLU1ZQjgxWkp0VUhocHIyNw?oc=5",
+      "title": "11월 물가 상승률 2.7%로 둔화…가공식품·외식은 3%대 상승",
+      "published_at": "2026-12-02T02:11:30+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxVFZzOE50bTYzTHBqNGZvcS1WNk8wcl9WbFhwR1NFZGZ4THZUR2tCZl9vY215OGE0U0M1S2NsbW95aEp2VHoweERBWC1vSnVPYTNwM3c1SFBqeTlsODRXd9IBeEFVX3lxTE1lUjAtMF9oSWNRcGtyLUFsMFBfZF82UTZSRnZkRHdKdk10bG83SWpEeENuQktxWlJfMGhtZ3dDQkxjS1dDWlZrQmtrMGJZdVI0aEF4ZVQ3WGEtWWIyY0VyY3hUcDdlc1NIWU5fWlI4NFVRRmFjbWdYXw?oc=5",
+      "title": "11월 물가 2.7%로 둔화…외식·가공식품·내구재 상승 폭 확대(종합2보)",
+      "published_at": "2026-12-02T01:53:39+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kSU50VmRSWXVmMjM3N25VLXlKYlJEWlFYa29MeGlnRUhNc2Npd2xCaXd4Q2I0UHV0bHZmWG1tRmxHdk1kOENZZVVLTl9USUx4cmdPWXhGXzNuNVkxVVVjRkM3eUJNZklZR0dOdGRVNNIBb0FVX3lxTE1kSU50VmRSWXVmMjM3N25VLXlKYlJEWlFYa29MeGlnRUhNc2Npd2xCaXd4Q2I0UHV0bHZmWG1tRmxHdk1kOENZZVVLTl9USUx4cmdPWXhGXzNuNVkxVVVjRkM3eUJNZklZR0dOdGRVNA?oc=5",
+      "title": "11월 소비자물가 2.7% 상승…석유류 11.1% 급등, 가공식품·외식비도 부담",
+      "published_at": "2026-12-02T02:39:50+00:00"
     }
   ],
-  "new_articles": 0
+  "new_articles": 1
 };
