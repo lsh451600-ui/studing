@@ -1,7 +1,21 @@
 export const snapshot = {
-  "updated_at": "2026-12-06T06:17:25.384017+00:00",
+  "updated_at": "2026-12-06T19:58:23.841744+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
+    {
+      "title": "동원홈푸드, 제주 농산물 연간 1000톤 구매…전국 급식·외식시장 판로 넓혀",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85V1BoZS1LN3FGTUhPajdmMXItV25yMVh1WWlTREh6ZHRHTUhFSmFDVVB6dnNaUkhCQmJweHJZS3VmbHFiSjJfdTE4Z1dJVWE0TGx2R19nV2RyYnNJZlRodkp2TXMwcUFpWHQ5bw?oc=5",
+      "source": "미래경제",
+      "published_at": "2026-12-06T06:50:00+00:00",
+      "original_url": "https://www.mirae-biz.com/news/articleView.html?idxno=114171"
+    },
+    {
+      "title": "BC카드, 연말 소비족 공략…외식부터 쇼핑·학원비까지 할인",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UMjl0U1J2cFRldlk0aWJybnE0MzVTMDhsSGZtYlpSYmtMcmx5enZPaHF0RGUzQTZsNUpkX3hYZHVyMXJWcjlRaG1oejlzcWgwRXdPN1c3YVpRUdIBWEFVX3lxTE1OLVFlM2xWSnNiaFJ2dFdmbW9mRFQxTkFIMFI5cGZENUMyNXg0TTN0RVZ2bGFzSjI5d1hVdEJRXzNqMFpvaVFLSG1KLU9XT2NSR0p2YWZZLW8?oc=5",
+      "source": "아주경제",
+      "published_at": "2026-12-06T06:14:03+00:00",
+      "original_url": "https://www.ajunews.com/view/20261206115723316"
+    },
     {
       "title": "아워홈, B2B 넘어 소비자 시장 공략…외식·HMR 안착 시험대",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4wRDBwdlJyV25jU2xlRk1rb0t2SUw5dnQ0SUZQNGVGdHJDN29aWmJlREtnQzRGNjg4SzMzUzl1THlyLWxVeThrdElwaHp6SC1faDNnMC1hOVVoaXhHR3AyT1dVZUNGaGVsZlNkNGZtZ2JaUVkxNF9laElaQ0I?oc=5",
@@ -29,20 +43,6 @@ export const snapshot = {
       "source": "스타트업엔(StartupN)",
       "published_at": "2026-12-04T11:48:18+00:00",
       "original_url": "https://www.startupn.kr/news/articleView.html?idxno=60879"
-    },
-    {
-      "title": "외식 식자재도 ‘저당’… 식봄 내 구매량 1년 새 6.8배 증가",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNWnBvQ1ZCaTY1a2pZSF9oanMxQjdpdWJjSnpYSlNielVjYkthbWhGc2ZlY1g5TXROc09PQjFKM0ZJRERWaGdMNnZaR2JxaTcxeGdiWkh5djEyU1dLT0N5VUhVekhEWlBKdUJVeW1MbEdYaUQwUkZrTW4wWkFLRWpQOEdMNVhBN1VGanhULWRQWHZCNXhFemJsUFZEczVLbVFnb0hsVHEwelV5dndMMDBrLWJHR3FkWkx2TG5NMElHN21yQ0loTTZWUDdsMGw2Q2laU2NfT3QxaGJtWXlsSG1ZSVFrR1owVERmS0xIMlZQWm43NTlZUFloSkIxWTlyXzk4YTNaMHR4el9qYUl3TklHcmZndmdUdWs?oc=5",
-      "source": "CJ 뉴스룸",
-      "published_at": "2026-12-04T08:07:36+00:00",
-      "original_url": "https://cjnews.cj.net/%EC%99%B8%EC%8B%9D-%EC%8B%9D%EC%9E%90%EC%9E%AC%EB%8F%84-%EC%A0%80%EB%8B%B9-%EC%8B%9D%EB%B4%84-%EB%82%B4-%EA%B5%AC%EB%A7%A4%EB%9F%89-1%EB%85%84-%EC%83%88-6-8%EB%B0%B0/"
-    },
-    {
-      "title": "강진완도축협, 한우 외식시장 공략",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85SFZvNjMtZWpqc0hBTWI1aXg1MFdUUGY2WlR0MmRxWmVQSjV5d1A5TGJkeHk4WExzMjY4RDB1RDBLWnhPak5BSzlHb3dYWGNQMmE2VDhFdldidWluYi1wdFdYS0NBeE9yelUydFgyY2FqUdIBckFVX3lxTE85SFZvNjMtZWpqc0hBTWI1aXg1MFdUUGY2WlR0MmRxWmVQSjV5d1A5TGJkeHk4WExzMjY4RDB1RDBLWnhPak5BSzlHb3dYWGNQMmE2VDhFdldidWluYi1wdFdYS0NBeE9yelUydFgyY2FqUQ?oc=5",
-      "source": "축산경제신문",
-      "published_at": "2026-12-04T03:19:31+00:00",
-      "original_url": "https://www.chukkyung.co.kr/news/articleView.html?idxno=84067"
     }
   ],
   "history": [
@@ -1110,6 +1110,16 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4wRDBwdlJyV25jU2xlRk1rb0t2SUw5dnQ0SUZQNGVGdHJDN29aWmJlREtnQzRGNjg4SzMzUzl1THlyLWxVeThrdElwaHp6SC1faDNnMC1hOVVoaXhHR3AyT1dVZUNGaGVsZlNkNGZtZ2JaUVkxNF9laElaQ0I?oc=5",
       "title": "아워홈, B2B 넘어 소비자 시장 공략…외식·HMR 안착 시험대",
       "published_at": "2026-12-06T00:00:00+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85V1BoZS1LN3FGTUhPajdmMXItV25yMVh1WWlTREh6ZHRHTUhFSmFDVVB6dnNaUkhCQmJweHJZS3VmbHFiSjJfdTE4Z1dJVWE0TGx2R19nV2RyYnNJZlRodkp2TXMwcUFpWHQ5bw?oc=5",
+      "title": "동원홈푸드, 제주 농산물 연간 1000톤 구매…전국 급식·외식시장 판로 넓혀",
+      "published_at": "2026-12-06T06:50:00+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UMjl0U1J2cFRldlk0aWJybnE0MzVTMDhsSGZtYlpSYmtMcmx5enZPaHF0RGUzQTZsNUpkX3hYZHVyMXJWcjlRaG1oejlzcWgwRXdPN1c3YVpRUdIBWEFVX3lxTE1OLVFlM2xWSnNiaFJ2dFdmbW9mRFQxTkFIMFI5cGZENUMyNXg0TTN0RVZ2bGFzSjI5d1hVdEJRXzNqMFpvaVFLSG1KLU9XT2NSR0p2YWZZLW8?oc=5",
+      "title": "BC카드, 연말 소비족 공략…외식부터 쇼핑·학원비까지 할인",
+      "published_at": "2026-12-06T06:14:03+00:00"
     }
   ],
   "new_articles": 0
