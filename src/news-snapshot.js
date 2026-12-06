@@ -1,7 +1,14 @@
 export const snapshot = {
-  "updated_at": "2026-12-05T19:58:55.398658+00:00",
+  "updated_at": "2026-12-06T06:17:25.384017+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
+    {
+      "title": "아워홈, B2B 넘어 소비자 시장 공략…외식·HMR 안착 시험대",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4wRDBwdlJyV25jU2xlRk1rb0t2SUw5dnQ0SUZQNGVGdHJDN29aWmJlREtnQzRGNjg4SzMzUzl1THlyLWxVeThrdElwaHp6SC1faDNnMC1hOVVoaXhHR3AyT1dVZUNGaGVsZlNkNGZtZ2JaUVkxNF9laElaQ0I?oc=5",
+      "source": "빅데이터뉴스",
+      "published_at": "2026-12-06T00:00:00+00:00",
+      "original_url": "https://www.thebigdata.co.kr/view.php?ud=2026120416452493580ecbf9426b_23"
+    },
     {
       "title": "[기획] 가성비 넘어 맛 경쟁…외식 치킨 닮아가는 식품업계 냉동치킨",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuQTZKNHdWLUFiazUzY0RURlJYeFJBRGhHZHliN2NPRGgtT29pQXFiSDkwRVBMTUd2SGZBc2pJNUVzRzBSM091VHphT25jWlBDemdPVUZONFBNWHJoeXpvWDJvR2M?oc=5",
@@ -36,13 +43,6 @@ export const snapshot = {
       "source": "축산경제신문",
       "published_at": "2026-12-04T03:19:31+00:00",
       "original_url": "https://www.chukkyung.co.kr/news/articleView.html?idxno=84067"
-    },
-    {
-      "title": "외식업계도 '저당' 바람 … 식봄 저당 식자재 구매량 1년 새 6.8배 증가",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xQ3pxS01ucmFDVFQtU3hrMlZHT0F2VWpVN25BOGZMY19ROU03MlZURE5KeHpwT2NDN0wxZlFqaWlLa0lBQjZRQlR0amp6c3R0c0ZOclUtYlB4WTE2VlpmTUk0WGhqUS1ISHRESg?oc=5",
-      "source": "워크투데이",
-      "published_at": "2026-12-04T02:34:12+00:00",
-      "original_url": "https://www.worktoday.co.kr/news/articleView.html?idxno=93200"
     }
   ],
   "history": [
@@ -1105,6 +1105,11 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83dmNwcG5mT3dwR0d3MXFqajVFVk0wdDVHemNfTmk0U2JpMFF0d2JLd3lqbkktcVAyQlc2NVJqSl9CWkJLd0FkbDFCaXNqWWZEcmd2dFZhWTlsM1BYUTVROG0tN29sNGpPVHh3c9IBbEFVX3lxTE83dmNwcG5mT3dwR0d3MXFqajVFVk0wdDVHemNfTmk0U2JpMFF0d2JLd3lqbkktcVAyQlc2NVJqSl9CWkJLd0FkbDFCaXNqWWZEcmd2dFZhWTlsM1BYUTVROG0tN29sNGpPVHh3cw?oc=5",
       "title": "고단백·저당 식단, 보충제 넘어 일상 속 한 끼로… 식품·외식업계도 변화",
       "published_at": "2026-12-04T11:48:18+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4wRDBwdlJyV25jU2xlRk1rb0t2SUw5dnQ0SUZQNGVGdHJDN29aWmJlREtnQzRGNjg4SzMzUzl1THlyLWxVeThrdElwaHp6SC1faDNnMC1hOVVoaXhHR3AyT1dVZUNGaGVsZlNkNGZtZ2JaUVkxNF9laElaQ0I?oc=5",
+      "title": "아워홈, B2B 넘어 소비자 시장 공략…외식·HMR 안착 시험대",
+      "published_at": "2026-12-06T00:00:00+00:00"
     }
   ],
   "new_articles": 0
