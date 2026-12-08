@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-08T01:28:25.203013+00:00",
+  "updated_at": "2026-12-08T23:14:12.927312+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
+    {
+      "title": "BBQ, 동아프리카 4개국 마스터 프랜차이즈 계약 체결…아프리카 시장 확대",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uOXRKd2hKNkNBMV94c3JPZkFlMVRSa29JdU9OaG5DTlU2b1p0d2pZa3FmbjBqN1VnSUg5T3B4eko5MldrR0VKZEw0Rlc1SnRuN0lqRDVEZ1ctNmhJMEZHeTJTS3g4NDFF?oc=5",
+      "source": "매일경제TV",
+      "published_at": "2026-12-08T06:54:00+00:00",
+      "original_url": "https://mbnmoney.mbn.co.kr/news/view?news_no=MM1005979500"
+    },
+    {
+      "title": "동남아 시장 넓히는 K-치킨, 현지 외식문화에 주목",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxMjZuaE5kMnAxZzNLTHA1bGwxeUZZX084Vk9XR3B5MFp5ZG10OWtPVlFBRngtUWpUUzI0RE9JNk9sR2pvMU5DYXMzSFk2Z3luYUQ0ZlEtd3F0NzNaaVJ2YlR1aUU?oc=5",
+      "source": "포쓰저널",
+      "published_at": "2026-12-08T03:23:48+00:00",
+      "original_url": "https://www.4th.kr/news/articleView.html?idxno=2123700"
+    },
     {
       "title": "\"현지 외식문화 맞춤형 매장\"···BBQ, 싱가포르 시장 확대",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94eUt3c3dYWUVXTG5BQkxSeHVsZ2QtQ1B3cmdiRzkwY2l5S1hnWVpHc1pfMVZmeTAxSXJDU0pBZXA4STZmYm5NWVdmaWxmdDRxVXliSzMtUnFKS0U4OU1rbDZBRV95cDdMV192a3kwTjltRFk?oc=5",
@@ -29,20 +43,6 @@
       "source": "센머니",
       "published_at": "2026-12-07T07:24:49+00:00",
       "original_url": "https://www.senmoney.co.kr/news/articleView.html?idxno=39144"
-    },
-    {
-      "title": "동원홈푸드, 제주 농산물 연간 1000톤 구매…전국 급식·외식시장 판로 넓혀",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85V1BoZS1LN3FGTUhPajdmMXItV25yMVh1WWlTREh6ZHRHTUhFSmFDVVB6dnNaUkhCQmJweHJZS3VmbHFiSjJfdTE4Z1dJVWE0TGx2R19nV2RyYnNJZlRodkp2TXMwcUFpWHQ5bw?oc=5",
-      "source": "미래경제",
-      "published_at": "2026-12-06T06:50:00+00:00",
-      "original_url": "https://www.mirae-biz.com/news/articleView.html?idxno=114171"
-    },
-    {
-      "title": "BC카드, 연말 소비족 공략…외식부터 쇼핑·학원비까지 할인",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UMjl0U1J2cFRldlk0aWJybnE0MzVTMDhsSGZtYlpSYmtMcmx5enZPaHF0RGUzQTZsNUpkX3hYZHVyMXJWcjlRaG1oejlzcWgwRXdPN1c3YVpRUdIBWEFVX3lxTE1OLVFlM2xWSnNiaFJ2dFdmbW9mRFQxTkFIMFI5cGZENUMyNXg0TTN0RVZ2bGFzSjI5d1hVdEJRXzNqMFpvaVFLSG1KLU9XT2NSR0p2YWZZLW8?oc=5",
-      "source": "아주경제",
-      "published_at": "2026-12-06T06:14:03+00:00",
-      "original_url": "https://www.ajunews.com/view/20261206115723316"
     }
   ],
   "history": [
@@ -65,11 +65,6 @@
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBpQXdpd3pCOUxlUnN0cjI4LUFnQjJULVpYT2dSSXMwWWItdmkzSDhjUmtNQklSU1A3MFFnMHIwSWdxRTRmRjJzaw?oc=5",
       "title": "산업체 구내식당 210곳 단속…불량 식재료·원산지 속임 잡는다",
       "published_at": "2026-10-10T11:19:00+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TVGFVckc3U05DSUhTUE9ncVFGa3lSaWRlb3FPQjB6RnZkclVaYTVWaFBBSUNvMmJPcHk5X29xUmcxQURISHRvd3hvd2pNZ3Z0eEx6dtIBVEFVX3lxTE1TVGFVckc3U05DSUhTUE9ncVFGa3lSaWRlb3FPQjB6RnZkclVaYTVWaFBBSUNvMmJPcHk5X29xUmcxQURISHRvd3hvd2pNZ3Z0eEx6dg?oc=5",
-      "title": "\"피자·햄버거 가격 또 오른다고?\"…전쟁에 이상기후까지, 외식물가 어쩌나 [수민이가 궁금해요]",
-      "published_at": "2026-10-09T04:02:50+00:00"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDQ2FhZm5wOGpvQkR4UXdXTnVvVU4zMlEyRi15cWUyVXQzTEd0OFNJanZ5R2E4NDkyQkt2Wnh6b0hSQU1WeG56WkhVNXByY3dISjhHNy02TVdNaGNWZEoyU9IBeEFVX3lxTFBnUTh0X1NCa1h4aDF5M1RMdzNreDRpYVdMOFVYb2hYY1M4NXcwcDdFdHlPRDJ6WTF5QUg3WTFTaW1UWXJ0SkNKOXc1ZnVWcHE0aGZEZWZJdmNELWtJOWNFNEhUSnkxOWNIY3RQWVVDXzBTYW5nd2hlUA?oc=5",
@@ -1120,7 +1115,17 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94eUt3c3dYWUVXTG5BQkxSeHVsZ2QtQ1B3cmdiRzkwY2l5S1hnWVpHc1pfMVZmeTAxSXJDU0pBZXA4STZmYm5NWVdmaWxmdDRxVXliSzMtUnFKS0U4OU1rbDZBRV95cDdMV192a3kwTjltRFk?oc=5",
       "title": "\"현지 외식문화 맞춤형 매장\"···BBQ, 싱가포르 시장 확대",
       "published_at": "2026-12-08T01:14:29+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uOXRKd2hKNkNBMV94c3JPZkFlMVRSa29JdU9OaG5DTlU2b1p0d2pZa3FmbjBqN1VnSUg5T3B4eko5MldrR0VKZEw0Rlc1SnRuN0lqRDVEZ1ctNmhJMEZHeTJTS3g4NDFF?oc=5",
+      "title": "BBQ, 동아프리카 4개국 마스터 프랜차이즈 계약 체결…아프리카 시장 확대",
+      "published_at": "2026-12-08T06:54:00+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxMjZuaE5kMnAxZzNLTHA1bGwxeUZZX084Vk9XR3B5MFp5ZG10OWtPVlFBRngtUWpUUzI0RE9JNk9sR2pvMU5DYXMzSFk2Z3luYUQ0ZlEtd3F0NzNaaVJ2YlR1aUU?oc=5",
+      "title": "동남아 시장 넓히는 K-치킨, 현지 외식문화에 주목",
+      "published_at": "2026-12-08T03:23:48+00:00"
     }
   ],
-  "new_articles": 1
+  "new_articles": 0
 }
