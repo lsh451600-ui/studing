@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-07T06:46:06.921564+00:00",
+  "updated_at": "2026-12-08T01:28:25.203013+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
+    {
+      "title": "\"현지 외식문화 맞춤형 매장\"···BBQ, 싱가포르 시장 확대",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94eUt3c3dYWUVXTG5BQkxSeHVsZ2QtQ1B3cmdiRzkwY2l5S1hnWVpHc1pfMVZmeTAxSXJDU0pBZXA4STZmYm5NWVdmaWxmdDRxVXliSzMtUnFKS0U4OU1rbDZBRV95cDdMV192a3kwTjltRFk?oc=5",
+      "source": "뉴스프리존",
+      "published_at": "2026-12-08T01:14:29+00:00",
+      "original_url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723362"
+    },
+    {
+      "title": "캐치테이블, ‘캐치트렌드’ 출격…외식 데이터 시장 선점",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE92dmJGek1ZN1EzVzJEMUlNMTItUnIwSnBBYVA2T3VCU1ZjMFVlaDE2ekpQWVJvR1hHdFJBelhlc1VneWU0ZjFMN3ZlR00?oc=5",
+      "source": "테넌트뉴스",
+      "published_at": "2026-12-07T23:30:56+00:00",
+      "original_url": "https://tnnews.co.kr/archives/301431"
+    },
+    {
+      "title": "고물가 때문에…올해 성탄절·연말은 외식 대신 '홈파티'",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EaW1jYVMxTEdsSnJpaG9OSkNUazIzYl96MlpkeVNXWnQ3V0oya0J1NkotLU50alVMT0NWS2pER212UUJjUTVUaFZiSUIwUkdsMVZjVjJBNDZMaGVWVERHV012cnNWbjBLUnQ2ZXcwUlnSAXRBVV95cUxNNGdiRjJSMFk2Qm52SDd0UW81aWIzUmw4OTdORWhuNFZMclMyMGVMQlIzc2VHbmNaUFRMcmE2UDNVLVY1a1dITDVqWG9uSU1HdUo5WTFyQjN6UDFhb3BPdHR5b3FaUU1nMlBpVm9EbGltRUpJUw?oc=5",
+      "source": "포인트데일리",
+      "published_at": "2026-12-07T08:31:48+00:00",
+      "original_url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328992"
+    },
+    {
+      "title": "[소비트렌드] 12월 1주, 외식 줄고 간편식 늘어",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HTVNoZC1mSDFxRDBSbnowMGVSU052ZVNYaDFPUUQ3dm1zTFJQMWNuSjNXRUV4eUtDdEtKVkxFZWhRMExZUzRYTGJYa2VaVDlXRFVFSk5pVW9FX3l3emREY0ZqZV9YbjV1b0NHcg?oc=5",
+      "source": "센머니",
+      "published_at": "2026-12-07T07:24:49+00:00",
+      "original_url": "https://www.senmoney.co.kr/news/articleView.html?idxno=39144"
+    },
     {
       "title": "동원홈푸드, 제주 농산물 연간 1000톤 구매…전국 급식·외식시장 판로 넓혀",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85V1BoZS1LN3FGTUhPajdmMXItV25yMVh1WWlTREh6ZHRHTUhFSmFDVVB6dnNaUkhCQmJweHJZS3VmbHFiSjJfdTE4Z1dJVWE0TGx2R19nV2RyYnNJZlRodkp2TXMwcUFpWHQ5bw?oc=5",
@@ -15,47 +43,9 @@
       "source": "아주경제",
       "published_at": "2026-12-06T06:14:03+00:00",
       "original_url": "https://www.ajunews.com/view/20261206115723316"
-    },
-    {
-      "title": "아워홈, B2B 넘어 소비자 시장 공략…외식·HMR 안착 시험대",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4wRDBwdlJyV25jU2xlRk1rb0t2SUw5dnQ0SUZQNGVGdHJDN29aWmJlREtnQzRGNjg4SzMzUzl1THlyLWxVeThrdElwaHp6SC1faDNnMC1hOVVoaXhHR3AyT1dVZUNGaGVsZlNkNGZtZ2JaUVkxNF9laElaQ0I?oc=5",
-      "source": "빅데이터뉴스",
-      "published_at": "2026-12-06T00:00:00+00:00",
-      "original_url": "https://www.thebigdata.co.kr/view.php?ud=2026120416452493580ecbf9426b_23"
-    },
-    {
-      "title": "[기획] 가성비 넘어 맛 경쟁…외식 치킨 닮아가는 식품업계 냉동치킨",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuQTZKNHdWLUFiazUzY0RURlJYeFJBRGhHZHliN2NPRGgtT29pQXFiSDkwRVBMTUd2SGZBc2pJNUVzRzBSM091VHphT25jWlBDemdPVUZONFBNWHJoeXpvWDJvR2M?oc=5",
-      "source": "서울경제TV",
-      "published_at": "2026-12-04T22:00:07+00:00",
-      "original_url": "https://www.sentv.co.kr/article/view/sentv202612040162"
-    },
-    {
-      "title": "고물가에 연말 외식 대신 '홈파티'…유통업계, 특수 노린다",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKaVQ3RTFNV2tXeUVDRllkNVV5Q0J5a2ItTGkyeWhpazBxWjhoNXU4U1N5UEdSMmIwb016Mkl1dFB5MngzcFNjQi1rN0J4UjZJVXJj0gFYQVVfeXFMUHpYQWFBMDhDS1ZweUtncDhkUzYybGRPOTF2YklxUHBNaUxGQUFXWlJVWGxWMFc4X05iY1NEbTZGSEY1dVktTkxCOWVuTEREQl9JbzZoU0k5ag?oc=5",
-      "source": "SBS Biz",
-      "published_at": "2026-12-04T21:00:00+00:00",
-      "original_url": "https://biz.sbs.co.kr/article/20000350859"
-    },
-    {
-      "title": "고단백·저당 식단, 보충제 넘어 일상 속 한 끼로… 식품·외식업계도 변화",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83dmNwcG5mT3dwR0d3MXFqajVFVk0wdDVHemNfTmk0U2JpMFF0d2JLd3lqbkktcVAyQlc2NVJqSl9CWkJLd0FkbDFCaXNqWWZEcmd2dFZhWTlsM1BYUTVROG0tN29sNGpPVHh3c9IBbEFVX3lxTE83dmNwcG5mT3dwR0d3MXFqajVFVk0wdDVHemNfTmk0U2JpMFF0d2JLd3lqbkktcVAyQlc2NVJqSl9CWkJLd0FkbDFCaXNqWWZEcmd2dFZhWTlsM1BYUTVROG0tN29sNGpPVHh3cw?oc=5",
-      "source": "스타트업엔(StartupN)",
-      "published_at": "2026-12-04T11:48:18+00:00",
-      "original_url": "https://www.startupn.kr/news/articleView.html?idxno=60879"
     }
   ],
   "history": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MbTZ1dndjam5fX2xRQXBnMER4VmQ1TkhoMlQxdnBRS0NYdlZTdnBoQlBBSDhHQ0hJMGxvY2IzTGJEN1pFLXdEbjNSSlVIQ3lxQUxLMzBidWdTQnNfT2p1a1dkSmQ3cDJ6ZDlscEx3TlNJcWM1Mm5ONzE5cw?oc=5",
-      "title": "외식 프랜차이즈 줄줄이 가격인상… 소비자 부담 커진다",
-      "published_at": "2026-10-08T08:41:40+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yRlcwdVNhQnNFbElrUzNZSlgtRUIwR3pQdW9KLWdpM19NSS1Mb2NNbFZYV3NXRzFsX1FYOFk1U1dDMW90ZGNoREZHWjhleXFMeGhfcEIwWFpQdmxoRjdxalBqd0ItVnlmYXc?oc=5",
-      "title": "소비 트렌드 다변화 속 외식·유통가, '고품질·체험·절약' 고객 공략",
-      "published_at": "2026-10-08T07:25:00+00:00"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJejRiM0Z0Z1l4aFJXWVdyQ0kzX0hScnFGVEp2Y3lleUQzb0g4MkU0RVRnZXA3Skt6cUE0WW1FcDh0N2E2aW1SbEdMbGp4WmgyYWRVVXFR?oc=5",
       "title": "\"여행·외식은 끊었는데…” 고물가에 한국인들이 대거 몰린 뜻밖의 '소비'",
@@ -1110,7 +1100,27 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UMjl0U1J2cFRldlk0aWJybnE0MzVTMDhsSGZtYlpSYmtMcmx5enZPaHF0RGUzQTZsNUpkX3hYZHVyMXJWcjlRaG1oejlzcWgwRXdPN1c3YVpRUdIBWEFVX3lxTE1OLVFlM2xWSnNiaFJ2dFdmbW9mRFQxTkFIMFI5cGZENUMyNXg0TTN0RVZ2bGFzSjI5d1hVdEJRXzNqMFpvaVFLSG1KLU9XT2NSR0p2YWZZLW8?oc=5",
       "title": "BC카드, 연말 소비족 공략…외식부터 쇼핑·학원비까지 할인",
       "published_at": "2026-12-06T06:14:03+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE92dmJGek1ZN1EzVzJEMUlNMTItUnIwSnBBYVA2T3VCU1ZjMFVlaDE2ekpQWVJvR1hHdFJBelhlc1VneWU0ZjFMN3ZlR00?oc=5",
+      "title": "캐치테이블, ‘캐치트렌드’ 출격…외식 데이터 시장 선점",
+      "published_at": "2026-12-07T23:30:56+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EaW1jYVMxTEdsSnJpaG9OSkNUazIzYl96MlpkeVNXWnQ3V0oya0J1NkotLU50alVMT0NWS2pER212UUJjUTVUaFZiSUIwUkdsMVZjVjJBNDZMaGVWVERHV012cnNWbjBLUnQ2ZXcwUlnSAXRBVV95cUxNNGdiRjJSMFk2Qm52SDd0UW81aWIzUmw4OTdORWhuNFZMclMyMGVMQlIzc2VHbmNaUFRMcmE2UDNVLVY1a1dITDVqWG9uSU1HdUo5WTFyQjN6UDFhb3BPdHR5b3FaUU1nMlBpVm9EbGltRUpJUw?oc=5",
+      "title": "고물가 때문에…올해 성탄절·연말은 외식 대신 '홈파티'",
+      "published_at": "2026-12-07T08:31:48+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HTVNoZC1mSDFxRDBSbnowMGVSU052ZVNYaDFPUUQ3dm1zTFJQMWNuSjNXRUV4eUtDdEtKVkxFZWhRMExZUzRYTGJYa2VaVDlXRFVFSk5pVW9FX3l3emREY0ZqZV9YbjV1b0NHcg?oc=5",
+      "title": "[소비트렌드] 12월 1주, 외식 줄고 간편식 늘어",
+      "published_at": "2026-12-07T07:24:49+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94eUt3c3dYWUVXTG5BQkxSeHVsZ2QtQ1B3cmdiRzkwY2l5S1hnWVpHc1pfMVZmeTAxSXJDU0pBZXA4STZmYm5NWVdmaWxmdDRxVXliSzMtUnFKS0U4OU1rbDZBRV95cDdMV192a3kwTjltRFk?oc=5",
+      "title": "\"현지 외식문화 맞춤형 매장\"···BBQ, 싱가포르 시장 확대",
+      "published_at": "2026-12-08T01:14:29+00:00"
     }
   ],
-  "new_articles": 0
+  "new_articles": 1
 }
