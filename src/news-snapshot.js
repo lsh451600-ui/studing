@@ -1,56 +1,51 @@
 export const snapshot = {
-  "updated_at": "2026-12-10T02:33:45.772029+00:00",
+  "updated_at": "2026-12-11T05:27:15.845616+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
     {
-      "title": "오뚜기, '타바스코' 외식 협업 확대···소비 접점 강화",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84UVkzbDBNblk2OFVXcEtibV8xbzVGMXM1NUNfbTRuODJmdy1XdldrRzItLUgtN3owTE9oaGZJWjZXdVFXVlJKdHRjVVdJZldfRkIyQkhMaW1UOUlldkZrTFdSWGRoYzNsdzRR0gFrQVVfeXFMTzhRWTNsME1uWTY4VVdwS2JtXzFvNUYxczU1Q19tNG44MmZ3LVd2V2tHMi0tSC03ejBMT2hoZklaNld1UVdWUkp0dGNVV0lmV19GQjJCSExpbVQ5SWV2RmtMV1JYZGhjM2x3NFE?oc=5",
-      "source": "현대경제신문",
-      "published_at": "2026-12-09T02:19:47+00:00",
-      "original_url": "https://www.finomy.com/news/articleView.html?idxno=269336"
+      "title": "풀무원, 외식간편식 브랜드 '본격' 론칭…프리미엄 시장 공략 박차",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1dDQyWE1QbHMwdHFLbnJPRDFEMEFSbjFMX1lYNW1wS25pUDZwWG5yelY0TWduajFEWnMxUUhFT3h2VU9lNDIxYkdaYlpTZTFwNTZRaUlxNVZKRXNqbmNNLXNDelpxUkhqUHBUOXpwRGk?oc=5",
+      "source": "비즈중앙",
+      "published_at": "2026-12-11T02:15:31+00:00",
+      "original_url": "https://www.bizjoongang.co.kr/news/articleView.html?idxno=55770"
     },
     {
-      "title": "BBQ, 동아프리카 4개국 마스터 프랜차이즈 계약 체결…아프리카 시장 확대",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uOXRKd2hKNkNBMV94c3JPZkFlMVRSa29JdU9OaG5DTlU2b1p0d2pZa3FmbjBqN1VnSUg5T3B4eko5MldrR0VKZEw0Rlc1SnRuN0lqRDVEZ1ctNmhJMEZHeTJTS3g4NDFF?oc=5",
-      "source": "매일경제TV",
-      "published_at": "2026-12-08T06:54:00+00:00",
-      "original_url": "https://mbnmoney.mbn.co.kr/news/view?news_no=MM1005979500"
+      "title": "풀무원, 왜 지금 RMR 시장에 뛰어들까…'한 끼' 넘어 외식 수요까지 잡는다 [솔로이코노미]",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlaHlBMG0zRE9iQlNpODNMZFhSUE1DNVl2OWFoT0dMZUVsSVg1NlNoUjdvLWFvV0RMSzZIbW9qSzQwMFYzZUloczFycFN5c3lxLVAtTm84a0VseHdCSFdHWDRtdHlwWnk5?oc=5",
+      "source": "데일리팝",
+      "published_at": "2026-12-11T02:11:00+00:00",
+      "original_url": "https://www.dailypop.kr/news/articleView.html?idxno=105693"
     },
     {
-      "title": "동남아 시장 넓히는 K-치킨, 현지 외식문화에 주목",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxMjZuaE5kMnAxZzNLTHA1bGwxeUZZX084Vk9XR3B5MFp5ZG10OWtPVlFBRngtUWpUUzI0RE9JNk9sR2pvMU5DYXMzSFk2Z3luYUQ0ZlEtd3F0NzNaaVJ2YlR1aUU?oc=5",
-      "source": "포쓰저널",
-      "published_at": "2026-12-08T03:23:48+00:00",
-      "original_url": "https://www.4th.kr/news/articleView.html?idxno=2123700"
+      "title": "풀무원, 외식간편식 브랜드 ‘본격’ 출범…\"2028년 시장 선도 목표\"",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jSXVENVVTNXA2YUkyU3U2aF8zM2ZIREtKcXBrWWNnaVdLbnlRMkRqUXZsbmw5Q1FqQjIzaWNSRVc2cGcxdkNITmhrUmxKMmEwMmt0LXh2NjBTOFNkaHIzR0MyZ2M0TE9pWkJNbjRXU3pzZw?oc=5",
+      "source": "인더스트리뉴스",
+      "published_at": "2026-12-11T01:58:14+00:00",
+      "original_url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91325"
     },
     {
-      "title": "\"현지 외식문화 맞춤형 매장\"···BBQ, 싱가포르 시장 확대",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94eUt3c3dYWUVXTG5BQkxSeHVsZ2QtQ1B3cmdiRzkwY2l5S1hnWVpHc1pfMVZmeTAxSXJDU0pBZXA4STZmYm5NWVdmaWxmdDRxVXliSzMtUnFKS0U4OU1rbDZBRV95cDdMV192a3kwTjltRFk?oc=5",
-      "source": "뉴스프리존",
-      "published_at": "2026-12-08T01:14:29+00:00",
-      "original_url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723362"
+      "title": "‘한국의 치폴레’ 타코부스, 홍콩 소호에 해외 1호점 개점...글로벌 외식시장 진출",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91ajZqYWNTSFBfaTRaVF9iZDFiRk5zbmNRUVVhV1JpNEdRR3N2UmwybjFvLS0zeXozN3FhZ2FMbVFDS0tFUXRraGZWMTBhZndVbi1rSDRsTHJJY3VwUExfcTliSkpNc0lUcnJZeExCM3Yzby16QWhONVVvalk?oc=5",
+      "source": "글로벌에픽",
+      "published_at": "2026-12-11T01:21:00+00:00",
+      "original_url": "https://www.globalepic.co.kr/view.php?ud=2026121109510964749aeda69934_29"
     },
     {
-      "title": "연말 모임 물가에 다시 뜬 패밀리 레스토랑",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhdXp5U0EyODJpc0xRWmtTRmFndVBPWDZBVnhzeTVZRS1LdkZVdnhSd1pUbXdCV3ZIMHIwandxT1hkZmVMYW82YmNqZDE?oc=5",
-      "source": "테넌트뉴스",
-      "published_at": "2026-12-08T00:00:44+00:00",
-      "original_url": "https://tnnews.co.kr/archives/301434"
+      "title": "풀무원, 프리미엄 RMR 브랜드 '본격' 론칭...외식간편식 시장 공략",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwRXNTb3JPWV8wbnc0YXZKN2l0d1BlTUF3V0lrSUtxdG44VnlVQnctZkY5SFN1bHNBRTlEdHdDdllORlVvVzRqYmNjOVljOFVNdnVsdUxzUkw3NWJNNTlucXlQM18wQ3dkZ2p3RDVscEViLTU2?oc=5",
+      "source": "파이낸셜포스트",
+      "published_at": "2026-12-10T23:41:35+00:00",
+      "original_url": "https://www.financialpost.co.kr/news/articleView.html?idxno=306245"
     },
     {
-      "title": "캐치테이블, ‘캐치트렌드’ 출격…외식 데이터 시장 선점",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE92dmJGek1ZN1EzVzJEMUlNMTItUnIwSnBBYVA2T3VCU1ZjMFVlaDE2ekpQWVJvR1hHdFJBelhlc1VneWU0ZjFMN3ZlR00?oc=5",
-      "source": "테넌트뉴스",
-      "published_at": "2026-12-07T23:30:56+00:00",
-      "original_url": "https://tnnews.co.kr/archives/301431"
+      "title": "CJ푸드빌, 외식사업 확대 속도…웰니스 시장 진출",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TaTYweU1uaXU3YWhTdTlVV01mNWE3czhESExqem03WnNnWkN3NENiZVhxUWZHU04xM2M2MmY0LVU3TEpiUmxHaHRUMngxeTBqVjNJXzFKd2NnX2xxdkRN?oc=5",
+      "source": "데이터뉴스",
+      "published_at": "2026-12-10T23:18:38+00:00",
+      "original_url": "https://datanews.co.kr/news/article.html?no=148092"
     }
   ],
   "history": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NRWVNcEs5aG1JYWNBUHpVMFZXaHdCbVhlY3FCN2dIS0hRd0w4cGRocUlUWXB4WlFTNGtLNnNwQVlKanluR0xfWDJRaTY3VFFnQ1VPQ2lIU3U4N2lQVW9IZlBQUEFkd9IBZkFVX3lxTE5NRWVNcEs5aG1JYWNBUHpVMFZXaHdCbVhlY3FCN2dIS0hRd0w4cGRocUlUWXB4WlFTNGtLNnNwQVlKanluR0xfWDJRaTY3VFFnQ1VPQ2lIU3U4N2lQVW9IZlBQUEFkdw?oc=5",
-      "title": "피자·아이스크림도 오른다…외식 물가 ‘들썩’",
-      "published_at": "2026-10-12T04:51:45+00:00"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PWUdnTnRReTV6cmNBdWQ2cjFiaVprTnN3Y2txbXBrcVI4NGFSSTR2LXRHYjdKOFpCUDdwdDZzNlJvd1J2QTZCc3QwQU5HT0JFbFl5YmtmX3UzdDdBNU1pYWNxTTBvWk5zR0EtOGZtR2NiZw?oc=5",
       "title": "농식품부·aT, 11월 식품외식산업 전망 행사 개최",
@@ -1110,6 +1105,36 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhdXp5U0EyODJpc0xRWmtTRmFndVBPWDZBVnhzeTVZRS1LdkZVdnhSd1pUbXdCV3ZIMHIwandxT1hkZmVMYW82YmNqZDE?oc=5",
       "title": "연말 모임 물가에 다시 뜬 패밀리 레스토랑",
       "published_at": "2026-12-08T00:00:44+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1dDQyWE1QbHMwdHFLbnJPRDFEMEFSbjFMX1lYNW1wS25pUDZwWG5yelY0TWduajFEWnMxUUhFT3h2VU9lNDIxYkdaYlpTZTFwNTZRaUlxNVZKRXNqbmNNLXNDelpxUkhqUHBUOXpwRGk?oc=5",
+      "title": "풀무원, 외식간편식 브랜드 '본격' 론칭…프리미엄 시장 공략 박차",
+      "published_at": "2026-12-11T02:15:31+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlaHlBMG0zRE9iQlNpODNMZFhSUE1DNVl2OWFoT0dMZUVsSVg1NlNoUjdvLWFvV0RMSzZIbW9qSzQwMFYzZUloczFycFN5c3lxLVAtTm84a0VseHdCSFdHWDRtdHlwWnk5?oc=5",
+      "title": "풀무원, 왜 지금 RMR 시장에 뛰어들까…'한 끼' 넘어 외식 수요까지 잡는다 [솔로이코노미]",
+      "published_at": "2026-12-11T02:11:00+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jSXVENVVTNXA2YUkyU3U2aF8zM2ZIREtKcXBrWWNnaVdLbnlRMkRqUXZsbmw5Q1FqQjIzaWNSRVc2cGcxdkNITmhrUmxKMmEwMmt0LXh2NjBTOFNkaHIzR0MyZ2M0TE9pWkJNbjRXU3pzZw?oc=5",
+      "title": "풀무원, 외식간편식 브랜드 ‘본격’ 출범…\"2028년 시장 선도 목표\"",
+      "published_at": "2026-12-11T01:58:14+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91ajZqYWNTSFBfaTRaVF9iZDFiRk5zbmNRUVVhV1JpNEdRR3N2UmwybjFvLS0zeXozN3FhZ2FMbVFDS0tFUXRraGZWMTBhZndVbi1rSDRsTHJJY3VwUExfcTliSkpNc0lUcnJZeExCM3Yzby16QWhONVVvalk?oc=5",
+      "title": "‘한국의 치폴레’ 타코부스, 홍콩 소호에 해외 1호점 개점...글로벌 외식시장 진출",
+      "published_at": "2026-12-11T01:21:00+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwRXNTb3JPWV8wbnc0YXZKN2l0d1BlTUF3V0lrSUtxdG44VnlVQnctZkY5SFN1bHNBRTlEdHdDdllORlVvVzRqYmNjOVljOFVNdnVsdUxzUkw3NWJNNTlucXlQM18wQ3dkZ2p3RDVscEViLTU2?oc=5",
+      "title": "풀무원, 프리미엄 RMR 브랜드 '본격' 론칭...외식간편식 시장 공략",
+      "published_at": "2026-12-10T23:41:35+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TaTYweU1uaXU3YWhTdTlVV01mNWE3czhESExqem03WnNnWkN3NENiZVhxUWZHU04xM2M2MmY0LVU3TEpiUmxHaHRUMngxeTBqVjNJXzFKd2NnX2xxdkRN?oc=5",
+      "title": "CJ푸드빌, 외식사업 확대 속도…웰니스 시장 진출",
+      "published_at": "2026-12-10T23:18:38+00:00"
     }
   ],
   "new_articles": 0
