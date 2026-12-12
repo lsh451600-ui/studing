@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-11T05:27:15.845616+00:00",
+  "updated_at": "2026-12-12T05:20:23.633325+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
+    {
+      "title": "연말 맞아 외식업계 이어지는 기부 행렬…소비와 나눔 연결",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12TzZLODZPRHdDOTExdFBqRUNGLWswX0VTVUxFYktSY29sNTZwb1NDYVJod0NFR3dPVXlSU3NiZF85MmhLV0VXVEtUQ2hZVm1jSHlrY0FBallZYTVwM2h6NGFfQm0ydVVSUjFiRg?oc=5",
+      "source": "한국사회복지저널",
+      "published_at": "2026-12-11T08:44:31+00:00",
+      "original_url": "https://www.ksw-news.com/news/articleView.html?idxno=3075308"
+    },
+    {
+      "title": "프랜차이즈 밖으로 눈 돌린 더본코리아…‘TBK 소스’로 해외 식품시장 공략",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9EdktidklWcDNZZU82ZFpGeFNHS2tQbWlQbnRBUEVSUnlHQURHcGJwTzhNci1rUDZqQ2ptT2djQmVIOVpmTDBBUFNFcjFMMDNTWFR2d0lvaXA3OWlycFVkNnhkNlpSMTBTOUlkRjduMW9DQQ?oc=5",
+      "source": "중앙이코노미뉴스",
+      "published_at": "2026-12-11T05:30:00+00:00",
+      "original_url": "https://www.joongangenews.com/news/articleView.html?idxno=570564"
+    },
     {
       "title": "풀무원, 외식간편식 브랜드 '본격' 론칭…프리미엄 시장 공략 박차",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1dDQyWE1QbHMwdHFLbnJPRDFEMEFSbjFMX1lYNW1wS25pUDZwWG5yelY0TWduajFEWnMxUUhFT3h2VU9lNDIxYkdaYlpTZTFwNTZRaUlxNVZKRXNqbmNNLXNDelpxUkhqUHBUOXpwRGk?oc=5",
@@ -29,20 +43,6 @@
       "source": "글로벌에픽",
       "published_at": "2026-12-11T01:21:00+00:00",
       "original_url": "https://www.globalepic.co.kr/view.php?ud=2026121109510964749aeda69934_29"
-    },
-    {
-      "title": "풀무원, 프리미엄 RMR 브랜드 '본격' 론칭...외식간편식 시장 공략",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwRXNTb3JPWV8wbnc0YXZKN2l0d1BlTUF3V0lrSUtxdG44VnlVQnctZkY5SFN1bHNBRTlEdHdDdllORlVvVzRqYmNjOVljOFVNdnVsdUxzUkw3NWJNNTlucXlQM18wQ3dkZ2p3RDVscEViLTU2?oc=5",
-      "source": "파이낸셜포스트",
-      "published_at": "2026-12-10T23:41:35+00:00",
-      "original_url": "https://www.financialpost.co.kr/news/articleView.html?idxno=306245"
-    },
-    {
-      "title": "CJ푸드빌, 외식사업 확대 속도…웰니스 시장 진출",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TaTYweU1uaXU3YWhTdTlVV01mNWE3czhESExqem03WnNnWkN3NENiZVhxUWZHU04xM2M2MmY0LVU3TEpiUmxHaHRUMngxeTBqVjNJXzFKd2NnX2xxdkRN?oc=5",
-      "source": "데이터뉴스",
-      "published_at": "2026-12-10T23:18:38+00:00",
-      "original_url": "https://datanews.co.kr/news/article.html?no=148092"
     }
   ],
   "history": [
@@ -70,11 +70,6 @@
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wRzBiQ0J2aHpJQWswdS00VENZU1dwZVpYQ0Jpbkg0ckw4dzUzQ2JnaDNmRG1BMDVLVi0wNjhNb1F5YnQ3ZE5QSl92dTJqRmlDQVRQaTc5NkYwZzJVR3hpNDlPbWxnUmVNeEU4MFBB?oc=5",
       "title": "“기술과 가치가 만든 미래 밥상”…aT, ‘2027 식품외식산업 전망’ 11월 4~5일 개최",
       "published_at": "2026-10-13T06:15:46+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HVm1yeFNaU3hKMnBsZFZ4S2NfZUJqeWZxRDVERFg5cDRzdWRJM2hnVEVEaHFxdWZwNC1aZ2NNTWJaRjEwaHhWZTBURFkyWTFyYlhqeHE2Tm0zOGhiMTVrT1luTEY?oc=5",
-      "title": "허희수 사장, 치폴레로 외식사업 외연 확장... 쉐이크쉑 10년 성장 진두지휘",
-      "published_at": "2026-10-13T03:20:31+00:00"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04TE1UQzdtNWN6Wm44by1JOVR1X3d1dGRaNm5RUHNzTU1pSGFrcW1nX2w2MF8tVGhIUVFHNEVKbFJxUjhScmlSMnM0dURjOEJMWm5fbjZJazVWSFVoNlYwcUdiUHdnbzVaOUl1ZDJn?oc=5",
@@ -1135,6 +1130,16 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TaTYweU1uaXU3YWhTdTlVV01mNWE3czhESExqem03WnNnWkN3NENiZVhxUWZHU04xM2M2MmY0LVU3TEpiUmxHaHRUMngxeTBqVjNJXzFKd2NnX2xxdkRN?oc=5",
       "title": "CJ푸드빌, 외식사업 확대 속도…웰니스 시장 진출",
       "published_at": "2026-12-10T23:18:38+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12TzZLODZPRHdDOTExdFBqRUNGLWswX0VTVUxFYktSY29sNTZwb1NDYVJod0NFR3dPVXlSU3NiZF85MmhLV0VXVEtUQ2hZVm1jSHlrY0FBallZYTVwM2h6NGFfQm0ydVVSUjFiRg?oc=5",
+      "title": "연말 맞아 외식업계 이어지는 기부 행렬…소비와 나눔 연결",
+      "published_at": "2026-12-11T08:44:31+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9EdktidklWcDNZZU82ZFpGeFNHS2tQbWlQbnRBUEVSUnlHQURHcGJwTzhNci1rUDZqQ2ptT2djQmVIOVpmTDBBUFNFcjFMMDNTWFR2d0lvaXA3OWlycFVkNnhkNlpSMTBTOUlkRjduMW9DQQ?oc=5",
+      "title": "프랜차이즈 밖으로 눈 돌린 더본코리아…‘TBK 소스’로 해외 식품시장 공략",
+      "published_at": "2026-12-11T05:30:00+00:00"
     }
   ],
   "new_articles": 0
