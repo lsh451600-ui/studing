@@ -1,7 +1,21 @@
 export const snapshot = {
-  "updated_at": "2026-12-12T05:20:23.633325+00:00",
+  "updated_at": "2026-12-13T03:59:54.284890+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
+    {
+      "title": "2035년 너겟 아이스 머신 시장 전망: 외식 인프라 현대화와 씹는 얼음 수요가 성장 견인",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdmQxek9sNDVaOUlhbzRqbTBvRm9KOFU3dGxpdTYybHdfSy1tTmF1TnNNeEk3N0QzUkJEdzJmUXdvZWh4RzRYQWNIOHNneTc1Y21JRndlQXZNTFh4WVhmM0FZYkR2U3NKTGVCWk9XQzd1UlpoN3RjamJ4ODJubFYyMEJaOF9fY2VYZEh2Nl94N3JWOC1ob1JVVjlRMUV5eGM1UVY4NlRTU0RzQ0dLcVE3cXZyU3ZxYXkzLTZEMHZOUE5vSlpJaTJQZ04wT2JjdlNjYXl2bGl3?oc=5",
+      "source": "IndexBox",
+      "published_at": "2026-12-12T23:51:07+00:00",
+      "original_url": "https://www.indexbox.io/ko/blog/nugget-ice-machine-market-forecast-to-2035-driven-by-foodservice-modernization-and-demand-for-chewable-ice/"
+    },
+    {
+      "title": "치킨 6조각 7900원, 피자 한 조각 2990원…혼밥족 잡으려 작아진 외식 메뉴",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14Tkl2WDJyX2VxZkExVkFnOXh3LU9iUG1lNTRlN0NZSGJ4emxrRkpWZTl4YUNXaGxyaTFDVHlWUlZUZ0VJUjhOLV9pYWFKVW1FMlE2NTJlOGPSAVRBVV95cUxNOWF1UVUtUi1EMndpTGdtRGhBWGwxb1lNSFNQQWFtSWhiVko4WDNMRElxZ29UR2tzSG51RERCU080cDB2dERkdklic1VRMkdiaWxWWF8?oc=5",
+      "source": "세계일보",
+      "published_at": "2026-12-12T22:10:00+00:00",
+      "original_url": "https://www.segye.com/newsView/20261213501448"
+    },
     {
       "title": "연말 맞아 외식업계 이어지는 기부 행렬…소비와 나눔 연결",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12TzZLODZPRHdDOTExdFBqRUNGLWswX0VTVUxFYktSY29sNTZwb1NDYVJod0NFR3dPVXlSU3NiZF85MmhLV0VXVEtUQ2hZVm1jSHlrY0FBallZYTVwM2h6NGFfQm0ydVVSUjFiRg?oc=5",
@@ -29,63 +43,9 @@ export const snapshot = {
       "source": "데일리팝",
       "published_at": "2026-12-11T02:11:00+00:00",
       "original_url": "https://www.dailypop.kr/news/articleView.html?idxno=105693"
-    },
-    {
-      "title": "풀무원, 외식간편식 브랜드 ‘본격’ 출범…\"2028년 시장 선도 목표\"",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jSXVENVVTNXA2YUkyU3U2aF8zM2ZIREtKcXBrWWNnaVdLbnlRMkRqUXZsbmw5Q1FqQjIzaWNSRVc2cGcxdkNITmhrUmxKMmEwMmt0LXh2NjBTOFNkaHIzR0MyZ2M0TE9pWkJNbjRXU3pzZw?oc=5",
-      "source": "인더스트리뉴스",
-      "published_at": "2026-12-11T01:58:14+00:00",
-      "original_url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91325"
-    },
-    {
-      "title": "‘한국의 치폴레’ 타코부스, 홍콩 소호에 해외 1호점 개점...글로벌 외식시장 진출",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91ajZqYWNTSFBfaTRaVF9iZDFiRk5zbmNRUVVhV1JpNEdRR3N2UmwybjFvLS0zeXozN3FhZ2FMbVFDS0tFUXRraGZWMTBhZndVbi1rSDRsTHJJY3VwUExfcTliSkpNc0lUcnJZeExCM3Yzby16QWhONVVvalk?oc=5",
-      "source": "글로벌에픽",
-      "published_at": "2026-12-11T01:21:00+00:00",
-      "original_url": "https://www.globalepic.co.kr/view.php?ud=2026121109510964749aeda69934_29"
     }
   ],
   "history": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PWUdnTnRReTV6cmNBdWQ2cjFiaVprTnN3Y2txbXBrcVI4NGFSSTR2LXRHYjdKOFpCUDdwdDZzNlJvd1J2QTZCc3QwQU5HT0JFbFl5YmtmX3UzdDdBNU1pYWNxTTBvWk5zR0EtOGZtR2NiZw?oc=5",
-      "title": "농식품부·aT, 11월 식품외식산업 전망 행사 개최",
-      "published_at": "2026-10-13T08:01:41+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kZmd3SU1ieEx6OTN1U2ZBTFVsbFlyUGNjNmQ3TWRnYlN0VXZQdWplTXVQYTZiVXV6N2h6c1ZUZ2VKMDJQSm15MndjeElSa2tVcFFCMy15TGtlNzVMWWZ0clBhX0MtMEp1N2fSAWpBVV95cUxPZGZnd0lNYnhMejkzdVNmQUxVbGxZclBjYzZkN01kZ2JTdFV2UHVqZU11UGE2YlV1ejdoenNWVGdlSjAyUEpteTJ3Y3hJUmtrVXBRQjMteUxrZTc1TFlmdHJQYV9DLTBKdTdn?oc=5",
-      "title": "2027 식품외식산업 전망 행사, 11월 코엑스서... 올해는 중계 없이 현장에서만",
-      "published_at": "2026-10-13T07:29:25+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yaEVVeVY0THhJYkxYTHBQTy1kWVBlM09meE1VZ1Q1RmFiVGFZNWNPR0dTa2Vwak50TFB4b0RpRW9YdHM0ejRhZkcxdFk5N0txd3FqQlJITldjS1lZaWJUTWZ0c3lJZk1WQU9B?oc=5",
-      "title": "2027 식품외식산업 전망 행사 11월 개최",
-      "published_at": "2026-10-13T07:22:12+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tTldSRV9FTEZyMndHeDJUOGtuc0NmRzRaUTdKRkNkUDA1WDU0bFQ2ZGdiWUhpcmE5RU1uUjNpZ041WTRPaWZkMnVSWUJYM1ByNVp3ZXhnc3d3YjRWVUJUYQ?oc=5",
-      "title": "aT, 내년 ‘식품외식산업 전망’ 11월 4~5일 개최",
-      "published_at": "2026-10-13T07:09:54+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wRzBiQ0J2aHpJQWswdS00VENZU1dwZVpYQ0Jpbkg0ckw4dzUzQ2JnaDNmRG1BMDVLVi0wNjhNb1F5YnQ3ZE5QSl92dTJqRmlDQVRQaTc5NkYwZzJVR3hpNDlPbWxnUmVNeEU4MFBB?oc=5",
-      "title": "“기술과 가치가 만든 미래 밥상”…aT, ‘2027 식품외식산업 전망’ 11월 4~5일 개최",
-      "published_at": "2026-10-13T06:15:46+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04TE1UQzdtNWN6Wm44by1JOVR1X3d1dGRaNm5RUHNzTU1pSGFrcW1nX2w2MF8tVGhIUVFHNEVKbFJxUjhScmlSMnM0dURjOEJMWm5fbjZJazVWSFVoNlYwcUdiUHdnbzVaOUl1ZDJn?oc=5",
-      "title": "‘2027 식품외식산업 전망’ 11월 4~5일 코엑스서 개최",
-      "published_at": "2026-10-13T23:26:47+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5saWgtQ2xYUERhWjJkYlVVYWgydVd1b1lSUGJMVWphaVFNei1Od0Z1RkxuXzYtcDFKa0RuWG1RVmQ0ajRyMEFpcEhVYUFsUEZidDhyYTBhczJpVFY4WXFOcXRwZnUzTkVpbTZoZA?oc=5",
-      "title": "2027 식품·외식시장, 어디서 기회 찾을까…K-푸드 수출부터 AI·소비 변화까지",
-      "published_at": "2026-10-13T06:33:00+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10XzNCZ3ZoWUdHNy02WHNKZzhBaXpLUm81QTRRUi1vSnJqZ1NHYXg3c3dBY1dSV0x5ZDg1elBRbnJxMzdPRlhFNl81N0tjNHpwdkJzcU5ERmZ3SHgwRXFCc3FCOHFFMUM2Yzh5TQ?oc=5",
-      "title": "일본 정부, 외식업계 요청 '식사권 지원' 보류 방침…식품 소비세 인하에 업계 반발 예상",
-      "published_at": "2026-10-14T03:03:10+00:00"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zRExSWGhTQklULW1uVWJBemJpTkRBNll2eUZsNG04eUdUcUFqTDVzWHpDMlBMa05zTnJmMUVPUmhpSnhWaVVxZHR5YzBIbUxnTzRjZDBCVHpBN0NuRW9OMmNFWlZ3ZW5w?oc=5",
       "title": "농협경제지주·CJ프레시웨이, 전국 유치원 급식에 ‘농협안심한우’ 공급…학교·외식시장 확대 추진",
@@ -95,11 +55,6 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhUnNPQWdMTEsyR3dKYS1mdjl1OUhGbnpvWUdkemxFLXNITElsTnRzTHc3X0htOXhNcWs2R1lONHlfdldXQlBjOEgxZ3hUeTR5VFBJZE1B?oc=5",
       "title": "용봉동 치킨, 외식 소비 트렌드 변화 속 맛과 가성비 갖춘 치킨 전문점 관심",
       "published_at": "2026-10-15T06:19:26+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiQ3hSWlpobmZJR0NlT0VwODlVWnJDd3RJMkZJVU5CLXNhVE1sR2ZWR1ZGVjRCZlpuMGhmTzJJUWZJcXJqbnFXR1B2UlM?oc=5",
-      "title": "한국농수산식품유통공사, ‘2027 식품외식산업 전망’ 개최",
-      "published_at": "2026-10-13T09:13:23+00:00"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5TXFYaGZidjlfQTdDb29ZbkFVekhzbjVMeGV0Uzh5ZUJlZlBSclY2QlllZndVS0ZuNjlzcVJLZThKcThUdmZSTWY5TU9nYl9iVERkbld6NkpPbmNwSDBEVDEtOGd4X0RGU0pldmc5cw?oc=5",
@@ -1140,6 +1095,16 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9EdktidklWcDNZZU82ZFpGeFNHS2tQbWlQbnRBUEVSUnlHQURHcGJwTzhNci1rUDZqQ2ptT2djQmVIOVpmTDBBUFNFcjFMMDNTWFR2d0lvaXA3OWlycFVkNnhkNlpSMTBTOUlkRjduMW9DQQ?oc=5",
       "title": "프랜차이즈 밖으로 눈 돌린 더본코리아…‘TBK 소스’로 해외 식품시장 공략",
       "published_at": "2026-12-11T05:30:00+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdmQxek9sNDVaOUlhbzRqbTBvRm9KOFU3dGxpdTYybHdfSy1tTmF1TnNNeEk3N0QzUkJEdzJmUXdvZWh4RzRYQWNIOHNneTc1Y21JRndlQXZNTFh4WVhmM0FZYkR2U3NKTGVCWk9XQzd1UlpoN3RjamJ4ODJubFYyMEJaOF9fY2VYZEh2Nl94N3JWOC1ob1JVVjlRMUV5eGM1UVY4NlRTU0RzQ0dLcVE3cXZyU3ZxYXkzLTZEMHZOUE5vSlpJaTJQZ04wT2JjdlNjYXl2bGl3?oc=5",
+      "title": "2035년 너겟 아이스 머신 시장 전망: 외식 인프라 현대화와 씹는 얼음 수요가 성장 견인",
+      "published_at": "2026-12-12T23:51:07+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14Tkl2WDJyX2VxZkExVkFnOXh3LU9iUG1lNTRlN0NZSGJ4emxrRkpWZTl4YUNXaGxyaTFDVHlWUlZUZ0VJUjhOLV9pYWFKVW1FMlE2NTJlOGPSAVRBVV95cUxNOWF1UVUtUi1EMndpTGdtRGhBWGwxb1lNSFNQQWFtSWhiVko4WDNMRElxZ29UR2tzSG51RERCU080cDB2dERkdklic1VRMkdiaWxWWF8?oc=5",
+      "title": "치킨 6조각 7900원, 피자 한 조각 2990원…혼밥족 잡으려 작아진 외식 메뉴",
+      "published_at": "2026-12-12T22:10:00+00:00"
     }
   ],
   "new_articles": 0
