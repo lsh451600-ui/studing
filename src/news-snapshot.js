@@ -1,7 +1,21 @@
 export const snapshot = {
-  "updated_at": "2026-12-13T03:59:54.284890+00:00",
+  "updated_at": "2026-12-14T03:25:25.045047+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
+    {
+      "title": "삼진어묵, 中 럭셔리 호텔 식탁 오른다…프리미엄 외식시장 공략",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE12Z0NLVVBWRnR3WHp1ajJYZWo1MzhpczFKc0p3U3FvVW1wR3FmV01qcllkM2Q0S3d5dnBZZXhyM3lUNDFCZ2hoaHNOODJnd2JGRGxubVk4Q0NHZFpIblljZ242bF9pY3o3Yk82a2tFQ29oZw?oc=5",
+      "source": "인더스트리뉴스",
+      "published_at": "2026-12-14T03:01:25+00:00",
+      "original_url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91448"
+    },
+    {
+      "title": "목원대 외식조리·제과제빵학과, 시장 상인들 도왔다",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TRXJ5YjRjb0Zja0VUYTZzSF9mMnAyTEtSYWRudGZpbkcxYURQNE1qWUxEM0Z2cHlfVEp0OE5vQUUyVjZIWGhta2ZBNmxxQXJSdFBnRlRKdWk1allUcnNVZtIBeEFVX3lxTE9uQ2FyQS1yNGNsRkNQbnN3LVFnaHM5Tkl4a2NyMUVYbkpmNmpIN0Utbm1wdWx0b2pVTTE3ZkF3SjNxZWliNUhPN1NseXpWdXcybHl3UGhvYUsxLUZoRkpLQXlVcmkwTktHTURNemdYU0xFdmpacEcxNQ?oc=5",
+      "source": "뉴시스",
+      "published_at": "2026-12-14T00:48:13+00:00",
+      "original_url": "https://www.newsis.com/view/NISX20261214_0003907357"
+    },
     {
       "title": "2035년 너겟 아이스 머신 시장 전망: 외식 인프라 현대화와 씹는 얼음 수요가 성장 견인",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdmQxek9sNDVaOUlhbzRqbTBvRm9KOFU3dGxpdTYybHdfSy1tTmF1TnNNeEk3N0QzUkJEdzJmUXdvZWh4RzRYQWNIOHNneTc1Y21JRndlQXZNTFh4WVhmM0FZYkR2U3NKTGVCWk9XQzd1UlpoN3RjamJ4ODJubFYyMEJaOF9fY2VYZEh2Nl94N3JWOC1ob1JVVjlRMUV5eGM1UVY4NlRTU0RzQ0dLcVE3cXZyU3ZxYXkzLTZEMHZOUE5vSlpJaTJQZ04wT2JjdlNjYXl2bGl3?oc=5",
@@ -29,20 +43,6 @@ export const snapshot = {
       "source": "중앙이코노미뉴스",
       "published_at": "2026-12-11T05:30:00+00:00",
       "original_url": "https://www.joongangenews.com/news/articleView.html?idxno=570564"
-    },
-    {
-      "title": "풀무원, 외식간편식 브랜드 '본격' 론칭…프리미엄 시장 공략 박차",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1dDQyWE1QbHMwdHFLbnJPRDFEMEFSbjFMX1lYNW1wS25pUDZwWG5yelY0TWduajFEWnMxUUhFT3h2VU9lNDIxYkdaYlpTZTFwNTZRaUlxNVZKRXNqbmNNLXNDelpxUkhqUHBUOXpwRGk?oc=5",
-      "source": "비즈중앙",
-      "published_at": "2026-12-11T02:15:31+00:00",
-      "original_url": "https://www.bizjoongang.co.kr/news/articleView.html?idxno=55770"
-    },
-    {
-      "title": "풀무원, 왜 지금 RMR 시장에 뛰어들까…'한 끼' 넘어 외식 수요까지 잡는다 [솔로이코노미]",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlaHlBMG0zRE9iQlNpODNMZFhSUE1DNVl2OWFoT0dMZUVsSVg1NlNoUjdvLWFvV0RMSzZIbW9qSzQwMFYzZUloczFycFN5c3lxLVAtTm84a0VseHdCSFdHWDRtdHlwWnk5?oc=5",
-      "source": "데일리팝",
-      "published_at": "2026-12-11T02:11:00+00:00",
-      "original_url": "https://www.dailypop.kr/news/articleView.html?idxno=105693"
     }
   ],
   "history": [
@@ -65,16 +65,6 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Cb09GbzBleU9oWmdyV3V0WkIzQjhVUFFiNlh2X2JzTVZQajFZMi1jcFRxcnh4RmFjZjRiQ2xsODlvaWNTV1JiWExrVENXdFlMM2dzWVhSQVZXdHlYZWhJMmdiMmlfaXh4Tk9FYmpMNWnSAXRBVV95cUxOdXEwOTBjdUN3UjZSdS0zN1dGVDl2RTczU1dnaldFZC1HNEl4QnVhaE1LaDdQQ1JXRVNfc1NHQjJzUzVRNm5tRk1Vb1JKQUM2UWxjcmpwNFc0dzhNSnlKNGxnVzRZR1QzT3RHc1YtMXpmVWIzRQ?oc=5",
       "title": "치솟는 외식물가에 '배달 특화' 등 사업전략 다시 짜는 외식업계",
       "published_at": "2026-10-15T21:30:00+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DR0RkQmIxVHhCUjlXa2hSdGlUcFZWbC0tRVdFWVVFamh6NGlFRmNwaGVVT2hNaUxNR2VHQVVaaGFDcDNBNzI3VndRSUJ1SnVtRDZYVk9HYkRYM0NlVTJSZDdaM1JROVd1Z0E?oc=5",
-      "title": "식품·외식산업 미래 전략 한자리에",
-      "published_at": "2026-10-15T02:24:48+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OVExyRy1oaTNqbWRFNVJTc2Q4NTJzNWpZVHFfWU1PSG01QWpvckktLXI2SUQzMHVYZEFLcldFUS1QRmV1Ql9ZalY4VVBWUGNJQnNheU04VHo?oc=5",
-      "title": "[주목할 만한 코조 외식 뉴스 #147] 77개 매장에서 379개 매장으로 급성장, 골드만삭스가 인수한 버거킹의 쾌속 진격――매출 1,200억 엔 '모스버거 추월'을 사정권에 둔 노무라 카즈히로 사장의 승산과 '피클 11장'에서 엿보는 체험형 마케팅의 진수｜佐藤 こうぞう",
-      "published_at": "2026-10-14T21:59:19+00:00"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rd1A2cDdIaXozYkJoWlZCdWJ0cFhnS1pVYXVRd2czSVlSSVlhR0Vtb1VLQVJGaDV3aTFtUVl6aWVYaUtSMXp0LVE5UWZfYTJmRGRXMkxLUXNxbVBqT2Nkd9IBeEFVX3lxTE52bVEyXzdTLUhJNkVkWTloRE4wMWN3TDlKQjNQTFlXQ29QX2hrN2VwaTlTajlmdDNDaHhtZHNDTDg0Q3NBSXltT1hIRVhld1RZTXdFSXNTaVhxYnVEQ2hiQUV1aGtYNWVZV1pWZ0drb0JUT2JWTGdVZA?oc=5",
@@ -1105,7 +1095,17 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14Tkl2WDJyX2VxZkExVkFnOXh3LU9iUG1lNTRlN0NZSGJ4emxrRkpWZTl4YUNXaGxyaTFDVHlWUlZUZ0VJUjhOLV9pYWFKVW1FMlE2NTJlOGPSAVRBVV95cUxNOWF1UVUtUi1EMndpTGdtRGhBWGwxb1lNSFNQQWFtSWhiVko4WDNMRElxZ29UR2tzSG51RERCU080cDB2dERkdklic1VRMkdiaWxWWF8?oc=5",
       "title": "치킨 6조각 7900원, 피자 한 조각 2990원…혼밥족 잡으려 작아진 외식 메뉴",
       "published_at": "2026-12-12T22:10:00+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TRXJ5YjRjb0Zja0VUYTZzSF9mMnAyTEtSYWRudGZpbkcxYURQNE1qWUxEM0Z2cHlfVEp0OE5vQUUyVjZIWGhta2ZBNmxxQXJSdFBnRlRKdWk1allUcnNVZtIBeEFVX3lxTE9uQ2FyQS1yNGNsRkNQbnN3LVFnaHM5Tkl4a2NyMUVYbkpmNmpIN0Utbm1wdWx0b2pVTTE3ZkF3SjNxZWliNUhPN1NseXpWdXcybHl3UGhvYUsxLUZoRkpLQXlVcmkwTktHTURNemdYU0xFdmpacEcxNQ?oc=5",
+      "title": "목원대 외식조리·제과제빵학과, 시장 상인들 도왔다",
+      "published_at": "2026-12-14T00:48:13+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE12Z0NLVVBWRnR3WHp1ajJYZWo1MzhpczFKc0p3U3FvVW1wR3FmV01qcllkM2Q0S3d5dnBZZXhyM3lUNDFCZ2hoaHNOODJnd2JGRGxubVk4Q0NHZFpIblljZ242bF9pY3o3Yk82a2tFQ29oZw?oc=5",
+      "title": "삼진어묵, 中 럭셔리 호텔 식탁 오른다…프리미엄 외식시장 공략",
+      "published_at": "2026-12-14T03:01:25+00:00"
     }
   ],
-  "new_articles": 0
+  "new_articles": 1
 };
