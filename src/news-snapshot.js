@@ -1,80 +1,55 @@
 export const snapshot = {
-  "updated_at": "2026-12-14T03:25:25.045047+00:00",
+  "updated_at": "2026-12-15T09:39:12.224217+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
     {
-      "title": "삼진어묵, 中 럭셔리 호텔 식탁 오른다…프리미엄 외식시장 공략",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE12Z0NLVVBWRnR3WHp1ajJYZWo1MzhpczFKc0p3U3FvVW1wR3FmV01qcllkM2Q0S3d5dnBZZXhyM3lUNDFCZ2hoaHNOODJnd2JGRGxubVk4Q0NHZFpIblljZ242bF9pY3o3Yk82a2tFQ29oZw?oc=5",
-      "source": "인더스트리뉴스",
-      "published_at": "2026-12-14T03:01:25+00:00",
-      "original_url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91448"
+      "title": "고물가·증시 스트레스 '불맛'으로 훌훌~식품·외식기업 신상 러시",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Nek1fNDk3OEI3X3I4QlBZTllpUXhZVVAwTTM0b3RMT0xqSm9qaEd6Q010TVVoMUFTaldUenpvdzg2UUE4OXBKMm9sdFVHMGJocmx4dzh1MHhscXpySHRxdm5ERWdOZw?oc=5",
+      "source": "싱글리스트",
+      "published_at": "2026-12-15T05:51:39+00:00",
+      "original_url": "https://www.slist.kr/news/articleView.html?idxno=789804"
     },
     {
-      "title": "목원대 외식조리·제과제빵학과, 시장 상인들 도왔다",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TRXJ5YjRjb0Zja0VUYTZzSF9mMnAyTEtSYWRudGZpbkcxYURQNE1qWUxEM0Z2cHlfVEp0OE5vQUUyVjZIWGhta2ZBNmxxQXJSdFBnRlRKdWk1allUcnNVZtIBeEFVX3lxTE9uQ2FyQS1yNGNsRkNQbnN3LVFnaHM5Tkl4a2NyMUVYbkpmNmpIN0Utbm1wdWx0b2pVTTE3ZkF3SjNxZWliNUhPN1NseXpWdXcybHl3UGhvYUsxLUZoRkpLQXlVcmkwTktHTURNemdYU0xFdmpacEcxNQ?oc=5",
-      "source": "뉴시스",
-      "published_at": "2026-12-14T00:48:13+00:00",
-      "original_url": "https://www.newsis.com/view/NISX20261214_0003907357"
+      "title": "컴퓨터·생필품·외식값이 하반기 물가 올렸다… 한은 \"상당기간 목표 상회\"",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON0JucE9fQWRNRDJKcXJoZVpaMlllMUVoMkRnSklvcktwMDhtWjFmd1Q4UG9sWGlFcVdQWDFCV29VZnRJN3U2WUh4a2EwQWs5T29ZV1gwQ2NicnZ1RVJVb2cxVm5sQ0l2SW84UG1qUHdSZVN0SUFsb0ZiZElZSlRyX2QyUlQ2QQ?oc=5",
+      "source": "Chosunbiz",
+      "published_at": "2026-12-15T05:03:45+00:00",
+      "original_url": "https://biz.chosun.com/policy/policy_sub/2026/12/15/PRTNU3P3SVCCZE7PINXDBVTPW4/"
     },
     {
-      "title": "2035년 너겟 아이스 머신 시장 전망: 외식 인프라 현대화와 씹는 얼음 수요가 성장 견인",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdmQxek9sNDVaOUlhbzRqbTBvRm9KOFU3dGxpdTYybHdfSy1tTmF1TnNNeEk3N0QzUkJEdzJmUXdvZWh4RzRYQWNIOHNneTc1Y21JRndlQXZNTFh4WVhmM0FZYkR2U3NKTGVCWk9XQzd1UlpoN3RjamJ4ODJubFYyMEJaOF9fY2VYZEh2Nl94N3JWOC1ob1JVVjlRMUV5eGM1UVY4NlRTU0RzQ0dLcVE3cXZyU3ZxYXkzLTZEMHZOUE5vSlpJaTJQZ04wT2JjdlNjYXl2bGl3?oc=5",
-      "source": "IndexBox",
-      "published_at": "2026-12-12T23:51:07+00:00",
-      "original_url": "https://www.indexbox.io/ko/blog/nugget-ice-machine-market-forecast-to-2035-driven-by-foodservice-modernization-and-demand-for-chewable-ice/"
+      "title": "외식·프랜차이즈 해법 한자리에…내년 4월 코엑스서 프랜차이즈 창업·산업 박람회",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1halVhMllHek42elU1bWFhalFWaDNXUUgyVDlmOF9lODNIbVRlQzVQT3c5bXhEMTd4eGxCV2RhVHJsQjlSb2g0VS1ONF9rWnNfZlBBVTJETlRveVZ6NFZMU2JDN0JDRmlXTUphWA?oc=5",
+      "source": "식품저널 foodnews",
+      "published_at": "2026-12-15T01:50:00+00:00",
+      "original_url": "https://www.foodnews.co.kr/news/articleView.html?idxno=121418"
     },
     {
-      "title": "치킨 6조각 7900원, 피자 한 조각 2990원…혼밥족 잡으려 작아진 외식 메뉴",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14Tkl2WDJyX2VxZkExVkFnOXh3LU9iUG1lNTRlN0NZSGJ4emxrRkpWZTl4YUNXaGxyaTFDVHlWUlZUZ0VJUjhOLV9pYWFKVW1FMlE2NTJlOGPSAVRBVV95cUxNOWF1UVUtUi1EMndpTGdtRGhBWGwxb1lNSFNQQWFtSWhiVko4WDNMRElxZ29UR2tzSG51RERCU080cDB2dERkdklic1VRMkdiaWxWWF8?oc=5",
-      "source": "세계일보",
-      "published_at": "2026-12-12T22:10:00+00:00",
-      "original_url": "https://www.segye.com/newsView/20261213501448"
+      "title": "[2026 결산 외식·HMR] 벼랑 끝 외식업, 7조 HMR 시장의 질주",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01ZjFpNmtBVjlnRmZDTnRpOW9MZ296b1hQZVdjR09OdFhmTkhCM0l3U0NDV0pNdEcwcXhvdjJMQnVGTnRQTGQtWlpVNzhqcmRHQ045Qm5nUDN3VXVUcFduYkEwMExmZ9IBakFVX3lxTE1MS0dzZzhoNC11Xy1La3dFZ1ZXNmpIallUWEdlSFRLQ19vME1rV0czNzhNZG9JNml5V2tPOFJKQUxJZW13aHpEWUJfTmgxYkxHWFhCOGFHVXlRYTNETnBzcXpOR1VXbzFDSlE?oc=5",
+      "source": "센트럴경제",
+      "published_at": "2026-12-15T00:29:06+00:00",
+      "original_url": "https://www.newskr.kr/news/articleView.html?idxno=108877"
     },
     {
-      "title": "연말 맞아 외식업계 이어지는 기부 행렬…소비와 나눔 연결",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12TzZLODZPRHdDOTExdFBqRUNGLWswX0VTVUxFYktSY29sNTZwb1NDYVJod0NFR3dPVXlSU3NiZF85MmhLV0VXVEtUQ2hZVm1jSHlrY0FBallZYTVwM2h6NGFfQm0ydVVSUjFiRg?oc=5",
-      "source": "한국사회복지저널",
-      "published_at": "2026-12-11T08:44:31+00:00",
-      "original_url": "https://www.ksw-news.com/news/articleView.html?idxno=3075308"
+      "title": "삼진어묵, 中 JW메리어트 뷔페 오른다…프리미엄 외식시장 공략",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQy1GeXZZOVZINXZCbkN4ckNNR2tPcjJPN3FFaDZaQlJnQWcyNDlRUWJQRm44WWFTbkwwbzR2ZUQzMUh1b19kUDRoN01uT3hiSnBZMC0xeW9hb183Z0N6a3JwTGhCdkRHV2tHcExrMUcxYnBuS1VMQzdjek1PNkxzRw?oc=5",
+      "source": "이데일리",
+      "published_at": "2026-12-15T00:26:28+00:00",
+      "original_url": "https://www.edaily.co.kr/News/Read?newsId=02177926645678848&mediaCodeNo=257"
     },
     {
-      "title": "프랜차이즈 밖으로 눈 돌린 더본코리아…‘TBK 소스’로 해외 식품시장 공략",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9EdktidklWcDNZZU82ZFpGeFNHS2tQbWlQbnRBUEVSUnlHQURHcGJwTzhNci1rUDZqQ2ptT2djQmVIOVpmTDBBUFNFcjFMMDNTWFR2d0lvaXA3OWlycFVkNnhkNlpSMTBTOUlkRjduMW9DQQ?oc=5",
-      "source": "중앙이코노미뉴스",
-      "published_at": "2026-12-11T05:30:00+00:00",
-      "original_url": "https://www.joongangenews.com/news/articleView.html?idxno=570564"
+      "title": "K-치킨, 해외 외식시장 공략 가속…BBQ·교촌·bhc 출점 경쟁 잰걸음",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FUzZxOFlLc1RFSlpIdWFvTWZiS2pUcWREUVBxX0RMaDhuWnl3WU9KNEh5RVdzLXg2UGpDMHVpakY0YmNJMmlCNVlJMTA5SWlpNTFzdV9qdnVxOXNqWjFMVWp2eDExdw?oc=5",
+      "source": "푸드투데이",
+      "published_at": "2026-12-14T08:39:19+00:00",
+      "original_url": "https://www.foodtoday.or.kr/news/article.html?no=210613"
     }
   ],
   "history": [
     {
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zRExSWGhTQklULW1uVWJBemJpTkRBNll2eUZsNG04eUdUcUFqTDVzWHpDMlBMa05zTnJmMUVPUmhpSnhWaVVxZHR5YzBIbUxnTzRjZDBCVHpBN0NuRW9OMmNFWlZ3ZW5w?oc=5",
-      "title": "농협경제지주·CJ프레시웨이, 전국 유치원 급식에 ‘농협안심한우’ 공급…학교·외식시장 확대 추진",
-      "published_at": "2026-10-15T07:19:08+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhUnNPQWdMTEsyR3dKYS1mdjl1OUhGbnpvWUdkemxFLXNITElsTnRzTHc3X0htOXhNcWs2R1lONHlfdldXQlBjOEgxZ3hUeTR5VFBJZE1B?oc=5",
-      "title": "용봉동 치킨, 외식 소비 트렌드 변화 속 맛과 가성비 갖춘 치킨 전문점 관심",
-      "published_at": "2026-10-15T06:19:26+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5TXFYaGZidjlfQTdDb29ZbkFVekhzbjVMeGV0Uzh5ZUJlZlBSclY2QlllZndVS0ZuNjlzcVJLZThKcThUdmZSTWY5TU9nYl9iVERkbld6NkpPbmNwSDBEVDEtOGd4X0RGU0pldmc5cw?oc=5",
-      "title": "[트렌드] 햄버거집도 아침밥 판다 외식업계에 부는 ‘모닝 전쟁’",
-      "published_at": "2026-10-16T07:02:23+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Cb09GbzBleU9oWmdyV3V0WkIzQjhVUFFiNlh2X2JzTVZQajFZMi1jcFRxcnh4RmFjZjRiQ2xsODlvaWNTV1JiWExrVENXdFlMM2dzWVhSQVZXdHlYZWhJMmdiMmlfaXh4Tk9FYmpMNWnSAXRBVV95cUxOdXEwOTBjdUN3UjZSdS0zN1dGVDl2RTczU1dnaldFZC1HNEl4QnVhaE1LaDdQQ1JXRVNfc1NHQjJzUzVRNm5tRk1Vb1JKQUM2UWxjcmpwNFc0dzhNSnlKNGxnVzRZR1QzT3RHc1YtMXpmVWIzRQ?oc=5",
-      "title": "치솟는 외식물가에 '배달 특화' 등 사업전략 다시 짜는 외식업계",
-      "published_at": "2026-10-15T21:30:00+00:00"
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rd1A2cDdIaXozYkJoWlZCdWJ0cFhnS1pVYXVRd2czSVlSSVlhR0Vtb1VLQVJGaDV3aTFtUVl6aWVYaUtSMXp0LVE5UWZfYTJmRGRXMkxLUXNxbVBqT2Nkd9IBeEFVX3lxTE52bVEyXzdTLUhJNkVkWTloRE4wMWN3TDlKQjNQTFlXQ29QX2hrN2VwaTlTajlmdDNDaHhtZHNDTDg0Q3NBSXltT1hIRVhld1RZTXdFSXNTaVhxYnVEQ2hiQUV1aGtYNWVZV1pWZ0drb0JUT2JWTGdVZA?oc=5",
       "title": "관절부터 체취까지…식품·외식업계, 소비력 잡는다[큰손 액티브시니어②]",
       "published_at": "2026-10-17T02:00:00+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdjk3VnNhcjVqdV9iSlNmMGlwSi1VcFRGZ1hWS1AxSmQtVHhJZEh3U0JVMmdkelZubnA1ZEFQbUpoYVpEQXFNTWpwdV9pMmF0cUFuNzBCRzFyTm5LWDNzR3BVN3ZTZmFlVkVFOHBTN0dTb05EMkJ3R3lleWJsblZ6SERHb0I0QVFKaG9lX3pXbkVzOUU?oc=5",
-      "title": "레이캬비크에서 가장 저렴하면서 맛있는 가성비 좋은 식당 10곳",
-      "published_at": "2026-10-15T07:00:00+00:00"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oZVQteVM0VDg3ZXBvdDc3X0JEdDZVZHdSRi1kRUlkN19CRk1va2RKLXF2dW0tXzZwVXRWcHdXRjA1VkV1NVhkbi1Wb1NoVnJQZVItdlpwRGlvd2N3ZVJfeWFfUlVoMTA?oc=5",
@@ -1105,7 +1080,37 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE12Z0NLVVBWRnR3WHp1ajJYZWo1MzhpczFKc0p3U3FvVW1wR3FmV01qcllkM2Q0S3d5dnBZZXhyM3lUNDFCZ2hoaHNOODJnd2JGRGxubVk4Q0NHZFpIblljZ242bF9pY3o3Yk82a2tFQ29oZw?oc=5",
       "title": "삼진어묵, 中 럭셔리 호텔 식탁 오른다…프리미엄 외식시장 공략",
       "published_at": "2026-12-14T03:01:25+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Nek1fNDk3OEI3X3I4QlBZTllpUXhZVVAwTTM0b3RMT0xqSm9qaEd6Q010TVVoMUFTaldUenpvdzg2UUE4OXBKMm9sdFVHMGJocmx4dzh1MHhscXpySHRxdm5ERWdOZw?oc=5",
+      "title": "고물가·증시 스트레스 '불맛'으로 훌훌~식품·외식기업 신상 러시",
+      "published_at": "2026-12-15T05:51:39+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON0JucE9fQWRNRDJKcXJoZVpaMlllMUVoMkRnSklvcktwMDhtWjFmd1Q4UG9sWGlFcVdQWDFCV29VZnRJN3U2WUh4a2EwQWs5T29ZV1gwQ2NicnZ1RVJVb2cxVm5sQ0l2SW84UG1qUHdSZVN0SUFsb0ZiZElZSlRyX2QyUlQ2QQ?oc=5",
+      "title": "컴퓨터·생필품·외식값이 하반기 물가 올렸다… 한은 \"상당기간 목표 상회\"",
+      "published_at": "2026-12-15T05:03:45+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1halVhMllHek42elU1bWFhalFWaDNXUUgyVDlmOF9lODNIbVRlQzVQT3c5bXhEMTd4eGxCV2RhVHJsQjlSb2g0VS1ONF9rWnNfZlBBVTJETlRveVZ6NFZMU2JDN0JDRmlXTUphWA?oc=5",
+      "title": "외식·프랜차이즈 해법 한자리에…내년 4월 코엑스서 프랜차이즈 창업·산업 박람회",
+      "published_at": "2026-12-15T01:50:00+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01ZjFpNmtBVjlnRmZDTnRpOW9MZ296b1hQZVdjR09OdFhmTkhCM0l3U0NDV0pNdEcwcXhvdjJMQnVGTnRQTGQtWlpVNzhqcmRHQ045Qm5nUDN3VXVUcFduYkEwMExmZ9IBakFVX3lxTE1MS0dzZzhoNC11Xy1La3dFZ1ZXNmpIallUWEdlSFRLQ19vME1rV0czNzhNZG9JNml5V2tPOFJKQUxJZW13aHpEWUJfTmgxYkxHWFhCOGFHVXlRYTNETnBzcXpOR1VXbzFDSlE?oc=5",
+      "title": "[2026 결산 외식·HMR] 벼랑 끝 외식업, 7조 HMR 시장의 질주",
+      "published_at": "2026-12-15T00:29:06+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQy1GeXZZOVZINXZCbkN4ckNNR2tPcjJPN3FFaDZaQlJnQWcyNDlRUWJQRm44WWFTbkwwbzR2ZUQzMUh1b19kUDRoN01uT3hiSnBZMC0xeW9hb183Z0N6a3JwTGhCdkRHV2tHcExrMUcxYnBuS1VMQzdjek1PNkxzRw?oc=5",
+      "title": "삼진어묵, 中 JW메리어트 뷔페 오른다…프리미엄 외식시장 공략",
+      "published_at": "2026-12-15T00:26:28+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FUzZxOFlLc1RFSlpIdWFvTWZiS2pUcWREUVBxX0RMaDhuWnl3WU9KNEh5RVdzLXg2UGpDMHVpakY0YmNJMmlCNVlJMTA5SWlpNTFzdV9qdnVxOXNqWjFMVWp2eDExdw?oc=5",
+      "title": "K-치킨, 해외 외식시장 공략 가속…BBQ·교촌·bhc 출점 경쟁 잰걸음",
+      "published_at": "2026-12-14T08:39:19+00:00"
     }
   ],
-  "new_articles": 1
+  "new_articles": 0
 };
