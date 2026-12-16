@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-15T09:39:12.224217+00:00",
+  "updated_at": "2026-12-16T05:39:40.471598+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
+    {
+      "title": "신계용 과천시장 제1호 식품안심구역 지정…안전한 외식환경 조성",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTdUtfQWQ4WGw2RENYekd4LTRFQXIydVV1TjBhaFlmc2J0X052ZkNQZmswaVZOVU4yZFliNUVDWkdEMzZIUTBjZWF4bUZtZjNfQm11cDlCaU5yQdIBWEFVX3lxTE5oVC02ZEhTUGtObVBwTXBhOVU1ZWxUN3d1bGxYVW5oSTAyenBadXpGbjd6UXY2Q0k4ZWxOUTJJVmxPS0FlTEpXaElKcU5PMkhkQWp5a2lLOUc?oc=5",
+      "source": "아주경제",
+      "published_at": "2026-12-16T04:40:35+00:00",
+      "original_url": "https://www.ajunews.com/view/20261216132638027"
+    },
+    {
+      "title": "새해엔 떡국, 여름엔 반계탕…176만 그릇에 드러난 외식 소비의 변화",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YRUhHaVRubTBrODlaajBDVzNWNmhJaE1FNEVKYU9PZkRmN0VMQ19QVUQ4SWJFdjQ2aVAzX2hhN3ZXRzFrblU2VXE5T24zY2Zz?oc=5",
+      "source": "세계일보",
+      "published_at": "2026-12-15T23:20:33+00:00",
+      "original_url": "https://m.segye.com/view/20261216503435"
+    },
     {
       "title": "고물가·증시 스트레스 '불맛'으로 훌훌~식품·외식기업 신상 러시",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Nek1fNDk3OEI3X3I4QlBZTllpUXhZVVAwTTM0b3RMT0xqSm9qaEd6Q010TVVoMUFTaldUenpvdzg2UUE4OXBKMm9sdFVHMGJocmx4dzh1MHhscXpySHRxdm5ERWdOZw?oc=5",
@@ -29,28 +43,9 @@
       "source": "센트럴경제",
       "published_at": "2026-12-15T00:29:06+00:00",
       "original_url": "https://www.newskr.kr/news/articleView.html?idxno=108877"
-    },
-    {
-      "title": "삼진어묵, 中 JW메리어트 뷔페 오른다…프리미엄 외식시장 공략",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQy1GeXZZOVZINXZCbkN4ckNNR2tPcjJPN3FFaDZaQlJnQWcyNDlRUWJQRm44WWFTbkwwbzR2ZUQzMUh1b19kUDRoN01uT3hiSnBZMC0xeW9hb183Z0N6a3JwTGhCdkRHV2tHcExrMUcxYnBuS1VMQzdjek1PNkxzRw?oc=5",
-      "source": "이데일리",
-      "published_at": "2026-12-15T00:26:28+00:00",
-      "original_url": "https://www.edaily.co.kr/News/Read?newsId=02177926645678848&mediaCodeNo=257"
-    },
-    {
-      "title": "K-치킨, 해외 외식시장 공략 가속…BBQ·교촌·bhc 출점 경쟁 잰걸음",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FUzZxOFlLc1RFSlpIdWFvTWZiS2pUcWREUVBxX0RMaDhuWnl3WU9KNEh5RVdzLXg2UGpDMHVpakY0YmNJMmlCNVlJMTA5SWlpNTFzdV9qdnVxOXNqWjFMVWp2eDExdw?oc=5",
-      "source": "푸드투데이",
-      "published_at": "2026-12-14T08:39:19+00:00",
-      "original_url": "https://www.foodtoday.or.kr/news/article.html?no=210613"
     }
   ],
   "history": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rd1A2cDdIaXozYkJoWlZCdWJ0cFhnS1pVYXVRd2czSVlSSVlhR0Vtb1VLQVJGaDV3aTFtUVl6aWVYaUtSMXp0LVE5UWZfYTJmRGRXMkxLUXNxbVBqT2Nkd9IBeEFVX3lxTE52bVEyXzdTLUhJNkVkWTloRE4wMWN3TDlKQjNQTFlXQ29QX2hrN2VwaTlTajlmdDNDaHhtZHNDTDg0Q3NBSXltT1hIRVhld1RZTXdFSXNTaVhxYnVEQ2hiQUV1aGtYNWVZV1pWZ0drb0JUT2JWTGdVZA?oc=5",
-      "title": "관절부터 체취까지…식품·외식업계, 소비력 잡는다[큰손 액티브시니어②]",
-      "published_at": "2026-10-17T02:00:00+00:00"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oZVQteVM0VDg3ZXBvdDc3X0JEdDZVZHdSRi1kRUlkN19CRk1va2RKLXF2dW0tXzZwVXRWcHdXRjA1VkV1NVhkbi1Wb1NoVnJQZVItdlpwRGlvd2N3ZVJfeWFfUlVoMTA?oc=5",
       "title": "\"1만원으로 한 끼 외식 어렵다\"…물가 고공행진",
@@ -1110,6 +1105,16 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FUzZxOFlLc1RFSlpIdWFvTWZiS2pUcWREUVBxX0RMaDhuWnl3WU9KNEh5RVdzLXg2UGpDMHVpakY0YmNJMmlCNVlJMTA5SWlpNTFzdV9qdnVxOXNqWjFMVWp2eDExdw?oc=5",
       "title": "K-치킨, 해외 외식시장 공략 가속…BBQ·교촌·bhc 출점 경쟁 잰걸음",
       "published_at": "2026-12-14T08:39:19+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTdUtfQWQ4WGw2RENYekd4LTRFQXIydVV1TjBhaFlmc2J0X052ZkNQZmswaVZOVU4yZFliNUVDWkdEMzZIUTBjZWF4bUZtZjNfQm11cDlCaU5yQdIBWEFVX3lxTE5oVC02ZEhTUGtObVBwTXBhOVU1ZWxUN3d1bGxYVW5oSTAyenBadXpGbjd6UXY2Q0k4ZWxOUTJJVmxPS0FlTEpXaElKcU5PMkhkQWp5a2lLOUc?oc=5",
+      "title": "신계용 과천시장 제1호 식품안심구역 지정…안전한 외식환경 조성",
+      "published_at": "2026-12-16T04:40:35+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YRUhHaVRubTBrODlaajBDVzNWNmhJaE1FNEVKYU9PZkRmN0VMQ19QVUQ4SWJFdjQ2aVAzX2hhN3ZXRzFrblU2VXE5T24zY2Zz?oc=5",
+      "title": "새해엔 떡국, 여름엔 반계탕…176만 그릇에 드러난 외식 소비의 변화",
+      "published_at": "2026-12-15T23:20:33+00:00"
     }
   ],
   "new_articles": 0
