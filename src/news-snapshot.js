@@ -1,7 +1,28 @@
 export const snapshot = {
-  "updated_at": "2026-12-17T04:57:31.975529+00:00",
+  "updated_at": "2026-12-17T17:44:43.675044+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
+    {
+      "title": "'오늘N' 슬기로운 외식생활, 60가지 메뉴 즐기는 김해 가성비 한식뷔페",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBITVhJU0NDT1pJOTN3TV81MmFCOE8wS2RYS0JCZ1BVcHFnZHM3aDFEWjZjMnRNa18wZnhKeTRGZ2FHSHJqck43WklzaVZnOV9zYWRlbVQ2Tm9wT1VwYU1DX3BiRjVDa2ljVnlaRHBrMVFGZw?oc=5",
+      "source": "중앙이코노미뉴스",
+      "published_at": "2026-12-17T07:29:32+00:00",
+      "original_url": "https://www.joongangenews.com/news/articleView.html?idxno=571806"
+    },
+    {
+      "title": "외식비 부담에 마트 델리로…대형마트 '한 끼 시장' 공략",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MNjRyaXEzRlNOR2tDQndTMTQtZXlHdFdqdlRWUHNlSzg1Q0toLW1tVWFCVklQczA4WGJnTXg2THJRdGZxS2w5ZUhTVUxlUQ?oc=5",
+      "source": "전자신문",
+      "published_at": "2026-12-17T06:39:00+00:00",
+      "original_url": "https://www.etnews.com/20261217000298"
+    },
+    {
+      "title": "고물가에 대형마트 델리 매출 쑥…외식 대체 '한 끼 시장' 정조준",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zV0NaMm5DU2JtRlBaeHdWRXB0eGY5NHdrZjdJbF9DWWNjUndzSWJXOENjRnNnUE5Qb0FiQ2o1STBUMG51VjRFYmNoOUstN2lDUi15R0VzQ0NralVtOGVuNUZkRmQ?oc=5",
+      "source": "Dosya Haber",
+      "published_at": "2026-12-16T14:20:00+00:00",
+      "original_url": "https://dosyahaber.com/post/ko-3fbe65f4-17537384611334"
+    },
     {
       "title": "[가치소비] “1천원 커피부터 반값 외식·굿즈까지”…고물가 연말, 외식·카페·배달업계 ‘실속+재미’ 승부수",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51WE9VTGEtX2ViTF90RmxISjZCc3BTeUZ6eFpJampTZ3ZRNXhNWS1KYmtzWTVwZ25oUDVaMl9CX2kzTGt4cmVNUWg0RkZLYmN1ak9SYlFscGRNWFZHZHQ4Vzlja0djUTU5WExMU3VXWdIBc0FVX3lxTFA0UzFVVExySElpV08zRmxGMkxRQnBWTW9oYnB4eUYxNXctaS1CblpWMktOamtUdmxtX19tczBpS0dOM1VBRzBqX3lZdklIc1J6YjlBVl9tX3ZCSmdjbnJ3a1ltOERLQXBVbk96MDBpS1ZtTms?oc=5",
@@ -22,27 +43,6 @@ export const snapshot = {
       "source": "허프포스트코리아",
       "published_at": "2026-12-16T08:30:59+00:00",
       "original_url": "https://www.huffingtonpost.kr/article/262987"
-    },
-    {
-      "title": "‘어벤져스’ 개봉에 굿즈 시장도 들썩…유통·외식업계, 마블 팬덤 공략",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jQkhsenAxd2huZmFfbDJhN1Zfam1MM210STVHNHRsMVpYSHFvME84bnZvTlVibWdWdzNyaGlJVFhlLTdGYVVzV2w4ZnRJNXpKUlJvMUpXS2gtWlo3X3lEMTBleUczOEc4b2RLZg?oc=5",
-      "source": "뉴시안",
-      "published_at": "2026-12-16T07:28:26+00:00",
-      "original_url": "https://www.newsian.co.kr/news/articleView.html?idxno=103342"
-    },
-    {
-      "title": "신계용 과천시장 제1호 식품안심구역 지정…안전한 외식환경 조성",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTdUtfQWQ4WGw2RENYekd4LTRFQXIydVV1TjBhaFlmc2J0X052ZkNQZmswaVZOVU4yZFliNUVDWkdEMzZIUTBjZWF4bUZtZjNfQm11cDlCaU5yQdIBWEFVX3lxTE5oVC02ZEhTUGtObVBwTXBhOVU1ZWxUN3d1bGxYVW5oSTAyenBadXpGbjd6UXY2Q0k4ZWxOUTJJVmxPS0FlTEpXaElKcU5PMkhkQWp5a2lLOUc?oc=5",
-      "source": "아주경제",
-      "published_at": "2026-12-16T04:40:35+00:00",
-      "original_url": "https://www.ajunews.com/view/20261216132638027"
-    },
-    {
-      "title": "새해엔 떡국, 여름엔 반계탕…176만 그릇에 드러난 외식 소비의 변화",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YRUhHaVRubTBrODlaajBDVzNWNmhJaE1FNEVKYU9PZkRmN0VMQ19QVUQ4SWJFdjQ2aVAzX2hhN3ZXRzFrblU2VXE5T24zY2Zz?oc=5",
-      "source": "세계일보",
-      "published_at": "2026-12-15T23:20:33+00:00",
-      "original_url": "https://m.segye.com/view/20261216503435"
     }
   ],
   "history": [
@@ -1130,6 +1130,21 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WUjhoelF3cU82MnFBWU5kSERBMFZaVFdBX3lQdkM0V1BldkF1Z1dHaHhaS1E3TW45d0U2b3NUZkZxSGdTc0xUa1otNkZlczNmVHRQU2lBaGJkTUFVeEJYR1FyZVY2VHFZYUV6TkhJbEs0VkdKc3ZN?oc=5",
       "title": "중국 상하이 김밥집 운영 93년생 한국인 대표가 전한 중국 외식시장의 변화",
       "published_at": "2026-12-16T12:44:23+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBITVhJU0NDT1pJOTN3TV81MmFCOE8wS2RYS0JCZ1BVcHFnZHM3aDFEWjZjMnRNa18wZnhKeTRGZ2FHSHJqck43WklzaVZnOV9zYWRlbVQ2Tm9wT1VwYU1DX3BiRjVDa2ljVnlaRHBrMVFGZw?oc=5",
+      "title": "'오늘N' 슬기로운 외식생활, 60가지 메뉴 즐기는 김해 가성비 한식뷔페",
+      "published_at": "2026-12-17T07:29:32+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MNjRyaXEzRlNOR2tDQndTMTQtZXlHdFdqdlRWUHNlSzg1Q0toLW1tVWFCVklQczA4WGJnTXg2THJRdGZxS2w5ZUhTVUxlUQ?oc=5",
+      "title": "외식비 부담에 마트 델리로…대형마트 '한 끼 시장' 공략",
+      "published_at": "2026-12-17T06:39:00+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zV0NaMm5DU2JtRlBaeHdWRXB0eGY5NHdrZjdJbF9DWWNjUndzSWJXOENjRnNnUE5Qb0FiQ2o1STBUMG51VjRFYmNoOUstN2lDUi15R0VzQ0NralVtOGVuNUZkRmQ?oc=5",
+      "title": "고물가에 대형마트 델리 매출 쑥…외식 대체 '한 끼 시장' 정조준",
+      "published_at": "2026-12-16T14:20:00+00:00"
     }
   ],
   "new_articles": 0
