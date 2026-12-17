@@ -1,7 +1,21 @@
 export const snapshot = {
-  "updated_at": "2026-12-16T20:51:11.167168+00:00",
+  "updated_at": "2026-12-17T04:57:31.975529+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
+    {
+      "title": "[가치소비] “1천원 커피부터 반값 외식·굿즈까지”…고물가 연말, 외식·카페·배달업계 ‘실속+재미’ 승부수",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51WE9VTGEtX2ViTF90RmxISjZCc3BTeUZ6eFpJampTZ3ZRNXhNWS1KYmtzWTVwZ25oUDVaMl9CX2kzTGt4cmVNUWg0RkZLYmN1ak9SYlFscGRNWFZHZHQ4Vzlja0djUTU5WExMU3VXWdIBc0FVX3lxTFA0UzFVVExySElpV08zRmxGMkxRQnBWTW9oYnB4eUYxNXctaS1CblpWMktOamtUdmxtX19tczBpS0dOM1VBRzBqX3lZdklIc1J6YjlBVl9tX3ZCSmdjbnJ3a1ltOERLQXBVbk96MDBpS1ZtTms?oc=5",
+      "source": "가치소비뉴스 컨슈머와이드",
+      "published_at": "2026-12-16T13:11:26+00:00",
+      "original_url": "https://www.consumerwide.com/news/articleView.html?idxno=67638"
+    },
+    {
+      "title": "중국 상하이 김밥집 운영 93년생 한국인 대표가 전한 중국 외식시장의 변화",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WUjhoelF3cU82MnFBWU5kSERBMFZaVFdBX3lQdkM0V1BldkF1Z1dHaHhaS1E3TW45d0U2b3NUZkZxSGdTc0xUa1otNkZlczNmVHRQU2lBaGJkTUFVeEJYR1FyZVY2VHFZYUV6TkhJbEs0VkdKc3ZN?oc=5",
+      "source": "https://www.celebinfluencernews.com/",
+      "published_at": "2026-12-16T12:44:23+00:00",
+      "original_url": "https://www.celebinfluencernews.com/news/articleView.html?idxno=1769"
+    },
     {
       "title": "[허프 트렌드] K-푸드 세계로 나가려면 '손맛'에만 의존할 수 없다 : 외식업계 수출확대 열쇠는 조리 표준화와 AI 자동화",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9yRVhoMTdXamhjTl9DNHVsS1FXeGVaRDM2VS1Rdk42UFhJdVcxQ0tubndKYzh4X3I3Yk10cEdDSHJteU4yblB4Z01rNDd2enNXdU9zV3h5dw?oc=5",
@@ -29,28 +43,9 @@ export const snapshot = {
       "source": "세계일보",
       "published_at": "2026-12-15T23:20:33+00:00",
       "original_url": "https://m.segye.com/view/20261216503435"
-    },
-    {
-      "title": "고물가·증시 스트레스 '불맛'으로 훌훌~식품·외식기업 신상 러시",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Nek1fNDk3OEI3X3I4QlBZTllpUXhZVVAwTTM0b3RMT0xqSm9qaEd6Q010TVVoMUFTaldUenpvdzg2UUE4OXBKMm9sdFVHMGJocmx4dzh1MHhscXpySHRxdm5ERWdOZw?oc=5",
-      "source": "싱글리스트",
-      "published_at": "2026-12-15T05:51:39+00:00",
-      "original_url": "https://www.slist.kr/news/articleView.html?idxno=789804"
-    },
-    {
-      "title": "컴퓨터·생필품·외식값이 하반기 물가 올렸다… 한은 \"상당기간 목표 상회\"",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON0JucE9fQWRNRDJKcXJoZVpaMlllMUVoMkRnSklvcktwMDhtWjFmd1Q4UG9sWGlFcVdQWDFCV29VZnRJN3U2WUh4a2EwQWs5T29ZV1gwQ2NicnZ1RVJVb2cxVm5sQ0l2SW84UG1qUHdSZVN0SUFsb0ZiZElZSlRyX2QyUlQ2QQ?oc=5",
-      "source": "Chosunbiz",
-      "published_at": "2026-12-15T05:03:45+00:00",
-      "original_url": "https://biz.chosun.com/policy/policy_sub/2026/12/15/PRTNU3P3SVCCZE7PINXDBVTPW4/"
     }
   ],
   "history": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oZVQteVM0VDg3ZXBvdDc3X0JEdDZVZHdSRi1kRUlkN19CRk1va2RKLXF2dW0tXzZwVXRWcHdXRjA1VkV1NVhkbi1Wb1NoVnJQZVItdlpwRGlvd2N3ZVJfeWFfUlVoMTA?oc=5",
-      "title": "\"1만원으로 한 끼 외식 어렵다\"…물가 고공행진",
-      "published_at": "2026-10-18T00:59:00+00:00"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sN25MMmRHN1NMZTNLNDFtQ01STzRRWkZGYVFvbjRsWmZoZTNYRUxSYUxJVDA4VFBRdFdxNzNmcEJUamZUazQ1NXdQa3g1d2xJMUlNN3FfdE9pRFFERkRQbGxwUU5TZw?oc=5",
       "title": "북한, 신의주·함흥·원산 등 11곳에 대형 불고기 식당 준공…경기 개선으로 육류소비 증가 가능성",
@@ -1125,6 +1120,16 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jQkhsenAxd2huZmFfbDJhN1Zfam1MM210STVHNHRsMVpYSHFvME84bnZvTlVibWdWdzNyaGlJVFhlLTdGYVVzV2w4ZnRJNXpKUlJvMUpXS2gtWlo3X3lEMTBleUczOEc4b2RLZg?oc=5",
       "title": "‘어벤져스’ 개봉에 굿즈 시장도 들썩…유통·외식업계, 마블 팬덤 공략",
       "published_at": "2026-12-16T07:28:26+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51WE9VTGEtX2ViTF90RmxISjZCc3BTeUZ6eFpJampTZ3ZRNXhNWS1KYmtzWTVwZ25oUDVaMl9CX2kzTGt4cmVNUWg0RkZLYmN1ak9SYlFscGRNWFZHZHQ4Vzlja0djUTU5WExMU3VXWdIBc0FVX3lxTFA0UzFVVExySElpV08zRmxGMkxRQnBWTW9oYnB4eUYxNXctaS1CblpWMktOamtUdmxtX19tczBpS0dOM1VBRzBqX3lZdklIc1J6YjlBVl9tX3ZCSmdjbnJ3a1ltOERLQXBVbk96MDBpS1ZtTms?oc=5",
+      "title": "[가치소비] “1천원 커피부터 반값 외식·굿즈까지”…고물가 연말, 외식·카페·배달업계 ‘실속+재미’ 승부수",
+      "published_at": "2026-12-16T13:11:26+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WUjhoelF3cU82MnFBWU5kSERBMFZaVFdBX3lQdkM0V1BldkF1Z1dHaHhaS1E3TW45d0U2b3NUZkZxSGdTc0xUa1otNkZlczNmVHRQU2lBaGJkTUFVeEJYR1FyZVY2VHFZYUV6TkhJbEs0VkdKc3ZN?oc=5",
+      "title": "중국 상하이 김밥집 운영 93년생 한국인 대표가 전한 중국 외식시장의 변화",
+      "published_at": "2026-12-16T12:44:23+00:00"
     }
   ],
   "new_articles": 0
