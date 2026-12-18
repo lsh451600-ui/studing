@@ -1,5 +1,5 @@
 export const snapshot = {
-  "updated_at": "2026-12-17T17:44:43.675044+00:00",
+  "updated_at": "2026-12-18T04:21:09.177603+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
     {
@@ -46,11 +46,6 @@ export const snapshot = {
     }
   ],
   "history": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sN25MMmRHN1NMZTNLNDFtQ01STzRRWkZGYVFvbjRsWmZoZTNYRUxSYUxJVDA4VFBRdFdxNzNmcEJUamZUazQ1NXdQa3g1d2xJMUlNN3FfdE9pRFFERkRQbGxwUU5TZw?oc=5",
-      "title": "북한, 신의주·함흥·원산 등 11곳에 대형 불고기 식당 준공…경기 개선으로 육류소비 증가 가능성",
-      "published_at": "2026-10-19T00:08:51+00:00"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13ZWdQc2ZKSmxpanhJMDQ2UDV2T1F5aWppZmFJblpWOGR1UG5Wak9FZEx4dFgzZGhqUTA1MUpsOGZQbERhOUFoQ1NScTR3U2I2MDJBUkZNaHBoMTBNMmVnWHY5UzUwWWZO?oc=5",
       "title": "서울 외식물가 폭등, 비빔밥 가격 1만2천원 돌파하며 '비상'",
