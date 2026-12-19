@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-19T04:16:13.306149+00:00",
+  "updated_at": "2026-12-19T16:38:42.402889+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
+    {
+      "title": "\"식품·외식업계, 푸드테크·K푸드로 고물가 돌파구 삼아야\"",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1UY21aV29zeU5xQkdQbkZuYXhLOTE4TFNKblhsQlc1d3RoMjkwbXlIU2NBQmc5cnN1OURsXzRyOWRtbmFOeExGNDg1T0p4MTNO?oc=5",
+      "source": "세계일보",
+      "published_at": "2026-12-19T11:00:00+00:00",
+      "original_url": "https://m.segye.com/view/20261218513720"
+    },
     {
       "title": "뜨끈한 국물부터 제철 딸기까지…외식업계, 연말 소비심리 잡는다[이번주 Eat템]",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fZHZuUmZ6UEpIRDZVdXZaakF0ajBINFlZWXdDY1dBY2FyT21VSlM4dWNfaXpsdGc3RkVqSEFIZlVyaHRqbXRGX3NudzN6VUh6ZFJFdXpyOXBqckRBeUtj?oc=5",
@@ -36,13 +43,6 @@
       "source": "Dosya Haber",
       "published_at": "2026-12-16T14:20:00+00:00",
       "original_url": "https://dosyahaber.com/post/ko-3fbe65f4-17537384611334"
-    },
-    {
-      "title": "[가치소비] “1천원 커피부터 반값 외식·굿즈까지”…고물가 연말, 외식·카페·배달업계 ‘실속+재미’ 승부수",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51WE9VTGEtX2ViTF90RmxISjZCc3BTeUZ6eFpJampTZ3ZRNXhNWS1KYmtzWTVwZ25oUDVaMl9CX2kzTGt4cmVNUWg0RkZLYmN1ak9SYlFscGRNWFZHZHQ4Vzlja0djUTU5WExMU3VXWdIBc0FVX3lxTFA0UzFVVExySElpV08zRmxGMkxRQnBWTW9oYnB4eUYxNXctaS1CblpWMktOamtUdmxtX19tczBpS0dOM1VBRzBqX3lZdklIc1J6YjlBVl9tX3ZCSmdjbnJ3a1ltOERLQXBVbk96MDBpS1ZtTms?oc=5",
-      "source": "가치소비뉴스 컨슈머와이드",
-      "published_at": "2026-12-16T13:11:26+00:00",
-      "original_url": "https://www.consumerwide.com/news/articleView.html?idxno=67638"
     }
   ],
   "history": [
@@ -50,11 +50,6 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44eEdmSjdVZmhCcGFmS2JEWWQyM1JtRjNYX2tmSXR3M0hrV29yRkJXSkxObzdzUHdPR0RwLXRhS2xOQ0xiVTViQWZVT1Z4T1YzM2htRy1iRlVWdw?oc=5",
       "title": "더본코리아 새마을식당, 美 진출 3년 만에 월평균 매출 70% 성장…",
       "published_at": "2026-10-20T22:46:21+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NQldBTEJHYlNaZnFndmFweGVMdWpqWG15aXJWWGNDbXFfTXpjeENLVF9MMHFGR2FoVVlvc2RJXy1Yd01TYWFZOEMxUmNGYnJzTXpIWUVJYVFRcHRoczBCbVRpNNIBY0FVX3lxTE5NQldBTEJHYlNaZnFndmFweGVMdWpqWG15aXJWWGNDbXFfTXpjeENLVF9MMHFGR2FoVVlvc2RJXy1Yd01TYWFZOEMxUmNGYnJzTXpIWUVJYVFRcHRoczBCbVRpNA?oc=5",
-      "title": "캐치테이블, ‘스시 오마카세’ 소비 트렌드 공개 “반짝 유행 넘어 단골 외식으로”",
-      "published_at": "2026-10-20T15:24:00+00:00"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vQU1sUk9iMlg2a2hQak5Yc0VTU1R5UHVyeENUZG1DSzI2bUtWdjhxUU4zdWQ4S0ZXMWFSM3hfY3FnWHdaTjNBLTFaQ29TUU1jUmdUNjNkWERQcDN6a2V4bmRVYmx2M2N2VE1TMTRR?oc=5",
@@ -1090,6 +1085,11 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fZHZuUmZ6UEpIRDZVdXZaakF0ajBINFlZWXdDY1dBY2FyT21VSlM4dWNfaXpsdGc3RkVqSEFIZlVyaHRqbXRGX3NudzN6VUh6ZFJFdXpyOXBqckRBeUtj?oc=5",
       "title": "뜨끈한 국물부터 제철 딸기까지…외식업계, 연말 소비심리 잡는다[이번주 Eat템]",
       "published_at": "2026-12-18T22:30:00+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1UY21aV29zeU5xQkdQbkZuYXhLOTE4TFNKblhsQlc1d3RoMjkwbXlIU2NBQmc5cnN1OURsXzRyOWRtbmFOeExGNDg1T0p4MTNO?oc=5",
+      "title": "\"식품·외식업계, 푸드테크·K푸드로 고물가 돌파구 삼아야\"",
+      "published_at": "2026-12-19T11:00:00+00:00"
     }
   ],
   "new_articles": 0
