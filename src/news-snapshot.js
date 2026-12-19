@@ -1,7 +1,14 @@
 export const snapshot = {
-  "updated_at": "2026-12-18T17:28:50.384575+00:00",
+  "updated_at": "2026-12-19T04:16:13.306149+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
+    {
+      "title": "뜨끈한 국물부터 제철 딸기까지…외식업계, 연말 소비심리 잡는다[이번주 Eat템]",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fZHZuUmZ6UEpIRDZVdXZaakF0ajBINFlZWXdDY1dBY2FyT21VSlM4dWNfaXpsdGc3RkVqSEFIZlVyaHRqbXRGX3NudzN6VUh6ZFJFdXpyOXBqckRBeUtj?oc=5",
+      "source": "뉴스1",
+      "published_at": "2026-12-18T22:30:00+00:00",
+      "original_url": "https://www.news1.kr/industry/distribution/6390545"
+    },
     {
       "title": "[커피가격 브리프] 12월 3주, 외식 커피 체감물가 확대",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5STEdKN2N0cldTaXNkZHpVU2ZSc0FfOGxyVFJrVGF2OFhILXVnUElVZ3dIdEY5cWZhSDZBb2M0WW1hbklwRHJiaDhjYmwtZS1qd1ZSLU91UnFadklOY21Kdy1Eb2tpOHlsa3FBMg?oc=5",
@@ -36,36 +43,9 @@ export const snapshot = {
       "source": "가치소비뉴스 컨슈머와이드",
       "published_at": "2026-12-16T13:11:26+00:00",
       "original_url": "https://www.consumerwide.com/news/articleView.html?idxno=67638"
-    },
-    {
-      "title": "중국 상하이 김밥집 운영 93년생 한국인 대표가 전한 중국 외식시장의 변화",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WUjhoelF3cU82MnFBWU5kSERBMFZaVFdBX3lQdkM0V1BldkF1Z1dHaHhaS1E3TW45d0U2b3NUZkZxSGdTc0xUa1otNkZlczNmVHRQU2lBaGJkTUFVeEJYR1FyZVY2VHFZYUV6TkhJbEs0VkdKc3ZN?oc=5",
-      "source": "https://www.celebinfluencernews.com/",
-      "published_at": "2026-12-16T12:44:23+00:00",
-      "original_url": "https://www.celebinfluencernews.com/news/articleView.html?idxno=1769"
     }
   ],
   "history": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUWEhhc1M1b1dHdXhsTW1sT0xpZDNFU05PZFdydlAycExwSHdJNFFmeG5FdnNteHVNVmRlUGJEZXhJcXhNbTVvRXlVeG9SbXlvQnNHRVpTYWs5MUw4UzROWl90Uk9Xdw?oc=5",
-      "title": "샘표, 프랑스 디종서 요리 클래스 진행→수협, ‘흑백요리사’와 해외 외식 시장 공략",
-      "published_at": "2026-10-20T02:54:25+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMSy11MDllbnpZZDlLWlJWUGhOSUFUY2M4WnZxdzZlZi00dnJpcW5FWU45SUpmUmpfakNOUUkyZGFBOWZYWVlYVTlVOE9Yb2tyWURSWkRWdl9GdmtXSzRNTHRfOTJfTm9wSEo40gFrQVVfeXFMUExLLXUwOWVuellkOUtaUlZQaE5JQVRjYzhadnF3NmVmLTR2cmlxbkVZTjlJSmZSal9qQ05RSTJkYUE5ZlhZWVhVOVU4T1hva3JZRFJaRFZ2X0Z2a1dLNE1MdF85Ml9Ob3BISjg?oc=5",
-      "title": "윤병태 나주시장 “나주 음식문화, 미식관광·외식산업 핵심 경쟁력으로 키울 것”",
-      "published_at": "2026-10-20T02:44:25+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43UU5OS25KQzhSM29sdy0yVFVzVU53TjRFbFFuNTBOdUwyak5DR1gwSlRNZFpENHdLQ21CR2ZLNTlMUWZFeGdydUNhQ3VGRU5mQUZyOFllUlJfMDVGdU9kUlYzelZNM3NJTlNWbXpmQVhndXBC0gF0QVVfeXFMTjdRTk5LbkpDOFIzb2x3LTJUVXNVTndONEVsUW41ME51TDJqTkNHWDBKVE1kWkQ0d0tDbUJHZks1OUxRZkV4Z3J1Q2FDdUZFTmZBRnI4WWVSUl8wNUZ1T2RSVjN6Vk0zc0lOU1ZtemZBWGd1cEI?oc=5",
-      "title": "bhc, 호찌민 랜드마크 81에 2호점…베트남 외식시장 공략",
-      "published_at": "2026-10-20T00:50:03+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93aXRJck14RkNrS0RCRjMzMjlFelkyRDM3Q0pPZTA0ZTl0Z0VJZHQ3MllxbjRDWVlmckNPT0t3aHF5MGJGTV92WExpbmNRLUw2WHZWVGJTejlEemVhQzlFZi1DVDJLZw?oc=5",
-      "title": "캐치테이블, '스시 오마카세' 소비 트렌드 공개…단골 외식 수요 확대",
-      "published_at": "2026-10-20T00:30:34+00:00"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44eEdmSjdVZmhCcGFmS2JEWWQyM1JtRjNYX2tmSXR3M0hrV29yRkJXSkxObzdzUHdPR0RwLXRhS2xOQ0xiVTViQWZVT1Z4T1YzM2htRy1iRlVWdw?oc=5",
       "title": "더본코리아 새마을식당, 美 진출 3년 만에 월평균 매출 70% 성장…",
@@ -75,11 +55,6 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NQldBTEJHYlNaZnFndmFweGVMdWpqWG15aXJWWGNDbXFfTXpjeENLVF9MMHFGR2FoVVlvc2RJXy1Yd01TYWFZOEMxUmNGYnJzTXpIWUVJYVFRcHRoczBCbVRpNNIBY0FVX3lxTE5NQldBTEJHYlNaZnFndmFweGVMdWpqWG15aXJWWGNDbXFfTXpjeENLVF9MMHFGR2FoVVlvc2RJXy1Yd01TYWFZOEMxUmNGYnJzTXpIWUVJYVFRcHRoczBCbVRpNA?oc=5",
       "title": "캐치테이블, ‘스시 오마카세’ 소비 트렌드 공개 “반짝 유행 넘어 단골 외식으로”",
       "published_at": "2026-10-20T15:24:00+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDVVpEdVNpYXY2LUxXT2VWYzdRdjdLUzVsc21rMW9MRURkc1lGZWpSTVN6WEo5a2JPNmkwd0hVYjdzT3IyZ19PdWd4S2xvQmJ3VmlTRnYzNHR1dDFBTzdfTlNoOVZiZGdIZjlr?oc=5",
-      "title": "수협중앙회, '정호영 셰프'와 국산 수산물 해외 외식 시장 공략",
-      "published_at": "2026-10-20T01:11:00+00:00"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vQU1sUk9iMlg2a2hQak5Yc0VTU1R5UHVyeENUZG1DSzI2bUtWdjhxUU4zdWQ4S0ZXMWFSM3hfY3FnWHdaTjNBLTFaQ29TUU1jUmdUNjNkWERQcDN6a2V4bmRVYmx2M2N2VE1TMTRR?oc=5",
@@ -1110,6 +1085,11 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5STEdKN2N0cldTaXNkZHpVU2ZSc0FfOGxyVFJrVGF2OFhILXVnUElVZ3dIdEY5cWZhSDZBb2M0WW1hbklwRHJiaDhjYmwtZS1qd1ZSLU91UnFadklOY21Kdy1Eb2tpOHlsa3FBMg?oc=5",
       "title": "[커피가격 브리프] 12월 3주, 외식 커피 체감물가 확대",
       "published_at": "2026-12-18T07:19:01+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fZHZuUmZ6UEpIRDZVdXZaakF0ajBINFlZWXdDY1dBY2FyT21VSlM4dWNfaXpsdGc3RkVqSEFIZlVyaHRqbXRGX3NudzN6VUh6ZFJFdXpyOXBqckRBeUtj?oc=5",
+      "title": "뜨끈한 국물부터 제철 딸기까지…외식업계, 연말 소비심리 잡는다[이번주 Eat템]",
+      "published_at": "2026-12-18T22:30:00+00:00"
     }
   ],
   "new_articles": 0
