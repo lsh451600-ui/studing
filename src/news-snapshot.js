@@ -1,7 +1,21 @@
 export const snapshot = {
-  "updated_at": "2026-12-20T16:57:40.198023+00:00",
+  "updated_at": "2026-12-21T04:28:04.134538+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
+    {
+      "title": "\"한끼 1만원 이하 식당 어딘가요?\" 거지맵 확산에…서울시도 나섰다",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR0xITEZPQW5STW01ZjU5YlFLZVZfV0ZTbDZvUDAzUzd5Q2Fxb2Y4djlKMVdWR2RLYlFiUkZRYnR4bFpBSF9zT3dHWDhuQXlLdDk3MlUtdHE3a200LWtXMExkaU9VcG1XRkJPNDJQdnhYSTlRTzdkUUdhdmhPd3JFNQ?oc=5",
+      "source": "이데일리",
+      "published_at": "2026-12-21T00:59:20+00:00",
+      "original_url": "https://www.edaily.co.kr/News/Read?newsId=01807286645680816&mediaCodeNo=257"
+    },
+    {
+      "title": "저렴한 식당 찾는 청년들의 '거지맵' 확산…지자체도 끼니 지원 나서",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iX3pWUFJlOHYwRTRaVnNnTEllc3hyYTdib0QtaEhPVUdqM1liMHlhRkd4LTNhaGJ2ZUVtUDBYM0s0TVM5a0lpTTJ3cHl0d2RMMktDWHhoVzdYV0FiU2NGbVRDTXM?oc=5",
+      "source": "Dosya Haber",
+      "published_at": "2026-12-20T22:46:37+00:00",
+      "original_url": "https://dosyahaber.com/post/ko-fa834f31-17537384616794"
+    },
     {
       "title": "사라지는 동네 밥집…외식소비 K자 양극화",
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBHcTZBb1ZCdHhRYklYV2RDelhRVkRNd0ZTdTgxTnM5T01ES1dRcUpyYldaM2ZGLXlEenlPRnlvd21NLVhhWmc?oc=5",
@@ -29,20 +43,6 @@ export const snapshot = {
       "source": "뉴스1",
       "published_at": "2026-12-18T22:30:00+00:00",
       "original_url": "https://www.news1.kr/industry/distribution/6390545"
-    },
-    {
-      "title": "[커피가격 브리프] 12월 3주, 외식 커피 체감물가 확대",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5STEdKN2N0cldTaXNkZHpVU2ZSc0FfOGxyVFJrVGF2OFhILXVnUElVZ3dIdEY5cWZhSDZBb2M0WW1hbklwRHJiaDhjYmwtZS1qd1ZSLU91UnFadklOY21Kdy1Eb2tpOHlsa3FBMg?oc=5",
-      "source": "센머니",
-      "published_at": "2026-12-18T07:19:01+00:00",
-      "original_url": "https://www.senmoney.co.kr/news/articleView.html?idxno=39480"
-    },
-    {
-      "title": "'오늘N' 슬기로운 외식생활, 60가지 메뉴 즐기는 김해 가성비 한식뷔페",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBITVhJU0NDT1pJOTN3TV81MmFCOE8wS2RYS0JCZ1BVcHFnZHM3aDFEWjZjMnRNa18wZnhKeTRGZ2FHSHJqck43WklzaVZnOV9zYWRlbVQ2Tm9wT1VwYU1DX3BiRjVDa2ljVnlaRHBrMVFGZw?oc=5",
-      "source": "중앙이코노미뉴스",
-      "published_at": "2026-12-17T07:29:32+00:00",
-      "original_url": "https://www.joongangenews.com/news/articleView.html?idxno=571806"
     }
   ],
   "history": [
@@ -50,16 +50,6 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ua0JFN215aWw2X09Ca2Iwd0VXa1Y3Z19kRjdTd09wbUdvZmxBa3lLM014b3V3alUyT0JTX1NVSGVPbXJMVDJzTURvMjFEa0dYNWdFelg1N1RCenE3VHRFRVNYNGdFQkU?oc=5",
       "title": "김치 수출은 늘어나는데 국내 식당선 수입산 구매 증가…해남 배추농가의 고민",
       "published_at": "2026-10-22T07:52:58+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MV3J6Mm9QM250YzlKMHR6TDZoRVFhZjFoM3FoZmtpM2xCU3lGUFU4cFpoOWZEb2xLM2NiMTdKaGxkVThxYXBha1dXRklfSnYzUHk2elF6QTEwRDJTbDVVRGxpQ3Z1d9IBakFVX3lxTE9TZS11d1lFVHdxaGtNeDJSNG5NS0NZZ3RJc2E1cTVuQWdiTkdka24yNk9RY3pjVWFaYm9Hbl9Wd2l6bFhLQ1hjb1MycGVrUHoxVjFwRjQ3Y25fcldoNWYzcmQ4ZXRJSTFlYnc?oc=5",
-      "title": "10개월 만에 24만명 홀렸다…CJ푸드빌 '올리페페', 외식시장 새 라이징스타",
-      "published_at": "2026-10-22T00:19:40+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96bnhkU0ZDTHd1Q1FJN2VERktoT2JSZ3phNFRyb2F5cUlKbWlneUdKbU1VTkpjRHlVbGFfSE9RakhZdEJ6VzRPdVBoeXBSdzdrdjA5M2JmOERTSGw3V18tdU1keVU1eGNiM01yQQ?oc=5",
-      "title": "국산 김치로 농민, 가공·외식업계, 소비자 모두 상생하려면…",
-      "published_at": "2026-10-21T22:35:00+00:00"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ra0MzZ1pDdVk4eWVDWVlFNkhJTDdhYUdvWHhKTUVkNlpUZzI5N1NQcTBXcHoxLXNQczREbUxDNkI5SzJVNmJGeDVDeWh5dy1DSEE2emdUeUY4N1I2a1cyNGdEVWt5dDgw0gFrQVVfeXFMT2hPa0Y0dVZGQUdJNERXbzZWR0l5Sy1tRUttVkJjOWREVzA0aFpzVjVsUVJhckJEN1lwRUdOSmpkdUJidllYNEZzckZOa0R4OHdHRW9VWUVQSkdjUTg1cUtsN3ZMOEE5c292TW8?oc=5",
@@ -1070,7 +1060,17 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBHcTZBb1ZCdHhRYklYV2RDelhRVkRNd0ZTdTgxTnM5T01ES1dRcUpyYldaM2ZGLXlEenlPRnlvd21NLVhhWmc?oc=5",
       "title": "사라지는 동네 밥집…외식소비 K자 양극화",
       "published_at": "2026-12-20T08:17:38+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR0xITEZPQW5STW01ZjU5YlFLZVZfV0ZTbDZvUDAzUzd5Q2Fxb2Y4djlKMVdWR2RLYlFiUkZRYnR4bFpBSF9zT3dHWDhuQXlLdDk3MlUtdHE3a200LWtXMExkaU9VcG1XRkJPNDJQdnhYSTlRTzdkUUdhdmhPd3JFNQ?oc=5",
+      "title": "\"한끼 1만원 이하 식당 어딘가요?\" 거지맵 확산에…서울시도 나섰다",
+      "published_at": "2026-12-21T00:59:20+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iX3pWUFJlOHYwRTRaVnNnTEllc3hyYTdib0QtaEhPVUdqM1liMHlhRkd4LTNhaGJ2ZUVtUDBYM0s0TVM5a0lpTTJ3cHl0d2RMMktDWHhoVzdYV0FiU2NGbVRDTXM?oc=5",
+      "title": "저렴한 식당 찾는 청년들의 '거지맵' 확산…지자체도 끼니 지원 나서",
+      "published_at": "2026-12-20T22:46:37+00:00"
     }
   ],
-  "new_articles": 1
+  "new_articles": 0
 };
