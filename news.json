@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-21T04:28:04.134538+00:00",
+  "updated_at": "2026-12-21T20:52:39.681545+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
+    {
+      "title": "외식물가 상승 해법은 사모펀드 투자점검·시장감시…안정 길 찾는다:동아경제신문 & daenews.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzVm1lX0p6cmJYN3dXbzQ2OHl6XzNDaXpXTnF1LWNSN3M4UzZtT0xMeEJ5T19YNWJ5YVhSLVZYWDNsRkJPdXJwM0FOWjNlUWhjX1IzNjJOVWxuUF82V2M5M05B0gFiQVVfeXFMUHNWbWVfSnpyYlg3d1dvNDY4eXpfM0NpeldOcXUtY1I3czhTNm1PTEx4QnlPX1g1YnlhWFItVlhYM2xGQk91cnAzQU5aM2VRaGNfUjM2Mk5VbG5QXzZXYzkzTkE?oc=5",
+      "source": "동아경제",
+      "published_at": "2026-12-21T09:06:28+00:00",
+      "original_url": "https://www.daenews.co.kr/sub_read_amp.html?uid=27437"
+    },
+    {
+      "title": "환율 숨 고르기에도 유가 80달러대, 외식 물가 오름세 지속",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuQS1STWVhN29EY080bnNYV01vVUh0Qk5sbXlKOE1NeVdUUVNVVzBFOGFLV3NWUHZQVlc0SDhxQWM0bklBSU4tV1g5YTZINzJ1MkQwTDRNWFVFeTh4akdzUjJjZnhYZUN5T1lQUA?oc=5",
+      "source": "센머니",
+      "published_at": "2026-12-21T07:52:00+00:00",
+      "original_url": "https://www.senmoney.co.kr/news/articleView.html?idxno=39587"
+    },
     {
       "title": "\"한끼 1만원 이하 식당 어딘가요?\" 거지맵 확산에…서울시도 나섰다",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR0xITEZPQW5STW01ZjU5YlFLZVZfV0ZTbDZvUDAzUzd5Q2Fxb2Y4djlKMVdWR2RLYlFiUkZRYnR4bFpBSF9zT3dHWDhuQXlLdDk3MlUtdHE3a200LWtXMExkaU9VcG1XRkJPNDJQdnhYSTlRTzdkUUdhdmhPd3JFNQ?oc=5",
@@ -29,28 +43,9 @@
       "source": "시장경제신문",
       "published_at": "2026-12-20T02:46:45+00:00",
       "original_url": "https://www.meconomynews.com/news/articleView.html?idxno=205069"
-    },
-    {
-      "title": "\"식품·외식업계, 푸드테크·K푸드로 고물가 돌파구 삼아야\"",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1UY21aV29zeU5xQkdQbkZuYXhLOTE4TFNKblhsQlc1d3RoMjkwbXlIU2NBQmc5cnN1OURsXzRyOWRtbmFOeExGNDg1T0p4MTNO?oc=5",
-      "source": "세계일보",
-      "published_at": "2026-12-19T11:00:00+00:00",
-      "original_url": "https://m.segye.com/view/20261218513720"
-    },
-    {
-      "title": "뜨끈한 국물부터 제철 딸기까지…외식업계, 연말 소비심리 잡는다[이번주 Eat템]",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fZHZuUmZ6UEpIRDZVdXZaakF0ajBINFlZWXdDY1dBY2FyT21VSlM4dWNfaXpsdGc3RkVqSEFIZlVyaHRqbXRGX3NudzN6VUh6ZFJFdXpyOXBqckRBeUtj?oc=5",
-      "source": "뉴스1",
-      "published_at": "2026-12-18T22:30:00+00:00",
-      "original_url": "https://www.news1.kr/industry/distribution/6390545"
     }
   ],
   "history": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ua0JFN215aWw2X09Ca2Iwd0VXa1Y3Z19kRjdTd09wbUdvZmxBa3lLM014b3V3alUyT0JTX1NVSGVPbXJMVDJzTURvMjFEa0dYNWdFelg1N1RCenE3VHRFRVNYNGdFQkU?oc=5",
-      "title": "김치 수출은 늘어나는데 국내 식당선 수입산 구매 증가…해남 배추농가의 고민",
-      "published_at": "2026-10-22T07:52:58+00:00"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ra0MzZ1pDdVk4eWVDWVlFNkhJTDdhYUdvWHhKTUVkNlpUZzI5N1NQcTBXcHoxLXNQczREbUxDNkI5SzJVNmJGeDVDeWh5dy1DSEE2emdUeUY4N1I2a1cyNGdEVWt5dDgw0gFrQVVfeXFMT2hPa0Y0dVZGQUdJNERXbzZWR0l5Sy1tRUttVkJjOWREVzA0aFpzVjVsUVJhckJEN1lwRUdOSmpkdUJidllYNEZzckZOa0R4OHdHRW9VWUVQSkdjUTg1cUtsN3ZMOEE5c292TW8?oc=5",
       "title": "남양유업, 미국산 버터로 외식시장 공략···시연회 열어",
@@ -1070,6 +1065,16 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iX3pWUFJlOHYwRTRaVnNnTEllc3hyYTdib0QtaEhPVUdqM1liMHlhRkd4LTNhaGJ2ZUVtUDBYM0s0TVM5a0lpTTJ3cHl0d2RMMktDWHhoVzdYV0FiU2NGbVRDTXM?oc=5",
       "title": "저렴한 식당 찾는 청년들의 '거지맵' 확산…지자체도 끼니 지원 나서",
       "published_at": "2026-12-20T22:46:37+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzVm1lX0p6cmJYN3dXbzQ2OHl6XzNDaXpXTnF1LWNSN3M4UzZtT0xMeEJ5T19YNWJ5YVhSLVZYWDNsRkJPdXJwM0FOWjNlUWhjX1IzNjJOVWxuUF82V2M5M05B0gFiQVVfeXFMUHNWbWVfSnpyYlg3d1dvNDY4eXpfM0NpeldOcXUtY1I3czhTNm1PTEx4QnlPX1g1YnlhWFItVlhYM2xGQk91cnAzQU5aM2VRaGNfUjM2Mk5VbG5QXzZXYzkzTkE?oc=5",
+      "title": "외식물가 상승 해법은 사모펀드 투자점검·시장감시…안정 길 찾는다:동아경제신문 & daenews.co.kr",
+      "published_at": "2026-12-21T09:06:28+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuQS1STWVhN29EY080bnNYV01vVUh0Qk5sbXlKOE1NeVdUUVNVVzBFOGFLV3NWUHZQVlc0SDhxQWM0bklBSU4tV1g5YTZINzJ1MkQwTDRNWFVFeTh4akdzUjJjZnhYZUN5T1lQUA?oc=5",
+      "title": "환율 숨 고르기에도 유가 80달러대, 외식 물가 오름세 지속",
+      "published_at": "2026-12-21T07:52:00+00:00"
     }
   ],
   "new_articles": 0
