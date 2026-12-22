@@ -1,56 +1,51 @@
 {
-  "updated_at": "2026-12-22T05:51:08.002541+00:00",
+  "updated_at": "2026-12-22T18:52:20.430879+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
+    {
+      "title": "급식 이어 외식시장까지…도드람, 한돈 소비 접점 넓힌다",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDYlNvWEZKZUVtV0VwZ2l2V1Vfekk3b0s0N2dlXzR4N28zUWJyaVB3VkMzZDk4RGpiXzdESEZVd2xBVDN1ckktMlM3RDF2V2taLUdsaE4xQ05GaGtfWWh5X21jRUlQcW4w?oc=5",
+      "source": "녹색경제신문",
+      "published_at": "2026-12-22T12:52:23+00:00",
+      "original_url": "https://www.greened.kr/news/articleView.html?idxno=358348"
+    },
+    {
+      "title": "'매각 몸값' 높이려 가격 인상(?)...사모펀드發 외식물가 논란",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EMTloUkFTY1JuZEl0SnZCU2ZXa1o2VE1WdG1VRjR4cm1fc1c0c2pldmtNWTlPcHVJQTVxa0tUaThGTURMcjRPNHUxUzJER2p0bHRzMVZ2OVVfR01TQks0MkZ5WlI2RFAtWmc?oc=5",
+      "source": "청년일보",
+      "published_at": "2026-12-22T08:43:24+00:00",
+      "original_url": "https://www.youthdaily.co.kr/mobile/article.html?no=231541"
+    },
+    {
+      "title": "도드람, SFG 신화엠푸드와 MOU…외식시장 도드람한돈 공급 확대",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnNkxzZjZSVnoyX0J5T3FFc3FaSS0yU0VNdURabUdPckkxdWdjNm5UM0JDOTFxaEYzUlIxdGszQ3o4bDhaaG1xZXp1Vzc4MEpQd19feGx5SWFLVEdrSk5Ca2ttWUxfRjd3a1BF?oc=5",
+      "source": "내외경제TV",
+      "published_at": "2026-12-22T08:09:00+00:00",
+      "original_url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029511"
+    },
+    {
+      "title": "도드람푸드, 신화푸드그룹과 맞손…외식시장 공략 속도",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0dUFiVXNNbFctNXB1aDEyY2dFakg1blFLQmtmQmlRRUNFLXNIaXFHTUVFQUhZejR0UDNQQzBXZFM5ZUlGTGt2MTRlY25LSFVnR19adDFYc1dQTTI2Zlkw?oc=5",
+      "source": "MTN 머니투데이방송",
+      "published_at": "2026-12-22T07:43:28+00:00",
+      "original_url": "https://news.mtn.co.kr/article/2026122216432719776"
+    },
+    {
+      "title": "“외식시장 공략”…도드람, SFG 신화엠푸드와 손 잡아",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0N1ZhN0hwSHQ5ZE84WTZIYjJjNjMxbzFVaW0yQmF5V3VKRWZzNnFydXExTDU3aHBsVEVWV1FDSHVlcG9uZkg4Y0JzSWIzOEt6Qkk3Uko4TDZvQQ?oc=5",
+      "source": "농민신문",
+      "published_at": "2026-12-22T07:33:00+00:00",
+      "original_url": "https://www.nongmin.com/article/20261222500367"
+    },
     {
       "title": "[외식 트렌드 칼럼] 술보다 맛, 회식보다 취향…MZ세대의 연말 모임과 하마다 ‘텐모리 정식’",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1ckNSZS05V1FhdXhCVFZ4VFY2Z3lWSnUzQi1kR2c4YzB0MERxUThMTUc2d2Npb25wSUlzd0s4RXBWeW12YkhhX05RbW9WZDBkSW04bU82NXY0dC1PN0I0?oc=5",
       "source": "식품외식경영",
       "published_at": "2026-12-22T04:04:42+00:00",
       "original_url": "https://foodnews.news/news/article.html?no=1644827"
-    },
-    {
-      "title": "도드람, SFG 신화엠푸드와 전략적 MOU 체결 … 외식시장 내 도드람한돈 경쟁력 강화",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NTHZBaUZhUDZZM3JiN1hKOTdjd18zTmxvV19EaUl5QnY2SVhtcEZCY0ZrMEdsQ3I4OUZOYXh5YXFEY3JFY0dyaldOd1RHYjVuWnpKMmdlZ3NNU1o1UTdB?oc=5",
-      "source": "축산정보뉴스",
-      "published_at": "2026-12-22T03:53:23+00:00",
-      "original_url": "https://www.liveinfo.kr/news/article.html?no=29301"
-    },
-    {
-      "title": "도드람한돈, SFG 손잡고 외식시장 판 키운다",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6d3FmcWtOV3NfbnBWZ2JfTjdaa3Zxd1VhS3k2REZ1X3lrcFBTbkJPbVZjeXBjNldNTEl2Mjc1SWtmVDk3ckp5QjRncFZXUUxta2JQQkFoRUFSS1NieDRKSGx3?oc=5",
-      "source": "livesnews.com",
-      "published_at": "2026-12-22T01:24:30+00:00",
-      "original_url": "https://www.livesnews.com/news/article.html?no=67346"
-    },
-    {
-      "title": "사모펀드 인수 후 싸이버거 1800원 올랐다… 외식물가 인상 압박 논란",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd3FLUEVZSHQzTWxnLWdXYWlUcXVWbURCVmtVZ2ZnbGQzOHMxcGVmX0hWdmR6NlZGSlhjdUxpRkZvRUZ5YThDWDFBbXh2YVpHOFA2dDZiLUJ6ekZJV3doZVBhWUVJSFZ1c3JBcTh5YktjWm43bnVKbzdjUlZsTW9DdmlLSEVXUdIBmgFBVV95cUxNOVFzOWZGTXBHVkgzNzNNdHFueU8zR25sSjRGMGx2VVpOeHk4X20wLUQyNjBNb21zZ0ptMXY3OV9PQ2h2VktCZHVTRFlIbGI0Q2dyX0c0aHNJZ0dVZ2VkTFF6YVQ1ZFFFakhqZFlEOUk4emVmd0lGWFhDNkg1M2dQZmZCd29WYTNMd3RMbDYzcDlhYm1TNFRtdlFn?oc=5",
-      "source": "Chosunbiz",
-      "published_at": "2026-12-22T01:02:07+00:00",
-      "original_url": "https://biz.chosun.com/distribution/food/2026/12/22/CMFKNMB2TZHXPFQLPFZ2H4XZNY/"
-    },
-    {
-      "title": "외식물가 상승 해법은 사모펀드 투자점검·시장감시…안정 길 찾는다:동아경제신문 & daenews.co.kr",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzVm1lX0p6cmJYN3dXbzQ2OHl6XzNDaXpXTnF1LWNSN3M4UzZtT0xMeEJ5T19YNWJ5YVhSLVZYWDNsRkJPdXJwM0FOWjNlUWhjX1IzNjJOVWxuUF82V2M5M05B0gFiQVVfeXFMUHNWbWVfSnpyYlg3d1dvNDY4eXpfM0NpeldOcXUtY1I3czhTNm1PTEx4QnlPX1g1YnlhWFItVlhYM2xGQk91cnAzQU5aM2VRaGNfUjM2Mk5VbG5QXzZXYzkzTkE?oc=5",
-      "source": "동아경제",
-      "published_at": "2026-12-21T09:06:28+00:00",
-      "original_url": "https://www.daenews.co.kr/sub_read_amp.html?uid=27437"
-    },
-    {
-      "title": "환율 숨 고르기에도 유가 80달러대, 외식 물가 오름세 지속",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuQS1STWVhN29EY080bnNYV01vVUh0Qk5sbXlKOE1NeVdUUVNVVzBFOGFLV3NWUHZQVlc0SDhxQWM0bklBSU4tV1g5YTZINzJ1MkQwTDRNWFVFeTh4akdzUjJjZnhYZUN5T1lQUA?oc=5",
-      "source": "센머니",
-      "published_at": "2026-12-21T07:52:00+00:00",
-      "original_url": "https://www.senmoney.co.kr/news/articleView.html?idxno=39587"
     }
   ],
   "history": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XN3Y2WVcybVFWNWZtM2NWRTlRenlMZEpCWFRFZjJHNVBTZVYtc2ZhMGJZYXBPeFdrTll3RUtZa1ZBdWpjX1dPWWgyWUcwcmgzcndzcFYzeGJ5cTh6TFg2aGhGWVFjSVlyc0RV0gFrQVVfeXFMT1c3djZZVzJtUVY1Zm0zY1ZFOVF6eUxkSkJYVEVmMkc1UFNlVi1zZmEwYllhcE94V2tOWXdFS1lrVkF1amNfV09ZaDJZRzByaDNyd3NwVjN4YnlxOHpMWDZoaEZZUWNJWXJzRFU?oc=5",
-      "title": "수입 김치 범람하는 외식 시장, 김치 자급률 높이는 길은②발제",
-      "published_at": "2026-10-23T13:57:06+00:00"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5EWVdNakFIRHQzd2UwT1YybDhHaTVVODdDOVVVaW9sekg4UUc5bGw0YzRkVmdyVEpWR3ViSUJuRmpLYnJPZTlfem5SUDMta2pEa3BIN1VaTQ?oc=5",
       "title": "‘아웃백-K’ 캠페인…브라질 외식시장 내 한국 식재료",
@@ -1085,6 +1080,31 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd3FLUEVZSHQzTWxnLWdXYWlUcXVWbURCVmtVZ2ZnbGQzOHMxcGVmX0hWdmR6NlZGSlhjdUxpRkZvRUZ5YThDWDFBbXh2YVpHOFA2dDZiLUJ6ekZJV3doZVBhWUVJSFZ1c3JBcTh5YktjWm43bnVKbzdjUlZsTW9DdmlLSEVXUdIBmgFBVV95cUxNOVFzOWZGTXBHVkgzNzNNdHFueU8zR25sSjRGMGx2VVpOeHk4X20wLUQyNjBNb21zZ0ptMXY3OV9PQ2h2VktCZHVTRFlIbGI0Q2dyX0c0aHNJZ0dVZ2VkTFF6YVQ1ZFFFakhqZFlEOUk4emVmd0lGWFhDNkg1M2dQZmZCd29WYTNMd3RMbDYzcDlhYm1TNFRtdlFn?oc=5",
       "title": "사모펀드 인수 후 싸이버거 1800원 올랐다… 외식물가 인상 압박 논란",
       "published_at": "2026-12-22T01:02:07+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDYlNvWEZKZUVtV0VwZ2l2V1Vfekk3b0s0N2dlXzR4N28zUWJyaVB3VkMzZDk4RGpiXzdESEZVd2xBVDN1ckktMlM3RDF2V2taLUdsaE4xQ05GaGtfWWh5X21jRUlQcW4w?oc=5",
+      "title": "급식 이어 외식시장까지…도드람, 한돈 소비 접점 넓힌다",
+      "published_at": "2026-12-22T12:52:23+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EMTloUkFTY1JuZEl0SnZCU2ZXa1o2VE1WdG1VRjR4cm1fc1c0c2pldmtNWTlPcHVJQTVxa0tUaThGTURMcjRPNHUxUzJER2p0bHRzMVZ2OVVfR01TQks0MkZ5WlI2RFAtWmc?oc=5",
+      "title": "'매각 몸값' 높이려 가격 인상(?)...사모펀드發 외식물가 논란",
+      "published_at": "2026-12-22T08:43:24+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnNkxzZjZSVnoyX0J5T3FFc3FaSS0yU0VNdURabUdPckkxdWdjNm5UM0JDOTFxaEYzUlIxdGszQ3o4bDhaaG1xZXp1Vzc4MEpQd19feGx5SWFLVEdrSk5Ca2ttWUxfRjd3a1BF?oc=5",
+      "title": "도드람, SFG 신화엠푸드와 MOU…외식시장 도드람한돈 공급 확대",
+      "published_at": "2026-12-22T08:09:00+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0dUFiVXNNbFctNXB1aDEyY2dFakg1blFLQmtmQmlRRUNFLXNIaXFHTUVFQUhZejR0UDNQQzBXZFM5ZUlGTGt2MTRlY25LSFVnR19adDFYc1dQTTI2Zlkw?oc=5",
+      "title": "도드람푸드, 신화푸드그룹과 맞손…외식시장 공략 속도",
+      "published_at": "2026-12-22T07:43:28+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0N1ZhN0hwSHQ5ZE84WTZIYjJjNjMxbzFVaW0yQmF5V3VKRWZzNnFydXExTDU3aHBsVEVWV1FDSHVlcG9uZkg4Y0JzSWIzOEt6Qkk3Uko4TDZvQQ?oc=5",
+      "title": "“외식시장 공략”…도드람, SFG 신화엠푸드와 손 잡아",
+      "published_at": "2026-12-22T07:33:00+00:00"
     }
   ],
   "new_articles": 0
