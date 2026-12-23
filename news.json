@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-22T18:52:20.430879+00:00",
+  "updated_at": "2026-12-23T05:06:25.227017+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
+    {
+      "title": "삼표시멘트, 삼척 ‘외식데이’ 정착…지역 골목상권 소비 확대",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tckZSd2V6LVFhUXNtM3hudjQ5bHRhVEItOUxBTTlCd2dYUmVCOGNfemx2VjZacDBub19yNER1NzRUa21mS2x3UmJFYTJIQ3Q1U2JrOE80UFlaaHBJQzcxenhTTndmQWtpVFJWdDVmSF_SAXRBVV95cUxOOEYzLW5fT2ZEUVJSSnp0eGtvSW5URUZOZXItUC1vbjh0ajVpUDBYdUU5bkZjVFNlbkxHRUI4bDNrSG82VGRnSmxWRng5bVRYbFQ4b1pxb0dNbW9aUHhJZmhaTWxBYXFEVUItS2JRYmlxRWVQcg?oc=5",
+      "source": "스포츠한국",
+      "published_at": "2026-12-23T01:01:16+00:00",
+      "original_url": "https://sports.hankooki.com/news/articleView.html?idxno=6945760"
+    },
+    {
+      "title": "도드람한돈, 외식시장 공략 가속… 신화푸드그룹과 맞손",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0NjBuTVI4eVBhdHhqQXJ6cTBVUUVEa2NWd1VqV0E3RkU2T0V4cDV0SXJ4a1RWemdyeUJydVhxdEd6aFRwOGxQLXFpXzBEOHp2ZjY0c1pUdTVLb0NJajVnZ0hINVZuOV9BcWfSAWxBVV95cUxOU0xEa1ppLXRxXzZIS1BZdDJRWkxIdkZfZ2NyeXN6MU82TUNxTXB3bWxxMTB1WTEtUnRRdHZSeV84Mk1kSmNTaTJENXVycU9XNFBncGlzdjR1QXFqcjBOY1VWWk44cEZmZk1uSWk?oc=5",
+      "source": "한돈뉴스",
+      "published_at": "2026-12-22T20:18:00+00:00",
+      "original_url": "https://www.pignpork.com/news/articleView.html?idxno=20580"
+    },
     {
       "title": "급식 이어 외식시장까지…도드람, 한돈 소비 접점 넓힌다",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDYlNvWEZKZUVtV0VwZ2l2V1Vfekk3b0s0N2dlXzR4N28zUWJyaVB3VkMzZDk4RGpiXzdESEZVd2xBVDN1ckktMlM3RDF2V2taLUdsaE4xQ05GaGtfWWh5X21jRUlQcW4w?oc=5",
@@ -29,20 +43,6 @@
       "source": "MTN 머니투데이방송",
       "published_at": "2026-12-22T07:43:28+00:00",
       "original_url": "https://news.mtn.co.kr/article/2026122216432719776"
-    },
-    {
-      "title": "“외식시장 공략”…도드람, SFG 신화엠푸드와 손 잡아",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0N1ZhN0hwSHQ5ZE84WTZIYjJjNjMxbzFVaW0yQmF5V3VKRWZzNnFydXExTDU3aHBsVEVWV1FDSHVlcG9uZkg4Y0JzSWIzOEt6Qkk3Uko4TDZvQQ?oc=5",
-      "source": "농민신문",
-      "published_at": "2026-12-22T07:33:00+00:00",
-      "original_url": "https://www.nongmin.com/article/20261222500367"
-    },
-    {
-      "title": "[외식 트렌드 칼럼] 술보다 맛, 회식보다 취향…MZ세대의 연말 모임과 하마다 ‘텐모리 정식’",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1ckNSZS05V1FhdXhCVFZ4VFY2Z3lWSnUzQi1kR2c4YzB0MERxUThMTUc2d2Npb25wSUlzd0s4RXBWeW12YkhhX05RbW9WZDBkSW04bU82NXY0dC1PN0I0?oc=5",
-      "source": "식품외식경영",
-      "published_at": "2026-12-22T04:04:42+00:00",
-      "original_url": "https://foodnews.news/news/article.html?no=1644827"
     }
   ],
   "history": [
@@ -1105,6 +1105,16 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0N1ZhN0hwSHQ5ZE84WTZIYjJjNjMxbzFVaW0yQmF5V3VKRWZzNnFydXExTDU3aHBsVEVWV1FDSHVlcG9uZkg4Y0JzSWIzOEt6Qkk3Uko4TDZvQQ?oc=5",
       "title": "“외식시장 공략”…도드람, SFG 신화엠푸드와 손 잡아",
       "published_at": "2026-12-22T07:33:00+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tckZSd2V6LVFhUXNtM3hudjQ5bHRhVEItOUxBTTlCd2dYUmVCOGNfemx2VjZacDBub19yNER1NzRUa21mS2x3UmJFYTJIQ3Q1U2JrOE80UFlaaHBJQzcxenhTTndmQWtpVFJWdDVmSF_SAXRBVV95cUxOOEYzLW5fT2ZEUVJSSnp0eGtvSW5URUZOZXItUC1vbjh0ajVpUDBYdUU5bkZjVFNlbkxHRUI4bDNrSG82VGRnSmxWRng5bVRYbFQ4b1pxb0dNbW9aUHhJZmhaTWxBYXFEVUItS2JRYmlxRWVQcg?oc=5",
+      "title": "삼표시멘트, 삼척 ‘외식데이’ 정착…지역 골목상권 소비 확대",
+      "published_at": "2026-12-23T01:01:16+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0NjBuTVI4eVBhdHhqQXJ6cTBVUUVEa2NWd1VqV0E3RkU2T0V4cDV0SXJ4a1RWemdyeUJydVhxdEd6aFRwOGxQLXFpXzBEOHp2ZjY0c1pUdTVLb0NJajVnZ0hINVZuOV9BcWfSAWxBVV95cUxOU0xEa1ppLXRxXzZIS1BZdDJRWkxIdkZfZ2NyeXN6MU82TUNxTXB3bWxxMTB1WTEtUnRRdHZSeV84Mk1kSmNTaTJENXVycU9XNFBncGlzdjR1QXFqcjBOY1VWWk44cEZmZk1uSWk?oc=5",
+      "title": "도드람한돈, 외식시장 공략 가속… 신화푸드그룹과 맞손",
+      "published_at": "2026-12-22T20:18:00+00:00"
     }
   ],
   "new_articles": 0
