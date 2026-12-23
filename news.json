@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-23T05:06:25.227017+00:00",
+  "updated_at": "2026-12-23T18:45:33.941497+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
+    {
+      "title": "외식·모임 사라진 연말…양극화 속 ‘집에서 즐기는 가성비’로 연말특수 집중",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSM1hyUy0zOFdsSDlaVlVlR2E5VmEwLVZ4Y2hJcGdRVzI1bWprYnBjY2ZRT3UybWF5RlY3YzVUbXowbEt1Q1F4X05oczRBdVBVWDl3NmhFMWhJMTBvOEZ0UFFpM0NVVk04Wng4?oc=5",
+      "source": "대한데일리",
+      "published_at": "2026-12-23T18:38:25+00:00",
+      "original_url": "https://www.dhdaily.co.kr/news/articleView.html?idxno=30482"
+    },
+    {
+      "title": "도드람한돈, 외식 브랜드 4곳과 협력… B2B 시장 공략 확대",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OWlRjd2pVbjFDRUdKa2Z6TkUyMkcyWUxwNHZnS2gzQUNiaVE0ZDBBN2ktaU5Bb2RBaHlsM2ZHSVNyb1lrSEpCeVlQRmRfamZvdURsT19SNFA4ODMxUjlBa2t0eGJMWDlkbTNrOVlB?oc=5",
+      "source": "한국영농신문",
+      "published_at": "2026-12-23T11:57:57+00:00",
+      "original_url": "https://www.youngnong.co.kr/news/articleView.html?idxno=73064"
+    },
+    {
+      "title": "허희수표 글로벌 외식사업 전략 통했다…치폴레 2호점도 흥행",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zcXJHTkVzaHZlekVibzBrenhKVU5PZjZHdjJxQzEwRkJ3bUlmUE5uSWtESldMYTBaWGFBa05xTHhPSEItUEs4SFFpbTdoV0lzS0RPMmxkLWdoMk1NalpSNWVFcGdHdFhLRkE?oc=5",
+      "source": "금융소비자뉴스",
+      "published_at": "2026-12-23T06:19:03+00:00",
+      "original_url": "https://www.newsfc.co.kr/news/articleView.html?idxno=83399"
+    },
+    {
+      "title": "삼표시멘트, '외식데이' 지역상권 소비 연결…삼척 기업 참여 확대",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fMVE0d1gzN2J0eDVaZEN5TERPNlBCTVpDTmd0VWY5NzktREFmYVN3dHRkc1J1VENWQmlYNzNNclp2UmczbFNIWkFwSzhTYURWLUYwT1daSkZOM3JiWG1qZjdhM2VCWDlSZTNzRlh3?oc=5",
+      "source": "비즈니스플러스",
+      "published_at": "2026-12-23T03:52:01+00:00",
+      "original_url": "https://www.businessplus.kr/news/articleView.html?idxno=121966"
+    },
     {
       "title": "삼표시멘트, 삼척 ‘외식데이’ 정착…지역 골목상권 소비 확대",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tckZSd2V6LVFhUXNtM3hudjQ5bHRhVEItOUxBTTlCd2dYUmVCOGNfemx2VjZacDBub19yNER1NzRUa21mS2x3UmJFYTJIQ3Q1U2JrOE80UFlaaHBJQzcxenhTTndmQWtpVFJWdDVmSF_SAXRBVV95cUxOOEYzLW5fT2ZEUVJSSnp0eGtvSW5URUZOZXItUC1vbjh0ajVpUDBYdUU5bkZjVFNlbkxHRUI4bDNrSG82VGRnSmxWRng5bVRYbFQ4b1pxb0dNbW9aUHhJZmhaTWxBYXFEVUItS2JRYmlxRWVQcg?oc=5",
@@ -15,34 +43,6 @@
       "source": "한돈뉴스",
       "published_at": "2026-12-22T20:18:00+00:00",
       "original_url": "https://www.pignpork.com/news/articleView.html?idxno=20580"
-    },
-    {
-      "title": "급식 이어 외식시장까지…도드람, 한돈 소비 접점 넓힌다",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDYlNvWEZKZUVtV0VwZ2l2V1Vfekk3b0s0N2dlXzR4N28zUWJyaVB3VkMzZDk4RGpiXzdESEZVd2xBVDN1ckktMlM3RDF2V2taLUdsaE4xQ05GaGtfWWh5X21jRUlQcW4w?oc=5",
-      "source": "녹색경제신문",
-      "published_at": "2026-12-22T12:52:23+00:00",
-      "original_url": "https://www.greened.kr/news/articleView.html?idxno=358348"
-    },
-    {
-      "title": "'매각 몸값' 높이려 가격 인상(?)...사모펀드發 외식물가 논란",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EMTloUkFTY1JuZEl0SnZCU2ZXa1o2VE1WdG1VRjR4cm1fc1c0c2pldmtNWTlPcHVJQTVxa0tUaThGTURMcjRPNHUxUzJER2p0bHRzMVZ2OVVfR01TQks0MkZ5WlI2RFAtWmc?oc=5",
-      "source": "청년일보",
-      "published_at": "2026-12-22T08:43:24+00:00",
-      "original_url": "https://www.youthdaily.co.kr/mobile/article.html?no=231541"
-    },
-    {
-      "title": "도드람, SFG 신화엠푸드와 MOU…외식시장 도드람한돈 공급 확대",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnNkxzZjZSVnoyX0J5T3FFc3FaSS0yU0VNdURabUdPckkxdWdjNm5UM0JDOTFxaEYzUlIxdGszQ3o4bDhaaG1xZXp1Vzc4MEpQd19feGx5SWFLVEdrSk5Ca2ttWUxfRjd3a1BF?oc=5",
-      "source": "내외경제TV",
-      "published_at": "2026-12-22T08:09:00+00:00",
-      "original_url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029511"
-    },
-    {
-      "title": "도드람푸드, 신화푸드그룹과 맞손…외식시장 공략 속도",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0dUFiVXNNbFctNXB1aDEyY2dFakg1blFLQmtmQmlRRUNFLXNIaXFHTUVFQUhZejR0UDNQQzBXZFM5ZUlGTGt2MTRlY25LSFVnR19adDFYc1dQTTI2Zlkw?oc=5",
-      "source": "MTN 머니투데이방송",
-      "published_at": "2026-12-22T07:43:28+00:00",
-      "original_url": "https://news.mtn.co.kr/article/2026122216432719776"
     }
   ],
   "history": [
@@ -1115,7 +1115,27 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0NjBuTVI4eVBhdHhqQXJ6cTBVUUVEa2NWd1VqV0E3RkU2T0V4cDV0SXJ4a1RWemdyeUJydVhxdEd6aFRwOGxQLXFpXzBEOHp2ZjY0c1pUdTVLb0NJajVnZ0hINVZuOV9BcWfSAWxBVV95cUxOU0xEa1ppLXRxXzZIS1BZdDJRWkxIdkZfZ2NyeXN6MU82TUNxTXB3bWxxMTB1WTEtUnRRdHZSeV84Mk1kSmNTaTJENXVycU9XNFBncGlzdjR1QXFqcjBOY1VWWk44cEZmZk1uSWk?oc=5",
       "title": "도드람한돈, 외식시장 공략 가속… 신화푸드그룹과 맞손",
       "published_at": "2026-12-22T20:18:00+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OWlRjd2pVbjFDRUdKa2Z6TkUyMkcyWUxwNHZnS2gzQUNiaVE0ZDBBN2ktaU5Bb2RBaHlsM2ZHSVNyb1lrSEpCeVlQRmRfamZvdURsT19SNFA4ODMxUjlBa2t0eGJMWDlkbTNrOVlB?oc=5",
+      "title": "도드람한돈, 외식 브랜드 4곳과 협력… B2B 시장 공략 확대",
+      "published_at": "2026-12-23T11:57:57+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zcXJHTkVzaHZlekVibzBrenhKVU5PZjZHdjJxQzEwRkJ3bUlmUE5uSWtESldMYTBaWGFBa05xTHhPSEItUEs4SFFpbTdoV0lzS0RPMmxkLWdoMk1NalpSNWVFcGdHdFhLRkE?oc=5",
+      "title": "허희수표 글로벌 외식사업 전략 통했다…치폴레 2호점도 흥행",
+      "published_at": "2026-12-23T06:19:03+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fMVE0d1gzN2J0eDVaZEN5TERPNlBCTVpDTmd0VWY5NzktREFmYVN3dHRkc1J1VENWQmlYNzNNclp2UmczbFNIWkFwSzhTYURWLUYwT1daSkZOM3JiWG1qZjdhM2VCWDlSZTNzRlh3?oc=5",
+      "title": "삼표시멘트, '외식데이' 지역상권 소비 연결…삼척 기업 참여 확대",
+      "published_at": "2026-12-23T03:52:01+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSM1hyUy0zOFdsSDlaVlVlR2E5VmEwLVZ4Y2hJcGdRVzI1bWprYnBjY2ZRT3UybWF5RlY3YzVUbXowbEt1Q1F4X05oczRBdVBVWDl3NmhFMWhJMTBvOEZ0UFFpM0NVVk04Wng4?oc=5",
+      "title": "외식·모임 사라진 연말…양극화 속 ‘집에서 즐기는 가성비’로 연말특수 집중",
+      "published_at": "2026-12-23T18:38:25+00:00"
     }
   ],
-  "new_articles": 0
+  "new_articles": 1
 }
