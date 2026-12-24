@@ -1,48 +1,48 @@
 export const snapshot = {
-  "updated_at": "2026-12-23T18:45:33.941497+00:00",
+  "updated_at": "2026-12-24T05:13:23.608472+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
     {
-      "title": "외식·모임 사라진 연말…양극화 속 ‘집에서 즐기는 가성비’로 연말특수 집중",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSM1hyUy0zOFdsSDlaVlVlR2E5VmEwLVZ4Y2hJcGdRVzI1bWprYnBjY2ZRT3UybWF5RlY3YzVUbXowbEt1Q1F4X05oczRBdVBVWDl3NmhFMWhJMTBvOEZ0UFFpM0NVVk04Wng4?oc=5",
-      "source": "대한데일리",
-      "published_at": "2026-12-23T18:38:25+00:00",
-      "original_url": "https://www.dhdaily.co.kr/news/articleView.html?idxno=30482"
+      "title": "삼천리그룹, 외식에 식품 더해 F&B 다각화…김 수출로 해외 시장도 공략",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqbUlpU3lFZjBTUFNLNzRkRlpQQldrQmZmczRiUk9iREtpVkpnYUZxMjYyMlJGMV9JSy1rLWdxTUItNHA3SlhNandaNkpjemhLTXdMSnBGeGsxOUZMd3pZeXYtMkNvN2lsS0JMZ2pOSDA?oc=5",
+      "source": "위키리크스한국",
+      "published_at": "2026-12-24T03:48:45+00:00",
+      "original_url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196879"
     },
     {
-      "title": "도드람한돈, 외식 브랜드 4곳과 협력… B2B 시장 공략 확대",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OWlRjd2pVbjFDRUdKa2Z6TkUyMkcyWUxwNHZnS2gzQUNiaVE0ZDBBN2ktaU5Bb2RBaHlsM2ZHSVNyb1lrSEpCeVlQRmRfamZvdURsT19SNFA4ODMxUjlBa2t0eGJMWDlkbTNrOVlB?oc=5",
-      "source": "한국영농신문",
-      "published_at": "2026-12-23T11:57:57+00:00",
-      "original_url": "https://www.youngnong.co.kr/news/articleView.html?idxno=73064"
+      "title": "고물가에 뜨는 ‘가성비 뷔페’…외식업계 출점 경쟁",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LZFgwbktxcjRYOXBUUm9NdUQ2c01WMFVHUG1Yb216T3FWYk1wSkxNSktpMFdFRWFiNkRhdTd4Mjg5d01RV2xHVEZ1eTk0NEttbnlrcVZPZGdKaDhERzU4MFNoODQ?oc=5",
+      "source": "포쓰저널",
+      "published_at": "2026-12-24T02:14:48+00:00",
+      "original_url": "https://www.4th.kr/news/articleView.html?idxno=2124851"
     },
     {
-      "title": "허희수표 글로벌 외식사업 전략 통했다…치폴레 2호점도 흥행",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zcXJHTkVzaHZlekVibzBrenhKVU5PZjZHdjJxQzEwRkJ3bUlmUE5uSWtESldMYTBaWGFBa05xTHhPSEItUEs4SFFpbTdoV0lzS0RPMmxkLWdoMk1NalpSNWVFcGdHdFhLRkE?oc=5",
-      "source": "금융소비자뉴스",
-      "published_at": "2026-12-23T06:19:03+00:00",
-      "original_url": "https://www.newsfc.co.kr/news/articleView.html?idxno=83399"
+      "title": "“버거 가격 1% 올리면 기업가치 최대 892억↑”…사모펀드 외식물가 압박 논란",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95Wks0bDE1TkV5SF9rTGNMOWtjU0pSTVJQdXF2OGpDdF9qV1hCS1lwY2FQclVEWTlNOFY4MDN4Z1ZoandTY1ZYY0lrZ1RHX09mT1lKSFFrd3htQnU5Nk9VdDJOSHBrQkhPc1h5Yg?oc=5",
+      "source": "식품저널 foodnews",
+      "published_at": "2026-12-24T01:36:20+00:00",
+      "original_url": "https://www.foodnews.co.kr/news/articleView.html?idxno=121570"
     },
     {
-      "title": "삼표시멘트, '외식데이' 지역상권 소비 연결…삼척 기업 참여 확대",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fMVE0d1gzN2J0eDVaZEN5TERPNlBCTVpDTmd0VWY5NzktREFmYVN3dHRkc1J1VENWQmlYNzNNclp2UmczbFNIWkFwSzhTYURWLUYwT1daSkZOM3JiWG1qZjdhM2VCWDlSZTNzRlh3?oc=5",
-      "source": "비즈니스플러스",
-      "published_at": "2026-12-23T03:52:01+00:00",
-      "original_url": "https://www.businessplus.kr/news/articleView.html?idxno=121966"
+      "title": "연말 외식 지출 줄었지만…배달·홈파티 먹거리 소비 늘었다",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE53YXAxYThsd3hxb1lUaHBURERsc0E4dG1uZUJJZE1VUnhqZFQ0WlBjYzBIMGxkUGNGTV9hY08xQUVma1RWQzdIazFVVTFScmZCZGVLZDhDUERVbWpXLXNUcnM1RzItUlFyU1dld0hfSXVHZw?oc=5",
+      "source": "중앙이코노미뉴스",
+      "published_at": "2026-12-24T01:16:14+00:00",
+      "original_url": "https://www.joongangenews.com/news/articleView.html?idxno=573284"
     },
     {
-      "title": "삼표시멘트, 삼척 ‘외식데이’ 정착…지역 골목상권 소비 확대",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tckZSd2V6LVFhUXNtM3hudjQ5bHRhVEItOUxBTTlCd2dYUmVCOGNfemx2VjZacDBub19yNER1NzRUa21mS2x3UmJFYTJIQ3Q1U2JrOE80UFlaaHBJQzcxenhTTndmQWtpVFJWdDVmSF_SAXRBVV95cUxOOEYzLW5fT2ZEUVJSSnp0eGtvSW5URUZOZXItUC1vbjh0ajVpUDBYdUU5bkZjVFNlbkxHRUI4bDNrSG82VGRnSmxWRng5bVRYbFQ4b1pxb0dNbW9aUHhJZmhaTWxBYXFEVUItS2JRYmlxRWVQcg?oc=5",
-      "source": "스포츠한국",
-      "published_at": "2026-12-23T01:01:16+00:00",
-      "original_url": "https://sports.hankooki.com/news/articleView.html?idxno=6945760"
+      "title": "\"고물가에 외식도 양극화\"…초고가·가성비 식당 예약 '쑥'",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WN094NGdVNTJmZllzZkphdjFXV09ZeVA1LUNkeUdqaDJZeVJxbFFPZEhrSHRPYm1oWXlhQW53dWl4NGNPaUdSc3ZSMlFsUkNuejQ2NDNkOVgtT0wzTC12eFZLZi1mVzVObC1Mb0hadTNubEw5Zm92ZdIBeEFVX3lxTE5WN094NGdVNTJmZllzZkphdjFXV09ZeVA1LUNkeUdqaDJZeVJxbFFPZEhrSHRPYm1oWXlhQW53dWl4NGNPaUdSc3ZSMlFsUkNuejQ2NDNkOVgtT0wzTC12eFZLZi1mVzVObC1Mb0hadTNubEw5Zm92ZQ?oc=5",
+      "source": "뉴시스",
+      "published_at": "2026-12-24T01:08:33+00:00",
+      "original_url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261224_0003922532"
     },
     {
-      "title": "도드람한돈, 외식시장 공략 가속… 신화푸드그룹과 맞손",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0NjBuTVI4eVBhdHhqQXJ6cTBVUUVEa2NWd1VqV0E3RkU2T0V4cDV0SXJ4a1RWemdyeUJydVhxdEd6aFRwOGxQLXFpXzBEOHp2ZjY0c1pUdTVLb0NJajVnZ0hINVZuOV9BcWfSAWxBVV95cUxOU0xEa1ppLXRxXzZIS1BZdDJRWkxIdkZfZ2NyeXN6MU82TUNxTXB3bWxxMTB1WTEtUnRRdHZSeV84Mk1kSmNTaTJENXVycU9XNFBncGlzdjR1QXFqcjBOY1VWWk44cEZmZk1uSWk?oc=5",
-      "source": "한돈뉴스",
-      "published_at": "2026-12-22T20:18:00+00:00",
-      "original_url": "https://www.pignpork.com/news/articleView.html?idxno=20580"
+      "title": "20만원 이상·3만원 미만 식당 예약 급증…크리스마스 외식 소비 양극화",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55Vmk4S04wcTlOVTJjNGxnNWROcDBxbjBjTUJJZXBTczZ3Yk9VU3JmYk5LLWU3RlJKZ1laSm91dFI4eWFqQ3FrZVJfdlUyTTQ0a1YtOUpiSV9GNnVMeDdFblJPOE4?oc=5",
+      "source": "매일일보",
+      "published_at": "2026-12-24T00:16:04+00:00",
+      "original_url": "https://www.m-i.kr/news/articleView.html?idxno=2034975"
     }
   ],
   "history": [
@@ -52,24 +52,9 @@ export const snapshot = {
       "published_at": "2026-10-25T05:53:09+00:00"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56WHQ2RUR1djYtZ0RrSEJNYzhxOTVVejJkTGZPNmgxa1lOV1V5dlJJb001SlprQUxxV1FWYXBrZkdLcEt4eWZrNGVXcEdJaGRTakE?oc=5",
-      "title": "[게시판] 농식품부, 내달 4∼5일 '2027 식품외식산업전망' 개최",
-      "published_at": "2026-10-25T02:00:06+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZVXpKYzlGRVVxaW1sYXBYRE4zXzh6MnpPbnpRcjFwaThlZVhTN0xkZkQwZ3ZrMmhBakQtcEIxdXVKNDZxSUdZU2s3QkFNN1E2cVc4ekk0UnhTUQ?oc=5",
-      "title": "외식업 활로 찾는다…'2027 식품 외식 산업 전망' 11월 개최",
-      "published_at": "2026-10-25T02:00:00+00:00"
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZR0tOY2l2cUdqNEtlV1R5MG1mRVQtRGdEejBRTy03OXBXOFREZEt4T25oZEluMmxRbUdTSDRWVHMxYTZndWdYWG4wR1BTWG1RRkVlM2RrQmZDYUNhV2xkVXd6OUMtMk9IOFBz?oc=5",
       "title": "추경호 시장, 외식업계 임원진과 간담회…경영안정·경쟁력 강화 지원 약속",
       "published_at": "2026-10-25T10:44:32+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51V2ZWLVpMdFZxTGhRNGNFbjBvZU80dkNoby1hMENVdnRGQXpxUFhYZGNqTFdKVjlzeDNoTkt2d0RjcnlpMzRBYlNkQTZYTjJMT0Q2T3lFaW9JU3BpaVJSTXBDY1dwOTNFejlEU1paNUdDZE0?oc=5",
-      "title": "AI·로봇이 바꾸는 식탁…내달 ‘식품외식산업전망’ 열린다",
-      "published_at": "2026-10-25T02:00:05+00:00"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TMWw5al9JcjlYU0F2X2poLXlOLThYbDZERzhBRVVkaUI0V2hSU1BLVzNLaUZyR2tvdHJfbkRYZ0tYUFJsM0wwekgtdngyOVRGblBSdnF3amppaDM0TnVYNWVZN0ttV1UxRHhqWQ?oc=5",
@@ -1135,7 +1120,37 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSM1hyUy0zOFdsSDlaVlVlR2E5VmEwLVZ4Y2hJcGdRVzI1bWprYnBjY2ZRT3UybWF5RlY3YzVUbXowbEt1Q1F4X05oczRBdVBVWDl3NmhFMWhJMTBvOEZ0UFFpM0NVVk04Wng4?oc=5",
       "title": "외식·모임 사라진 연말…양극화 속 ‘집에서 즐기는 가성비’로 연말특수 집중",
       "published_at": "2026-12-23T18:38:25+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqbUlpU3lFZjBTUFNLNzRkRlpQQldrQmZmczRiUk9iREtpVkpnYUZxMjYyMlJGMV9JSy1rLWdxTUItNHA3SlhNandaNkpjemhLTXdMSnBGeGsxOUZMd3pZeXYtMkNvN2lsS0JMZ2pOSDA?oc=5",
+      "title": "삼천리그룹, 외식에 식품 더해 F&B 다각화…김 수출로 해외 시장도 공략",
+      "published_at": "2026-12-24T03:48:45+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LZFgwbktxcjRYOXBUUm9NdUQ2c01WMFVHUG1Yb216T3FWYk1wSkxNSktpMFdFRWFiNkRhdTd4Mjg5d01RV2xHVEZ1eTk0NEttbnlrcVZPZGdKaDhERzU4MFNoODQ?oc=5",
+      "title": "고물가에 뜨는 ‘가성비 뷔페’…외식업계 출점 경쟁",
+      "published_at": "2026-12-24T02:14:48+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95Wks0bDE1TkV5SF9rTGNMOWtjU0pSTVJQdXF2OGpDdF9qV1hCS1lwY2FQclVEWTlNOFY4MDN4Z1ZoandTY1ZYY0lrZ1RHX09mT1lKSFFrd3htQnU5Nk9VdDJOSHBrQkhPc1h5Yg?oc=5",
+      "title": "“버거 가격 1% 올리면 기업가치 최대 892억↑”…사모펀드 외식물가 압박 논란",
+      "published_at": "2026-12-24T01:36:20+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE53YXAxYThsd3hxb1lUaHBURERsc0E4dG1uZUJJZE1VUnhqZFQ0WlBjYzBIMGxkUGNGTV9hY08xQUVma1RWQzdIazFVVTFScmZCZGVLZDhDUERVbWpXLXNUcnM1RzItUlFyU1dld0hfSXVHZw?oc=5",
+      "title": "연말 외식 지출 줄었지만…배달·홈파티 먹거리 소비 늘었다",
+      "published_at": "2026-12-24T01:16:14+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WN094NGdVNTJmZllzZkphdjFXV09ZeVA1LUNkeUdqaDJZeVJxbFFPZEhrSHRPYm1oWXlhQW53dWl4NGNPaUdSc3ZSMlFsUkNuejQ2NDNkOVgtT0wzTC12eFZLZi1mVzVObC1Mb0hadTNubEw5Zm92ZdIBeEFVX3lxTE5WN094NGdVNTJmZllzZkphdjFXV09ZeVA1LUNkeUdqaDJZeVJxbFFPZEhrSHRPYm1oWXlhQW53dWl4NGNPaUdSc3ZSMlFsUkNuejQ2NDNkOVgtT0wzTC12eFZLZi1mVzVObC1Mb0hadTNubEw5Zm92ZQ?oc=5",
+      "title": "\"고물가에 외식도 양극화\"…초고가·가성비 식당 예약 '쑥'",
+      "published_at": "2026-12-24T01:08:33+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55Vmk4S04wcTlOVTJjNGxnNWROcDBxbjBjTUJJZXBTczZ3Yk9VU3JmYk5LLWU3RlJKZ1laSm91dFI4eWFqQ3FrZVJfdlUyTTQ0a1YtOUpiSV9GNnVMeDdFblJPOE4?oc=5",
+      "title": "20만원 이상·3만원 미만 식당 예약 급증…크리스마스 외식 소비 양극화",
+      "published_at": "2026-12-24T00:16:04+00:00"
     }
   ],
-  "new_articles": 1
+  "new_articles": 0
 };
