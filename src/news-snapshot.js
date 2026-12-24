@@ -1,7 +1,35 @@
 export const snapshot = {
-  "updated_at": "2026-12-24T05:13:23.608472+00:00",
+  "updated_at": "2026-12-24T18:24:48.940229+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
+    {
+      "title": "[마신] 소비자단체 “사모펀드 투자금 회수 부담, 외식가격 전가 점검해야”",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoTHltNFNHUFliVVNLb1NSUnpELW1PMFA2R1hySmFYUWpOMTdfdzlEazZvUnF6Y3RxX09VTnZCcW95eDFnNzRXRkE0TzNheUFTRHg2d2x2a3ItQ2NhenpWTXlCMWZJVlcxWVo4?oc=5",
+      "source": "마일드경제",
+      "published_at": "2026-12-24T14:05:37+00:00",
+      "original_url": "https://www.todaymild.com/news/articleView.html?idxno=42854"
+    },
+    {
+      "title": "‘지리산순한한우’ 외식시장 적극 공략",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrWmFSMmxudkNjWFhTejEtVjFYWm9OSlMzcHFJLVNodWNFSTloWGtZdlZTSzBkZ3I0YWxIbkhzaFRDbEIzZURJZjBDdnRlMm5sOUg3MkltcExLeWl0SEx5NklWbzZQQXhUamc?oc=5",
+      "source": "농축유통신문",
+      "published_at": "2026-12-24T06:33:23+00:00",
+      "original_url": "https://www.amnews.co.kr/news/articleView.html?idxno=76376"
+    },
+    {
+      "title": "[유통 직썰] 고물가가 바꾼 연말 풍경…외식 줄고 홈파티 뜬다",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kQU1lU0k0MlNqVzYxeU5Pamtmc21CZ3U4ZEFLRGE1RGFEWV9wTTMxMzNxZ1lZcW5HWlM2TEpTWVI2dm5IX0lVMnBuUXRJME1qTXNQZDZyUkpZNTU1b3FoMTZEY0VPbmtr0gFsQVVfeXFMTmxwU1phSE1uMHVzZE55QlkzSTBFQ2FPRFh1YWgwNzJvMlpHcUdmUExWZWlFTkF4Z0NVaHYwOFNRb3lsQlpUbjEzekF6ei1lcHU5MVRXM182RHJHeGFkQ0R0YVdxb3JEVjE2VzR5?oc=5",
+      "source": "직썰",
+      "published_at": "2026-12-24T06:00:00+00:00",
+      "original_url": "https://www.ziksir.com/news/articleView.html?idxno=158341"
+    },
+    {
+      "title": "고물가에 달라진 크리스마스 풍경…외식 대신 홈파티 즐긴다",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11cGhHYzlLdWNkczQ5a0NEVzJyZEE2ZVI0ZGttZno5VFRrUkZmVGlwTjNzTWZTN0QwdlJPY3lCaGxqQ0Y4Njdxa1dUTUlwRDFucnVKQ19HSkpnQ3ZCOURlZl9hR0FOUUdJYWJn?oc=5",
+      "source": "시사오늘",
+      "published_at": "2026-12-24T05:20:00+00:00",
+      "original_url": "https://www.sisaon.co.kr/news/articleView.html?idxno=207285"
+    },
     {
       "title": "삼천리그룹, 외식에 식품 더해 F&B 다각화…김 수출로 해외 시장도 공략",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqbUlpU3lFZjBTUFNLNzRkRlpQQldrQmZmczRiUk9iREtpVkpnYUZxMjYyMlJGMV9JSy1rLWdxTUItNHA3SlhNandaNkpjemhLTXdMSnBGeGsxOUZMd3pZeXYtMkNvN2lsS0JMZ2pOSDA?oc=5",
@@ -15,47 +43,9 @@ export const snapshot = {
       "source": "포쓰저널",
       "published_at": "2026-12-24T02:14:48+00:00",
       "original_url": "https://www.4th.kr/news/articleView.html?idxno=2124851"
-    },
-    {
-      "title": "“버거 가격 1% 올리면 기업가치 최대 892억↑”…사모펀드 외식물가 압박 논란",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95Wks0bDE1TkV5SF9rTGNMOWtjU0pSTVJQdXF2OGpDdF9qV1hCS1lwY2FQclVEWTlNOFY4MDN4Z1ZoandTY1ZYY0lrZ1RHX09mT1lKSFFrd3htQnU5Nk9VdDJOSHBrQkhPc1h5Yg?oc=5",
-      "source": "식품저널 foodnews",
-      "published_at": "2026-12-24T01:36:20+00:00",
-      "original_url": "https://www.foodnews.co.kr/news/articleView.html?idxno=121570"
-    },
-    {
-      "title": "연말 외식 지출 줄었지만…배달·홈파티 먹거리 소비 늘었다",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE53YXAxYThsd3hxb1lUaHBURERsc0E4dG1uZUJJZE1VUnhqZFQ0WlBjYzBIMGxkUGNGTV9hY08xQUVma1RWQzdIazFVVTFScmZCZGVLZDhDUERVbWpXLXNUcnM1RzItUlFyU1dld0hfSXVHZw?oc=5",
-      "source": "중앙이코노미뉴스",
-      "published_at": "2026-12-24T01:16:14+00:00",
-      "original_url": "https://www.joongangenews.com/news/articleView.html?idxno=573284"
-    },
-    {
-      "title": "\"고물가에 외식도 양극화\"…초고가·가성비 식당 예약 '쑥'",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WN094NGdVNTJmZllzZkphdjFXV09ZeVA1LUNkeUdqaDJZeVJxbFFPZEhrSHRPYm1oWXlhQW53dWl4NGNPaUdSc3ZSMlFsUkNuejQ2NDNkOVgtT0wzTC12eFZLZi1mVzVObC1Mb0hadTNubEw5Zm92ZdIBeEFVX3lxTE5WN094NGdVNTJmZllzZkphdjFXV09ZeVA1LUNkeUdqaDJZeVJxbFFPZEhrSHRPYm1oWXlhQW53dWl4NGNPaUdSc3ZSMlFsUkNuejQ2NDNkOVgtT0wzTC12eFZLZi1mVzVObC1Mb0hadTNubEw5Zm92ZQ?oc=5",
-      "source": "뉴시스",
-      "published_at": "2026-12-24T01:08:33+00:00",
-      "original_url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261224_0003922532"
-    },
-    {
-      "title": "20만원 이상·3만원 미만 식당 예약 급증…크리스마스 외식 소비 양극화",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55Vmk4S04wcTlOVTJjNGxnNWROcDBxbjBjTUJJZXBTczZ3Yk9VU3JmYk5LLWU3RlJKZ1laSm91dFI4eWFqQ3FrZVJfdlUyTTQ0a1YtOUpiSV9GNnVMeDdFblJPOE4?oc=5",
-      "source": "매일일보",
-      "published_at": "2026-12-24T00:16:04+00:00",
-      "original_url": "https://www.m-i.kr/news/articleView.html?idxno=2034975"
     }
   ],
   "history": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5EWVdNakFIRHQzd2UwT1YybDhHaTVVODdDOVVVaW9sekg4UUc5bGw0YzRkVmdyVEpWR3ViSUJuRmpLYnJPZTlfem5SUDMta2pEa3BIN1VaTQ?oc=5",
-      "title": "‘아웃백-K’ 캠페인…브라질 외식시장 내 한국 식재료",
-      "published_at": "2026-10-25T05:53:09+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZR0tOY2l2cUdqNEtlV1R5MG1mRVQtRGdEejBRTy03OXBXOFREZEt4T25oZEluMmxRbUdTSDRWVHMxYTZndWdYWG4wR1BTWG1RRkVlM2RrQmZDYUNhV2xkVXd6OUMtMk9IOFBz?oc=5",
-      "title": "추경호 시장, 외식업계 임원진과 간담회…경영안정·경쟁력 강화 지원 약속",
-      "published_at": "2026-10-25T10:44:32+00:00"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TMWw5al9JcjlYU0F2X2poLXlOLThYbDZERzhBRVVkaUI0V2hSU1BLVzNLaUZyR2tvdHJfbkRYZ0tYUFJsM0wwekgtdngyOVRGblBSdnF3amppaDM0TnVYNWVZN0ttV1UxRHhqWQ?oc=5",
       "title": "미래 밥상의 주인공은?…4~5일 ‘2027 식품외식산업전망’ 개최",
@@ -1150,6 +1140,26 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55Vmk4S04wcTlOVTJjNGxnNWROcDBxbjBjTUJJZXBTczZ3Yk9VU3JmYk5LLWU3RlJKZ1laSm91dFI4eWFqQ3FrZVJfdlUyTTQ0a1YtOUpiSV9GNnVMeDdFblJPOE4?oc=5",
       "title": "20만원 이상·3만원 미만 식당 예약 급증…크리스마스 외식 소비 양극화",
       "published_at": "2026-12-24T00:16:04+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoTHltNFNHUFliVVNLb1NSUnpELW1PMFA2R1hySmFYUWpOMTdfdzlEazZvUnF6Y3RxX09VTnZCcW95eDFnNzRXRkE0TzNheUFTRHg2d2x2a3ItQ2NhenpWTXlCMWZJVlcxWVo4?oc=5",
+      "title": "[마신] 소비자단체 “사모펀드 투자금 회수 부담, 외식가격 전가 점검해야”",
+      "published_at": "2026-12-24T14:05:37+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrWmFSMmxudkNjWFhTejEtVjFYWm9OSlMzcHFJLVNodWNFSTloWGtZdlZTSzBkZ3I0YWxIbkhzaFRDbEIzZURJZjBDdnRlMm5sOUg3MkltcExLeWl0SEx5NklWbzZQQXhUamc?oc=5",
+      "title": "‘지리산순한한우’ 외식시장 적극 공략",
+      "published_at": "2026-12-24T06:33:23+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kQU1lU0k0MlNqVzYxeU5Pamtmc21CZ3U4ZEFLRGE1RGFEWV9wTTMxMzNxZ1lZcW5HWlM2TEpTWVI2dm5IX0lVMnBuUXRJME1qTXNQZDZyUkpZNTU1b3FoMTZEY0VPbmtr0gFsQVVfeXFMTmxwU1phSE1uMHVzZE55QlkzSTBFQ2FPRFh1YWgwNzJvMlpHcUdmUExWZWlFTkF4Z0NVaHYwOFNRb3lsQlpUbjEzekF6ei1lcHU5MVRXM182RHJHeGFkQ0R0YVdxb3JEVjE2VzR5?oc=5",
+      "title": "[유통 직썰] 고물가가 바꾼 연말 풍경…외식 줄고 홈파티 뜬다",
+      "published_at": "2026-12-24T06:00:00+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11cGhHYzlLdWNkczQ5a0NEVzJyZEE2ZVI0ZGttZno5VFRrUkZmVGlwTjNzTWZTN0QwdlJPY3lCaGxqQ0Y4Njdxa1dUTUlwRDFucnVKQ19HSkpnQ3ZCOURlZl9hR0FOUUdJYWJn?oc=5",
+      "title": "고물가에 달라진 크리스마스 풍경…외식 대신 홈파티 즐긴다",
+      "published_at": "2026-12-24T05:20:00+00:00"
     }
   ],
   "new_articles": 0
