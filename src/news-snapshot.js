@@ -1,7 +1,14 @@
 export const snapshot = {
-  "updated_at": "2026-12-24T18:24:48.940229+00:00",
+  "updated_at": "2026-12-25T04:57:42.757183+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
+    {
+      "title": "[연말기획 / 위기의 식탁②] 플랫폼 거래비용에 짓눌린 외식업계···소비자 가격 부담도 확대",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mS25aX25BTUlTUGdJQ0pEeWo0STlqa0Mxa25wa2plaWlZZ1lDWE1ESVRPeGhVT1BLREFhcWV3MXN6cUMycUVvc05RQkNUNmdWWHFvUjN6Z2p4d0NZaE5SamRSbnRWenZQc2c?oc=5",
+      "source": "서울파이낸스",
+      "published_at": "2026-12-25T01:00:00+00:00",
+      "original_url": "https://www.seoulfn.com/news/articleView.html?idxno=646616"
+    },
     {
       "title": "[마신] 소비자단체 “사모펀드 투자금 회수 부담, 외식가격 전가 점검해야”",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoTHltNFNHUFliVVNLb1NSUnpELW1PMFA2R1hySmFYUWpOMTdfdzlEazZvUnF6Y3RxX09VTnZCcW95eDFnNzRXRkE0TzNheUFTRHg2d2x2a3ItQ2NhenpWTXlCMWZJVlcxWVo4?oc=5",
@@ -36,21 +43,9 @@ export const snapshot = {
       "source": "위키리크스한국",
       "published_at": "2026-12-24T03:48:45+00:00",
       "original_url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196879"
-    },
-    {
-      "title": "고물가에 뜨는 ‘가성비 뷔페’…외식업계 출점 경쟁",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LZFgwbktxcjRYOXBUUm9NdUQ2c01WMFVHUG1Yb216T3FWYk1wSkxNSktpMFdFRWFiNkRhdTd4Mjg5d01RV2xHVEZ1eTk0NEttbnlrcVZPZGdKaDhERzU4MFNoODQ?oc=5",
-      "source": "포쓰저널",
-      "published_at": "2026-12-24T02:14:48+00:00",
-      "original_url": "https://www.4th.kr/news/articleView.html?idxno=2124851"
     }
   ],
   "history": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TMWw5al9JcjlYU0F2X2poLXlOLThYbDZERzhBRVVkaUI0V2hSU1BLVzNLaUZyR2tvdHJfbkRYZ0tYUFJsM0wwekgtdngyOVRGblBSdnF3amppaDM0TnVYNWVZN0ttV1UxRHhqWQ?oc=5",
-      "title": "미래 밥상의 주인공은?…4~5일 ‘2027 식품외식산업전망’ 개최",
-      "published_at": "2026-10-26T00:18:11+00:00"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Yd2dyU2RHZTk1NW5EVTNTNFBLaUpkYWdoM1BEWmtNY0NxSFVsT3VjVngxc2h1d2FQY01RUDk5dUR4bUhWOUliZXpDM0l2UDcwNUdwRWZuN19xMnBBbkdNUzF5U2Jwa2c5OG5ZT1N5dHJRdVU?oc=5",
       "title": "삼양식품 '불닭소스'로 미국 외식·급식 시장 공략, 김정수 현지 식탁 필수템 바라본다",
@@ -60,16 +55,6 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrV0xFd2ZoRElrQk9LdHdKdzZfOUtjSmlLaTBJZzd5cDg3dEFkZTFIYnNMaDBLV0JfMlVxZEl5MHFWbExrRFJUcjgtSkFmVGhXR2F1VGZGVG_SAVhBVV95cUxQa1dMRXdmaERJa0JPS3R3Snc2XzlLY0ppS2kwSWc3eXA4N3RBZGUxSGJzTGgwS1dCXzJVcWRJeTBxVmxMa0RSVHI4LUpBZlRoV0dhdVRmRlRv?oc=5",
       "title": "'가성비 조식' 뜬다…프랜차이즈 업계, 3조원 시장서 격돌",
       "published_at": "2026-10-26T06:04:53+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhcG03OFdhdENHOVBIRjdxTkZ2VnhfcktNOVNDZXFZQU9jdHZaaEdYTDkwX0pCNjdQdkY3aEJKUWlkVGVtT1FybUVQVENxSDE1anV5ODlETV9EQXJRTDQzNHdn?oc=5",
-      "title": "'2027 식품외식산업전망' 개최",
-      "published_at": "2026-10-26T01:01:16+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE96Z3lva1hiS2tKR2h1SjYwRHJLRERNajdYNmFuQ20tYXF6ZDFNelB2dHUzMGhFU1VlRm8tWVdZQ1k0a25mcTZLaVR1NVA5ODVaZy1aNXM4OU_SAVhBVV95cUxPemd5b2tYYktrSkdodUo2MERyS0RETWo3WDZhbkNtLWFxemQxTXpQdnR1MzBoRVNVZUZvLVlXWUNZNGtuZnE2S2lUdTVQOTg1WmctWjVzODlP?oc=5",
-      "title": "AI가 바꾸는 미래 밥상…식품·외식산업, 성장전략 찾는다",
-      "published_at": "2026-10-26T00:28:37+00:00"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1yaGNXbWY4dmdUTFl4b04xWlJjNlpfeERCdnl5OEhlUTlqTHRrWEdSbmtkMS11Y001YUwzaXRtbEJZR0JjUjJHNFE3Qm5QMlNCcDhGMzBkdWRjRWtZdjkwaWV0a2M3Tzk2RUpHQTRHQU9vdw?oc=5",
@@ -1160,6 +1145,11 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11cGhHYzlLdWNkczQ5a0NEVzJyZEE2ZVI0ZGttZno5VFRrUkZmVGlwTjNzTWZTN0QwdlJPY3lCaGxqQ0Y4Njdxa1dUTUlwRDFucnVKQ19HSkpnQ3ZCOURlZl9hR0FOUUdJYWJn?oc=5",
       "title": "고물가에 달라진 크리스마스 풍경…외식 대신 홈파티 즐긴다",
       "published_at": "2026-12-24T05:20:00+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mS25aX25BTUlTUGdJQ0pEeWo0STlqa0Mxa25wa2plaWlZZ1lDWE1ESVRPeGhVT1BLREFhcWV3MXN6cUMycUVvc05RQkNUNmdWWHFvUjN6Z2p4d0NZaE5SamRSbnRWenZQc2c?oc=5",
+      "title": "[연말기획 / 위기의 식탁②] 플랫폼 거래비용에 짓눌린 외식업계···소비자 가격 부담도 확대",
+      "published_at": "2026-12-25T01:00:00+00:00"
     }
   ],
   "new_articles": 0
