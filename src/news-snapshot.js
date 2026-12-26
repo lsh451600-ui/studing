@@ -1,7 +1,14 @@
 export const snapshot = {
-  "updated_at": "2026-12-26T04:56:00.854215+00:00",
+  "updated_at": "2026-12-26T17:26:41.145844+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
+    {
+      "title": "식당선 한끼 비용 줄이고 배달은 횟수부터 줄였다…고물가 생존법",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1MnhTNlN4NV9CaFMzVkdWWUxRZ2dLTi1Ia3FrMFNMLWZFbHQ5UHU3RVRMMnpRa1lNMXBFVkQtVzk1UlpFd3VKa3VBLWJLWE43d3NLckZB?oc=5",
+      "source": "헤럴드경제",
+      "published_at": "2026-12-26T06:00:00+00:00",
+      "original_url": "https://biz.heraldcorp.com/article/10980462"
+    },
     {
       "title": "[연말기획 / 위기의 식탁③] 외식 줄이고 집밥 늘리고···식품업계, 가성비 전략 재편(끝)",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GSE9DMWpYOXJ1QzhRQWxmeWFVdWJEZlpuNWxXMTA2bC1ib2VmV2FJWEZYaUZqX255SnphZC1NbWo5X2djdURZeWZvZWJHbExvS2o4LVRkTkdhMFVHQkdTd2QzanRUaTI0YUE?oc=5",
@@ -36,26 +43,9 @@ export const snapshot = {
       "source": "직썰",
       "published_at": "2026-12-24T06:00:00+00:00",
       "original_url": "https://www.ziksir.com/news/articleView.html?idxno=158341"
-    },
-    {
-      "title": "고물가에 달라진 크리스마스 풍경…외식 대신 홈파티 즐긴다",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11cGhHYzlLdWNkczQ5a0NEVzJyZEE2ZVI0ZGttZno5VFRrUkZmVGlwTjNzTWZTN0QwdlJPY3lCaGxqQ0Y4Njdxa1dUTUlwRDFucnVKQ19HSkpnQ3ZCOURlZl9hR0FOUUdJYWJn?oc=5",
-      "source": "시사오늘",
-      "published_at": "2026-12-24T05:20:00+00:00",
-      "original_url": "https://www.sisaon.co.kr/news/articleView.html?idxno=207285"
     }
   ],
   "history": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1yaGNXbWY4dmdUTFl4b04xWlJjNlpfeERCdnl5OEhlUTlqTHRrWEdSbmtkMS11Y001YUwzaXRtbEJZR0JjUjJHNFE3Qm5QMlNCcDhGMzBkdWRjRWtZdjkwaWV0a2M3Tzk2RUpHQTRHQU9vdw?oc=5",
-      "title": "신안 '1004굴', 말레이시아·홍콩 수출 확대…국내 고급 외식시장도 진출",
-      "published_at": "2026-10-27T08:27:25+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIY0laWGhvX004dmhCTUpjRm56d1VKSnlSR044YU5kdzlDa0ZUejN5MEFRcFVNdE1zUW81OUUySkZLSDdJdjI4SURXa1hzQ18tUlg3SGhSSlIyNjVYcE1lRDBmdlAyS0EtajU0?oc=5",
-      "title": "신안 '1004굴', 말레이시아·홍콩 진출…해외 고급 외식시장 공략에 속도",
-      "published_at": "2026-10-27T04:59:26+00:00"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mOGhEOW1haVIycHRDanFvaktDMlE4ak5kVi1wcmFMeHFUQlhBeG13Nld4MEd4REFvbDJWNlVTZlVFN1J0bnZYeDZlLUk3bmJBbnRLVmdYR1E0X0U?oc=5",
       "title": "외식 물가 부담에 ‘냉동 치킨’ 영토 확장… 식품업계, 공정 혁신으로 ‘식감 한계’ 넘는다",
@@ -1135,6 +1125,11 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GSE9DMWpYOXJ1QzhRQWxmeWFVdWJEZlpuNWxXMTA2bC1ib2VmV2FJWEZYaUZqX255SnphZC1NbWo5X2djdURZeWZvZWJHbExvS2o4LVRkTkdhMFVHQkdTd2QzanRUaTI0YUE?oc=5",
       "title": "[연말기획 / 위기의 식탁③] 외식 줄이고 집밥 늘리고···식품업계, 가성비 전략 재편(끝)",
       "published_at": "2026-12-26T01:00:00+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1MnhTNlN4NV9CaFMzVkdWWUxRZ2dLTi1Ia3FrMFNMLWZFbHQ5UHU3RVRMMnpRa1lNMXBFVkQtVzk1UlpFd3VKa3VBLWJLWE43d3NLckZB?oc=5",
+      "title": "식당선 한끼 비용 줄이고 배달은 횟수부터 줄였다…고물가 생존법",
+      "published_at": "2026-12-26T06:00:00+00:00"
     }
   ],
   "new_articles": 0
