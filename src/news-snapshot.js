@@ -1,7 +1,14 @@
 export const snapshot = {
-  "updated_at": "2026-12-25T18:26:08.804433+00:00",
+  "updated_at": "2026-12-26T04:56:00.854215+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
+    {
+      "title": "[연말기획 / 위기의 식탁③] 외식 줄이고 집밥 늘리고···식품업계, 가성비 전략 재편(끝)",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GSE9DMWpYOXJ1QzhRQWxmeWFVdWJEZlpuNWxXMTA2bC1ib2VmV2FJWEZYaUZqX255SnphZC1NbWo5X2djdURZeWZvZWJHbExvS2o4LVRkTkdhMFVHQkdTd2QzanRUaTI0YUE?oc=5",
+      "source": "서울파이낸스",
+      "published_at": "2026-12-26T01:00:00+00:00",
+      "original_url": "https://www.seoulfn.com/news/articleView.html?idxno=646618"
+    },
     {
       "title": "[연말기획 / 위기의 식탁②] 플랫폼 거래비용에 짓눌린 외식업계···소비자 가격 부담도 확대",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mS25aX25BTUlTUGdJQ0pEeWo0STlqa0Mxa25wa2plaWlZZ1lDWE1ESVRPeGhVT1BLREFhcWV3MXN6cUMycUVvc05RQkNUNmdWWHFvUjN6Z2p4d0NZaE5SamRSbnRWenZQc2c?oc=5",
@@ -36,13 +43,6 @@ export const snapshot = {
       "source": "시사오늘",
       "published_at": "2026-12-24T05:20:00+00:00",
       "original_url": "https://www.sisaon.co.kr/news/articleView.html?idxno=207285"
-    },
-    {
-      "title": "삼천리그룹, 외식에 식품 더해 F&B 다각화…김 수출로 해외 시장도 공략",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqbUlpU3lFZjBTUFNLNzRkRlpQQldrQmZmczRiUk9iREtpVkpnYUZxMjYyMlJGMV9JSy1rLWdxTUItNHA3SlhNandaNkpjemhLTXdMSnBGeGsxOUZMd3pZeXYtMkNvN2lsS0JMZ2pOSDA?oc=5",
-      "source": "위키리크스한국",
-      "published_at": "2026-12-24T03:48:45+00:00",
-      "original_url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196879"
     }
   ],
   "history": [
@@ -55,11 +55,6 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIY0laWGhvX004dmhCTUpjRm56d1VKSnlSR044YU5kdzlDa0ZUejN5MEFRcFVNdE1zUW81OUUySkZLSDdJdjI4SURXa1hzQ18tUlg3SGhSSlIyNjVYcE1lRDBmdlAyS0EtajU0?oc=5",
       "title": "신안 '1004굴', 말레이시아·홍콩 진출…해외 고급 외식시장 공략에 속도",
       "published_at": "2026-10-27T04:59:26+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GcW56RmR0Y0dXRFpZQjhwYktHYlkwWlc2UW9CcTE5Ykd2MzNIS2w3NnFnRGhXb05Jd2QwbXBmUEk0aVVxSUlTczIybGhnUnpPVlVjRjhJeTdtdw?oc=5",
-      "title": "중국산 공세에… 국산 김치 설 자리 좁아지는 외식시장",
-      "published_at": "2026-10-27T03:04:00+00:00"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mOGhEOW1haVIycHRDanFvaktDMlE4ak5kVi1wcmFMeHFUQlhBeG13Nld4MEd4REFvbDJWNlVTZlVFN1J0bnZYeDZlLUk3bmJBbnRLVmdYR1E0X0U?oc=5",
@@ -1135,6 +1130,11 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mS25aX25BTUlTUGdJQ0pEeWo0STlqa0Mxa25wa2plaWlZZ1lDWE1ESVRPeGhVT1BLREFhcWV3MXN6cUMycUVvc05RQkNUNmdWWHFvUjN6Z2p4d0NZaE5SamRSbnRWenZQc2c?oc=5",
       "title": "[연말기획 / 위기의 식탁②] 플랫폼 거래비용에 짓눌린 외식업계···소비자 가격 부담도 확대",
       "published_at": "2026-12-25T01:00:00+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GSE9DMWpYOXJ1QzhRQWxmeWFVdWJEZlpuNWxXMTA2bC1ib2VmV2FJWEZYaUZqX255SnphZC1NbWo5X2djdURZeWZvZWJHbExvS2o4LVRkTkdhMFVHQkdTd2QzanRUaTI0YUE?oc=5",
+      "title": "[연말기획 / 위기의 식탁③] 외식 줄이고 집밥 늘리고···식품업계, 가성비 전략 재편(끝)",
+      "published_at": "2026-12-26T01:00:00+00:00"
     }
   ],
   "new_articles": 0
