@@ -1,7 +1,14 @@
 export const snapshot = {
-  "updated_at": "2026-12-27T04:44:25.914946+00:00",
+  "updated_at": "2026-12-27T17:51:04.075063+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
+    {
+      "title": "외식 대신 '방문 셰프', 휴가는 '요양원'…코트라가 꼽은 2027 소비 트렌드",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqdzlDSjllb3N4U2c4eXJYall2SXdvclNBNElYc1BjUEFkSGt4U09qVVdQRjVjWl92aUtkVDNoZXQtZEFzcmYxY3hMNXdydlp3c1lGa0FUcGR6LW4ta1ByV9IBeEFVX3lxTFBwQmZPSWdFejR0R0lfS0ktcXl3U0U5bVpCWXpSZnhrc3RUOW5PVi1yNVpEQ2hBZWVyMXYtQldILTAzck1JOGl5S0pIV3UzcjlmTXo1ajZvN0dWVTNEcjlobzIxNnFqczg1a0lLN1ladXhBWWtydlFIYg?oc=5",
+      "source": "뉴시스",
+      "published_at": "2026-12-27T15:00:00+00:00",
+      "original_url": "https://www.newsis.com/view/NISX20261223_0003921516"
+    },
     {
       "title": "식당선 한끼 비용 줄이고 배달은 횟수부터 줄였다…고물가 생존법",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1MnhTNlN4NV9CaFMzVkdWWUxRZ2dLTi1Ia3FrMFNMLWZFbHQ5UHU3RVRMMnpRa1lNMXBFVkQtVzk1UlpFd3VKa3VBLWJLWE43d3NLckZB?oc=5",
@@ -36,26 +43,9 @@ export const snapshot = {
       "source": "농축유통신문",
       "published_at": "2026-12-24T06:33:23+00:00",
       "original_url": "https://www.amnews.co.kr/news/articleView.html?idxno=76376"
-    },
-    {
-      "title": "[유통 직썰] 고물가가 바꾼 연말 풍경…외식 줄고 홈파티 뜬다",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kQU1lU0k0MlNqVzYxeU5Pamtmc21CZ3U4ZEFLRGE1RGFEWV9wTTMxMzNxZ1lZcW5HWlM2TEpTWVI2dm5IX0lVMnBuUXRJME1qTXNQZDZyUkpZNTU1b3FoMTZEY0VPbmtr0gFsQVVfeXFMTmxwU1phSE1uMHVzZE55QlkzSTBFQ2FPRFh1YWgwNzJvMlpHcUdmUExWZWlFTkF4Z0NVaHYwOFNRb3lsQlpUbjEzekF6ei1lcHU5MVRXM182RHJHeGFkQ0R0YVdxb3JEVjE2VzR5?oc=5",
-      "source": "직썰",
-      "published_at": "2026-12-24T06:00:00+00:00",
-      "original_url": "https://www.ziksir.com/news/articleView.html?idxno=158341"
     }
   ],
   "history": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RWm1XOVdHY2NuSzdHME56S0sxQ3ZFX0xtUFFfUkVGTDhFVnlNdWdqelFXd2dhSUk5Z0JiU0VlUmlRVzNXdzhCZ3djVXc5U09ENkZIYnJVLUhCT0NOUmFtbm5sdEEtUTVvc1BIYzJB?oc=5",
-      "title": "기술은 기회, 소비 변화는 과제…식품·외식기업의 내년 전략 짚는다",
-      "published_at": "2026-10-28T15:11:14+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5akRNa1M2MW9yQ2YwM1doT3VFaDZfclQtUUxMN3h2MGxtNmxVaUNuR0tQdHNPWkdYUTlMbm5WZzJYazhhT1d1VE1kN20ybm8zc0U4MV9IREk2b2VkbnlacUhSWk80QQ?oc=5",
-      "title": "[업계는 지금]밥 한 끼 가격도 부담…외식 물가 오르자 편의점·도시락 전문점 판매 '쑥'",
-      "published_at": "2026-10-28T08:02:59+00:00"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZemU5OHpQRXVGSXR3czk3aXlpSG1uU3NtaGZiWHdIaE41OVNraEZUczRxLXVHNnBmT0JCVjZiSmE4U1Nfcmp6NlJ4UkI2V1ZUSzJQMUlSRkd4SWNJRk8xUElYSkRvRWM?oc=5",
       "title": "외식 물가 상승에 냉동치킨 시장 급성장...CJ제일제당·오뚜기·하림 경쟁 가열",
@@ -1120,6 +1110,11 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1MnhTNlN4NV9CaFMzVkdWWUxRZ2dLTi1Ia3FrMFNMLWZFbHQ5UHU3RVRMMnpRa1lNMXBFVkQtVzk1UlpFd3VKa3VBLWJLWE43d3NLckZB?oc=5",
       "title": "식당선 한끼 비용 줄이고 배달은 횟수부터 줄였다…고물가 생존법",
       "published_at": "2026-12-26T06:00:00+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqdzlDSjllb3N4U2c4eXJYall2SXdvclNBNElYc1BjUEFkSGt4U09qVVdQRjVjWl92aUtkVDNoZXQtZEFzcmYxY3hMNXdydlp3c1lGa0FUcGR6LW4ta1ByV9IBeEFVX3lxTFBwQmZPSWdFejR0R0lfS0ktcXl3U0U5bVpCWXpSZnhrc3RUOW5PVi1yNVpEQ2hBZWVyMXYtQldILTAzck1JOGl5S0pIV3UzcjlmTXo1ajZvN0dWVTNEcjlobzIxNnFqczg1a0lLN1ladXhBWWtydlFIYg?oc=5",
+      "title": "외식 대신 '방문 셰프', 휴가는 '요양원'…코트라가 꼽은 2027 소비 트렌드",
+      "published_at": "2026-12-27T15:00:00+00:00"
     }
   ],
   "new_articles": 0
