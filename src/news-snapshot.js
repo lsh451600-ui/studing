@@ -1,5 +1,5 @@
 export const snapshot = {
-  "updated_at": "2026-12-26T17:26:41.145844+00:00",
+  "updated_at": "2026-12-27T04:44:25.914946+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
     {
@@ -46,16 +46,6 @@ export const snapshot = {
     }
   ],
   "history": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mOGhEOW1haVIycHRDanFvaktDMlE4ak5kVi1wcmFMeHFUQlhBeG13Nld4MEd4REFvbDJWNlVTZlVFN1J0bnZYeDZlLUk3bmJBbnRLVmdYR1E0X0U?oc=5",
-      "title": "외식 물가 부담에 ‘냉동 치킨’ 영토 확장… 식품업계, 공정 혁신으로 ‘식감 한계’ 넘는다",
-      "published_at": "2026-10-28T00:10:00+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NQXhrVkJlY05NUlYzbHZieEhnSzFOSERoLUV2eWlQVGREOFZhbDdhN3VzZDV3cUZVczRHNkFqazY5a0MteGVFblVRR29rWnNNOEQxcHg3akstMmNld1NLWFhCeGRJN1NB0gFsQVVfeXFMTUduVVpJVlM3NmFQZ091ZW9TalpXNWkzU1dFSlMyckcybTlyV3BiQXAxRXlacXEwcFFQUlBzUzhCVFo1ZGFuREZ3cm5jRXYyODJUUi1PUVZlQkhHX29zXzdkeWozZm9BYm1iMFNu?oc=5",
-      "title": "식품·외식산업의 미래는?… 소비 트렌드부터 AI 혁신까지 총망라",
-      "published_at": "2026-10-27T20:33:00+00:00"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RWm1XOVdHY2NuSzdHME56S0sxQ3ZFX0xtUFFfUkVGTDhFVnlNdWdqelFXd2dhSUk5Z0JiU0VlUmlRVzNXdzhCZ3djVXc5U09ENkZIYnJVLUhCT0NOUmFtbm5sdEEtUTVvc1BIYzJB?oc=5",
       "title": "기술은 기회, 소비 변화는 과제…식품·외식기업의 내년 전략 짚는다",
