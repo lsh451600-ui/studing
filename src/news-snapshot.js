@@ -1,5 +1,5 @@
 export const snapshot = {
-  "updated_at": "2026-12-27T17:51:04.075063+00:00",
+  "updated_at": "2026-12-28T05:09:30.111475+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
     {
@@ -47,21 +47,6 @@ export const snapshot = {
   ],
   "history": [
     {
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZemU5OHpQRXVGSXR3czk3aXlpSG1uU3NtaGZiWHdIaE41OVNraEZUczRxLXVHNnBmT0JCVjZiSmE4U1Nfcmp6NlJ4UkI2V1ZUSzJQMUlSRkd4SWNJRk8xUElYSkRvRWM?oc=5",
-      "title": "외식 물가 상승에 냉동치킨 시장 급성장...CJ제일제당·오뚜기·하림 경쟁 가열",
-      "published_at": "2026-10-28T22:35:51+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON1JrUDNScy16YjhWa3hEaGpGamc1ZjMzVGpVRjZMeEtUeVdJYmtLMTgwdXVrUHNWWGVvR2JWUWVVYU9lS0ZTSE1nUFNoSlVLbko3SmttMnZmTWxlRkdDNW9UcGNmbXFLZGF5R2tVcnhETmVhd05pT3NzZVU2NTlKSmVlQkJyaEp6WjNIenZHVVp0dlh5N3c?oc=5",
-      "title": "외식 물가 부담에 냉동치킨 시장 경쟁 가열",
-      "published_at": "2026-10-28T21:10:01+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84d1hod2pRX2c4Y01rOUJzWEJUR2pYSzVPdlVabE00Qkd1aHF5WkNNYjg1LTU4eVc2WU4xTW9jVEtkLS1DV0JXejZqMlNXbTdSMmU0c1NJc3ltZm9ISVYydVNJZmJ3a0VNLVE?oc=5",
-      "title": "외식 물가 부담에 냉동치킨 '인기'…식품업계, 차별화 경쟁 속도",
-      "published_at": "2026-10-28T21:10:00+00:00"
-    },
-    {
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05eVJYNS1fZ0ZZVVlTREsySUVVM1M0dmpzdlVXaF9WeTF1bElCdk53dlJUcXhiUzRRaTJRdmlrTFQxS3hvM2tmNWM5dFhvMlU3UkJ1RGJmMXNvMElfUUlBV0hkNlA?oc=5",
       "title": "[기획] 소비산업 고용 재편…매장·외식 줄고 ‘운수·창고업·배송’ 늘었다",
       "published_at": "2026-10-29T06:03:56+00:00"
@@ -70,11 +55,6 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9fTnJzaHRVZEFxMmVYWWl3bVdvYWNiUWwwc3UyOGtaNlZ2MVZJa0xNcUQ4ZmNRdDczUlloVUk0UTZ5U21YeUZXaDZ3bXdzU3ZRTHNaTmd3ZHpJaFgzcnBURXVtUExVeDd5VUc0MVVzLWhZSmVMS2hpMdIBeEFVX3lxTE9fTnJzaHRVZEFxMmVYWWl3bVdvYWNiUWwwc3UyOGtaNlZ2MVZJa0xNcUQ4ZmNRdDczUlloVUk0UTZ5U21YeUZXaDZ3bXdzU3ZRTHNaTmd3ZHpJaFgzcnBURXVtUExVeDd5VUc0MVVzLWhZSmVMS2hpMQ?oc=5",
       "title": "가정·외식업체 쌀 소비 동반 감소",
       "published_at": "2026-10-29T05:36:21+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OSjRXQmFGZXNvYlAwXzJSRUxKcng1T1g3YVVOdjY3Zi0zQ1lTdGpGOG8wZVI4NWFGUktKTzF4MjdQZWpQaWRhMkNKcm5zV2dQR0pobkNNSWFsVVJPR2g0SDhzbnZnUEp0bHYwOVNRbmtsYms?oc=5",
-      "title": "쌀값 내려도 판매는 부진… 가구 소비·외식업체 구매도 나란히 줄었다",
-      "published_at": "2026-10-29T02:40:57+00:00"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NT2lzcWdVeW11ajJEWXk0VzRKaXBZMm1yeThSMWx4dWpnc0lhSXZBSXVuWWZhRmdiZWw5LTNNeVE1dldybzVfUHZPZTZEUzR6SGNEemJvX2ZJRXpnaWhzVkJrbERUVkhU?oc=5",
