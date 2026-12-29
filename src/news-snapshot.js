@@ -1,56 +1,51 @@
 export const snapshot = {
-  "updated_at": "2026-12-29T06:16:05.690584+00:00",
+  "updated_at": "2026-12-29T19:41:49.701180+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
     {
-      "title": "aT, 2027년 외식 트렌드 발표… 고물가 속 '실속 소비' 확산",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ya0dIQmsyQVlfMS1uNnNxMHhtSVNVc2Z1c3lWU3dsQmpMd1ZDYUxJTFRZNlE5RzdjVTZKTF90RnU0RGdmbFcyUzA1QWZNeVRnaTB0U09tRnd1ek9HLUpPRnJIMHpSREd4U0VMNVd3?oc=5",
-      "source": "S저널",
-      "published_at": "2026-12-29T05:53:12+00:00",
-      "original_url": "https://www.s-journal.co.kr/news/articleView.html?idxno=46870"
+      "title": "aT, 내년 외식 트렌드로 슬림 다이닝 발표",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWlZoN0V0LWhhQWpiZHZuNXlFUVV3TjloWjNMWk1xRHNibnlILWw2N2NNbURnYzhsdmRUOXAydkNCLVJxYVpscGh4VlJEcXFwZlBXcnBRbWd2YU5GWURZMmVZLXN2YXQzV1R3SC1sQmFPNXZLWjI5cHlLallQcmhlZTJJZmRUUQ?oc=5",
+      "source": "데일리바이트",
+      "published_at": "2026-12-29T09:39:41+00:00",
+      "original_url": "https://www.mydailybyte.com/littlebit/news/0f9621e0-7716-4398-9d6e-93d2adf7de03"
     },
     {
-      "title": "“외식은 가볍게, 맛은 확실하게”…aT, 2027 외식 트렌드 발표",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fWE1CQzlNUjF3bU5NbnRmNTB0dXNPODA2a0tqdzVGT1MzMjc2UXVZaWtxS0FlRnRiYmpidjNlWTctTk0wSjR6RlNhUFZOUWEydnNmS040dnZneC1ydzM1OXgyLS1sR1VtZ0hsOTNKNnBHdw?oc=5",
-      "source": "인더스트리뉴스",
-      "published_at": "2026-12-29T05:35:20+00:00",
-      "original_url": "https://www.industrynews.co.kr/news/articleView.html?idxno=92424"
+      "title": "[업계는지금]고물가에도 연말 외식은 뜨겁다…패밀리레스토랑 매출 '껑충'",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15Wi1Pa080RFMwQ2FVR3BMQVZMWXhZNVdUQjl1UkJubkhyM1BTRlZveTJOOUxvTXZPX0NjU0pidGdVNnZ0Z3BxUjM2UnVfaHhjVXhVSlg3R0RkYVdjbXlSd1c3a2RsUQ?oc=5",
+      "source": "푸드투데이",
+      "published_at": "2026-12-29T08:50:14+00:00",
+      "original_url": "https://www.foodtoday.or.kr/news/article.html?no=211025"
     },
     {
-      "title": "내년 외식 트렌드...“고물가 속 외식 횟수는 유지...맛과 품질, 검증된 음식점 찾는다”",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YNTJIcTZrSmNMUXJwR0Zmajl6eURwZEdYOG9QUWlUNUItZ3R4emZSNms2cWFUem1BdzFudUNJRXdmYVo2VkpTN214SVlYT1FaaHFFWGZqQWJxbFp0QTRKZUhUS1pVbzEzZWp3YQ?oc=5",
-      "source": "식품저널 foodnews",
-      "published_at": "2026-12-29T04:58:25+00:00",
-      "original_url": "https://www.foodnews.co.kr/news/articleView.html?idxno=121606"
+      "title": "한국농수산식품유통공사, ‘2027년 외식 트렌드’ 10대 키워드 발표",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBjeTJ1Y2RheFgxczMzdVlNbmpFbjB1ejgxd2N0d2xMY1NMTl9zbEVWbHpzLUlfT2w4VXdMRk1UaDVMYnFEdE5PS1R5NlFKdw?oc=5",
+      "source": "이코노믹포스트",
+      "published_at": "2026-12-29T08:26:56+00:00",
+      "original_url": "https://www.economicpost.co.kr/187867"
     },
     {
-      "title": "aT, ‘2027년 외식 트렌드’ 10대 키워드 발표 및 우수 국산 밀 생산단지 6곳 선정",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1jWXJVVjFTWVktRnUtbnVrdndHTjJIRFYyckxSNTRBYy1GTFl3T0lreHNVeDJOZFhGWExialZIM3BBQQ?oc=5",
-      "source": "브레이크뉴스",
-      "published_at": "2026-12-29T04:10:00+00:00",
-      "original_url": "https://breaknews.com/1264922"
+      "title": "슬림 다이닝·근본 소비·AI 활용…aT, 외식트렌드 10대 키워드 발표",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sN0xDQkMwaTM4am9zV1JFTGhqQ1ZCRTJqZXBMTWZJczZRdjZBVUZCOThia1V5d2hzWGZISlk5WFVSYVpOWHJFMEJIdHEwYl90QUQyTdIBWEFVX3lxTE1HeGh5UWIxcE1Ga041ZTRsbkdKZkc2czRjZXFpaTNYa3FoMS1IekRoZk1JSnFEajBLbkt4eU9WN3VnNzE5UWd5QU1ySHU1QjdXR1JYWGpvMnY?oc=5",
+      "source": "미디어펜",
+      "published_at": "2026-12-29T07:56:03+00:00",
+      "original_url": "https://www.mediapen.com/news/view/1147831"
     },
     {
-      "title": "aT, ‘2027년 외식트렌드’...슬림 다이닝 등 10대 키워드 발표",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xWFd3MkZIUF9XamEzemYzaHk4c0s5WHR5ZDlFTXdJXzJJQjBoZnBtR3A4RkwzRGs3Z25QSU5haHhfVmwzOWItRTNscS1nVWVJb3p4TzY0NFJqdUhOWmtpdg?oc=5",
-      "source": "한국농촌경제신문",
-      "published_at": "2026-12-29T03:01:16+00:00",
-      "original_url": "https://www.kenews.co.kr/news/article.html?no=90396"
+      "title": "aT, 2027년 외식 트렌드 10대 키워드 발표…슬림 다이닝 주목",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VR21SVHNpZzRfNFdzRENtVDNBMmd3XzhXNkhKVmR6UEdJVmxiUngzR3c1WmpJWVF3Wi1EQ0xURWxTTU5ucHg2cUUtTWJCUldIUlo4ME5hZC1PZ01EcWtFMXVRd09vYTNTcnMyNHdR?oc=5",
+      "source": "국제뉴스",
+      "published_at": "2026-12-29T07:49:01+00:00",
+      "original_url": "https://www.gukjenews.com/news/articleView.html?idxno=3795722"
     },
     {
-      "title": "[연말기획/식탁 물가②] 배달앱 비용 늘자…식당은 이중가격",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oOHVOWVZDdEZzLTE0M3FXVUR6VEVqb2ZlV29CNUZrUGRVcGhwOEc5LUpwd2dsUFg3QmZKdzRVX0pHcjZuTmN6Z1ZyZTZoQXY5MWlVTHZjOW9ESlpfUkc2Sk9sd0xkSGpH?oc=5",
-      "source": "자본시장뉴스",
-      "published_at": "2026-12-29T03:00:00+00:00",
-      "original_url": "https://www.jabon.co.kr/news/articleView.html?idxno=10552"
+      "title": "[트렌드리포트] 외식의 공식이 바뀐다… 2027년 키워드 ‘슬림·근본·AI’",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xMzZvS0VJeG1leFNGZFd2RllualFhNUN1bXpvbEpFQzlrS2t5YmVBdlF5a3RsSGVzaDNvVnd1eXBSTFJ4bXB3V1h2S2d3b0x3ckduMEFLbjd5QmVRUW9nMGlxdmo3TVVEUXU0?oc=5",
+      "source": "더바이어",
+      "published_at": "2026-12-29T06:47:34+00:00",
+      "original_url": "https://www.withbuyer.com/news/articleView.html?idxno=34288"
     }
   ],
   "history": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80anVveWtwaHhuQ1JYTHJPY3VNblZkcnRZcnN1UFlSOXhkaW1CeHRRUU96VlEtWUhCdFVXYlU5bUo3amNJM2RnWXlIVUVUNHFXZkJtYTJ6eXZyZEhaSW5CdnZObGFfazQ1bFNiVGg2UTFReV9PUE9R0gF3QVVfeXFMTzRqdW95a3BoeG5DUlhMck9jdU1uVmRydFlyc3VQWVI5eGRpbUJ4dFFRT3pWUS1ZSEJ0VVdiVTltSjdqY0kzZGdZeUhVRVQ0cVdmQm1hMnp5dnJkSFpJbkJ2dk5sYV9rNDVsU2JUaDZRMVF5X09QT1E?oc=5",
-      "title": "“골목이 살아야 도시가 산다”… ‘2027 대구 식품외식산업 전망 세미나’ 뜨거운 열기 속 폐막",
-      "published_at": "2026-10-30T13:34:56+00:00"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VYjB1Vkt2R3VWQjZFZkhGNWJSYTNzMFkwX2RaZEJocDR4SU9rTUhIUEdCeEhsV0dpZVAxR1JHWVVkazZnQmFaaVpwMDJ5REQ4eUkwa2ZZN1FKenRqMUdFblRTU1VVUWRheHdxMzNFTUPSAXBBVV95cUxNVWIwdVZLdkd1VkI2RWZIRjViUmEzczBZMF9kWmRCaHA0eElPa01ISFBHQnhIbFdHaWVQMUdSR1lVZGs2Z0JhWmlacDAyeUREOHlJMGtmWTdRSnp0ajFHRW5UU1NVVVFkYXh3cTMzRU1D?oc=5",
       "title": "땅스부대찌개, ‘2026 베트남 국제 프랜차이즈쇼’ 참가···동남아 시장 접점 확대",
@@ -1125,7 +1120,42 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fWE1CQzlNUjF3bU5NbnRmNTB0dXNPODA2a0tqdzVGT1MzMjc2UXVZaWtxS0FlRnRiYmpidjNlWTctTk0wSjR6RlNhUFZOUWEydnNmS040dnZneC1ydzM1OXgyLS1sR1VtZ0hsOTNKNnBHdw?oc=5",
       "title": "“외식은 가볍게, 맛은 확실하게”…aT, 2027 외식 트렌드 발표",
       "published_at": "2026-12-29T05:35:20+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWlZoN0V0LWhhQWpiZHZuNXlFUVV3TjloWjNMWk1xRHNibnlILWw2N2NNbURnYzhsdmRUOXAydkNCLVJxYVpscGh4VlJEcXFwZlBXcnBRbWd2YU5GWURZMmVZLXN2YXQzV1R3SC1sQmFPNXZLWjI5cHlLallQcmhlZTJJZmRUUQ?oc=5",
+      "title": "aT, 내년 외식 트렌드로 슬림 다이닝 발표",
+      "published_at": "2026-12-29T09:39:41+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15Wi1Pa080RFMwQ2FVR3BMQVZMWXhZNVdUQjl1UkJubkhyM1BTRlZveTJOOUxvTXZPX0NjU0pidGdVNnZ0Z3BxUjM2UnVfaHhjVXhVSlg3R0RkYVdjbXlSd1c3a2RsUQ?oc=5",
+      "title": "[업계는지금]고물가에도 연말 외식은 뜨겁다…패밀리레스토랑 매출 '껑충'",
+      "published_at": "2026-12-29T08:50:14+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sN0xDQkMwaTM4am9zV1JFTGhqQ1ZCRTJqZXBMTWZJczZRdjZBVUZCOThia1V5d2hzWGZISlk5WFVSYVpOWHJFMEJIdHEwYl90QUQyTdIBWEFVX3lxTE1HeGh5UWIxcE1Ga041ZTRsbkdKZkc2czRjZXFpaTNYa3FoMS1IekRoZk1JSnFEajBLbkt4eU9WN3VnNzE5UWd5QU1ySHU1QjdXR1JYWGpvMnY?oc=5",
+      "title": "슬림 다이닝·근본 소비·AI 활용…aT, 외식트렌드 10대 키워드 발표",
+      "published_at": "2026-12-29T07:56:03+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VR21SVHNpZzRfNFdzRENtVDNBMmd3XzhXNkhKVmR6UEdJVmxiUngzR3c1WmpJWVF3Wi1EQ0xURWxTTU5ucHg2cUUtTWJCUldIUlo4ME5hZC1PZ01EcWtFMXVRd09vYTNTcnMyNHdR?oc=5",
+      "title": "aT, 2027년 외식 트렌드 10대 키워드 발표…슬림 다이닝 주목",
+      "published_at": "2026-12-29T07:49:01+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xMzZvS0VJeG1leFNGZFd2RllualFhNUN1bXpvbEpFQzlrS2t5YmVBdlF5a3RsSGVzaDNvVnd1eXBSTFJ4bXB3V1h2S2d3b0x3ckduMEFLbjd5QmVRUW9nMGlxdmo3TVVEUXU0?oc=5",
+      "title": "[트렌드리포트] 외식의 공식이 바뀐다… 2027년 키워드 ‘슬림·근본·AI’",
+      "published_at": "2026-12-29T06:47:34+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56cU5oLWxYd1lubFROcXRFWkxFMzNFVnRsa0Y3R1hsUk1nWHZoQnRGT3FxdENJZ0lLejJQTFRtMjY0WTI4eVU5dFJnMXBvVzVVb2hqbkRXSHJER1Jfc0VUSg?oc=5",
+      "title": "김밥 반 줄·검증된 맛집…고물가에 달라지는 외식 풍경",
+      "published_at": "2026-12-29T06:35:33+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBjeTJ1Y2RheFgxczMzdVlNbmpFbjB1ejgxd2N0d2xMY1NMTl9zbEVWbHpzLUlfT2w4VXdMRk1UaDVMYnFEdE5PS1R5NlFKdw?oc=5",
+      "title": "한국농수산식품유통공사, ‘2027년 외식 트렌드’ 10대 키워드 발표",
+      "published_at": "2026-12-29T08:26:56+00:00"
     }
   ],
-  "new_articles": 2
+  "new_articles": 1
 };
