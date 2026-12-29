@@ -1,66 +1,51 @@
 export const snapshot = {
-  "updated_at": "2026-12-28T22:04:31.604995+00:00",
+  "updated_at": "2026-12-29T06:16:05.690584+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
     {
-      "title": "‘한끼 2만3000원’ 밥 사먹기도 겁난다…혼밥 줄고 외식약속도 끊었다",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Tc1BrUWJpSEdQaFV6U2JvVElwZndpZ0JhRDh5SGh3cVlMemI0Zmh4eEs1VDBiZGdKczhhZDlub2dIUGhVZnJ0V1A2c2dGc1doSHFGemF3?oc=5",
-      "source": "헤럴드경제",
-      "published_at": "2026-12-28T09:00:00+00:00",
-      "original_url": "https://biz.heraldcorp.com/article/10982034"
+      "title": "aT, 2027년 외식 트렌드 발표… 고물가 속 '실속 소비' 확산",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ya0dIQmsyQVlfMS1uNnNxMHhtSVNVc2Z1c3lWU3dsQmpMd1ZDYUxJTFRZNlE5RzdjVTZKTF90RnU0RGdmbFcyUzA1QWZNeVRnaTB0U09tRnd1ek9HLUpPRnJIMHpSREd4U0VMNVd3?oc=5",
+      "source": "S저널",
+      "published_at": "2026-12-29T05:53:12+00:00",
+      "original_url": "https://www.s-journal.co.kr/news/articleView.html?idxno=46870"
     },
     {
-      "title": "[유통 포커스] 식재료부터 주방·외식까지…기업들, ‘흑백요리사3’에 올라탄 이유",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wQkFfM1pVWkozY3ZKMnRKZzRyOV9GdWpKcVNIdzMwSnMxU1RpTVlOdjJRbGViM0xvVkZtckpTMUJmNDNUT0FMbjJaVldmc25vNGlmOEZuSW52ZEx3MUtsNDM5V3dRRmRmNXhnTw?oc=5",
-      "source": "뉴시안",
-      "published_at": "2026-12-28T08:01:37+00:00",
-      "original_url": "https://www.newsian.co.kr/news/articleView.html?idxno=103999"
+      "title": "“외식은 가볍게, 맛은 확실하게”…aT, 2027 외식 트렌드 발표",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fWE1CQzlNUjF3bU5NbnRmNTB0dXNPODA2a0tqdzVGT1MzMjc2UXVZaWtxS0FlRnRiYmpidjNlWTctTk0wSjR6RlNhUFZOUWEydnNmS040dnZneC1ydzM1OXgyLS1sR1VtZ0hsOTNKNnBHdw?oc=5",
+      "source": "인더스트리뉴스",
+      "published_at": "2026-12-29T05:35:20+00:00",
+      "original_url": "https://www.industrynews.co.kr/news/articleView.html?idxno=92424"
     },
     {
-      "title": "외식 성장률 반토막…배달·가성비로 웃은 치킨·버거",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpZElVT1lycnVEOEZGX3dFandhbll4Z083VzdrTk9HQVpTbUg1SmJBQ21OWXEyekUyUG0tU1QtMENZRWdVbU5kWUFOSUxkUjZpS2Jxak4ycVVNRVpNdkJDTHdtWk9pNHk3S0w1aw?oc=5",
-      "source": "프라임경제",
-      "published_at": "2026-12-28T08:00:03+00:00",
-      "original_url": "https://m.newsprime.co.kr/section_view.html?no=760979&menu=1"
+      "title": "내년 외식 트렌드...“고물가 속 외식 횟수는 유지...맛과 품질, 검증된 음식점 찾는다”",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YNTJIcTZrSmNMUXJwR0Zmajl6eURwZEdYOG9QUWlUNUItZ3R4emZSNms2cWFUem1BdzFudUNJRXdmYVo2VkpTN214SVlYT1FaaHFFWGZqQWJxbFp0QTRKZUhUS1pVbzEzZWp3YQ?oc=5",
+      "source": "식품저널 foodnews",
+      "published_at": "2026-12-29T04:58:25+00:00",
+      "original_url": "https://www.foodnews.co.kr/news/articleView.html?idxno=121606"
     },
     {
-      "title": "외식 소비 위축에…숙박·음식점업 5년 새 2만9000개 감소",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE14OVc2ckc5LXR3S0lreFAzS3I1X25yWW9LZVpGaFhfRVFIeHlKd3JsZ2NmZ2NGTTl0Y3lRMEhCRnRZZFRuRWZHbjRFVkFvaWtwM3dtcHJ0dmhaOVloRlJkUjZWY3l1QlhBbG1JLURfUldCZw?oc=5",
-      "source": "중앙이코노미뉴스",
-      "published_at": "2026-12-28T06:33:33+00:00",
-      "original_url": "https://www.joongangenews.com/news/articleView.html?idxno=573827"
+      "title": "aT, ‘2027년 외식 트렌드’ 10대 키워드 발표 및 우수 국산 밀 생산단지 6곳 선정",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1jWXJVVjFTWVktRnUtbnVrdndHTjJIRFYyckxSNTRBYy1GTFl3T0lreHNVeDJOZFhGWExialZIM3BBQQ?oc=5",
+      "source": "브레이크뉴스",
+      "published_at": "2026-12-29T04:10:00+00:00",
+      "original_url": "https://breaknews.com/1264922"
     },
     {
-      "title": "고물가에 외식 대신 ‘홈파티’…간편 조리가전 주목",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CR0Z5S19oZWI4R1hzeklkX294TWE3VTUtdTB6WHI1Z05pOVVHT1V4Qm1heVBQZkR4eFFWWWZ6LXFEcWZSM2JMUkRQX2dOWHlmRGtzU01FbTFqZzMzMWE5OEhHek1OU1lt?oc=5",
-      "source": "테크월드",
-      "published_at": "2026-12-28T04:50:00+00:00",
-      "original_url": "https://www.epnc.co.kr/news/articleView.html?idxno=411842"
+      "title": "aT, ‘2027년 외식트렌드’...슬림 다이닝 등 10대 키워드 발표",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xWFd3MkZIUF9XamEzemYzaHk4c0s5WHR5ZDlFTXdJXzJJQjBoZnBtR3A4RkwzRGs3Z25QSU5haHhfVmwzOWItRTNscS1nVWVJb3p4TzY0NFJqdUhOWmtpdg?oc=5",
+      "source": "한국농촌경제신문",
+      "published_at": "2026-12-29T03:01:16+00:00",
+      "original_url": "https://www.kenews.co.kr/news/article.html?no=90396"
     },
     {
-      "title": "외식 대신 '방문 셰프', 휴가는 '요양원'…코트라가 꼽은 2027 소비 트렌드",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqdzlDSjllb3N4U2c4eXJYall2SXdvclNBNElYc1BjUEFkSGt4U09qVVdQRjVjWl92aUtkVDNoZXQtZEFzcmYxY3hMNXdydlp3c1lGa0FUcGR6LW4ta1ByV9IBeEFVX3lxTFBwQmZPSWdFejR0R0lfS0ktcXl3U0U5bVpCWXpSZnhrc3RUOW5PVi1yNVpEQ2hBZWVyMXYtQldILTAzck1JOGl5S0pIV3UzcjlmTXo1ajZvN0dWVTNEcjlobzIxNnFqczg1a0lLN1ladXhBWWtydlFIYg?oc=5",
-      "source": "뉴시스",
-      "published_at": "2026-12-27T15:00:00+00:00",
-      "original_url": "https://www.newsis.com/view/NISX20261223_0003921516"
+      "title": "[연말기획/식탁 물가②] 배달앱 비용 늘자…식당은 이중가격",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oOHVOWVZDdEZzLTE0M3FXVUR6VEVqb2ZlV29CNUZrUGRVcGhwOEc5LUpwd2dsUFg3QmZKdzRVX0pHcjZuTmN6Z1ZyZTZoQXY5MWlVTHZjOW9ESlpfUkc2Sk9sd0xkSGpH?oc=5",
+      "source": "자본시장뉴스",
+      "published_at": "2026-12-29T03:00:00+00:00",
+      "original_url": "https://www.jabon.co.kr/news/articleView.html?idxno=10552"
     }
   ],
   "history": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NT2lzcWdVeW11ajJEWXk0VzRKaXBZMm1yeThSMWx4dWpnc0lhSXZBSXVuWWZhRmdiZWw5LTNNeVE1dldybzVfUHZPZTZEUzR6SGNEemJvX2ZJRXpnaWhzVkJrbERUVkhU?oc=5",
-      "title": "여행엔 쓰고 외식엔 아꼈다…카드 소비 증가세 둔화",
-      "published_at": "2026-10-30T00:41:49+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53cGdIZjZqOVpGN3lsWnIxaXZGT1FpYkF5cVF1R0RweWNLd3F6MzBZa2ktOExZNGF6OG9oNE9EOTVmVXRTaXM2a3NlRTBnSmMzLWg1QzdydGlQVGtXMnk2MDNmQ29NXzJ3Z1VaYUViZVpUZlU?oc=5",
-      "title": "카드 소비도 ‘양극화’…백화점·온라인↑ 대형마트·외식↓",
-      "published_at": "2026-10-30T05:12:37+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkT2ppSEROdUhBN0drd1p3WEF5X2cyblZVTmplc2tDSTRIcjJYeWVJUEJ0OGdYd3JxbjFMTS1NRW8tRjJERU16N1N6S01FeXhwS1FZVnBsUnRGR05sNEdqQWVHSnR1NWFoTFhGSGdBOV9VZw?oc=5",
-      "title": "초가성비 수요 급증…외식업계 전반으로 확대",
-      "published_at": "2026-10-30T04:41:32+00:00"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80anVveWtwaHhuQ1JYTHJPY3VNblZkcnRZcnN1UFlSOXhkaW1CeHRRUU96VlEtWUhCdFVXYlU5bUo3amNJM2RnWXlIVUVUNHFXZkJtYTJ6eXZyZEhaSW5CdnZObGFfazQ1bFNiVGg2UTFReV9PUE9R0gF3QVVfeXFMTzRqdW95a3BoeG5DUlhMck9jdU1uVmRydFlyc3VQWVI5eGRpbUJ4dFFRT3pWUS1ZSEJ0VVdiVTltSjdqY0kzZGdZeUhVRVQ0cVdmQm1hMnp5dnJkSFpJbkJ2dk5sYV9rNDVsU2JUaDZRMVF5X09QT1E?oc=5",
       "title": "“골목이 살아야 도시가 산다”… ‘2027 대구 식품외식산업 전망 세미나’ 뜨거운 열기 속 폐막",
@@ -1100,7 +1085,47 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CR0Z5S19oZWI4R1hzeklkX294TWE3VTUtdTB6WHI1Z05pOVVHT1V4Qm1heVBQZkR4eFFWWWZ6LXFEcWZSM2JMUkRQX2dOWHlmRGtzU01FbTFqZzMzMWE5OEhHek1OU1lt?oc=5",
       "title": "고물가에 외식 대신 ‘홈파티’…간편 조리가전 주목",
       "published_at": "2026-12-28T04:50:00+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YNTJIcTZrSmNMUXJwR0Zmajl6eURwZEdYOG9QUWlUNUItZ3R4emZSNms2cWFUem1BdzFudUNJRXdmYVo2VkpTN214SVlYT1FaaHFFWGZqQWJxbFp0QTRKZUhUS1pVbzEzZWp3YQ?oc=5",
+      "title": "내년 외식 트렌드...“고물가 속 외식 횟수는 유지...맛과 품질, 검증된 음식점 찾는다”",
+      "published_at": "2026-12-29T04:58:25+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1jWXJVVjFTWVktRnUtbnVrdndHTjJIRFYyckxSNTRBYy1GTFl3T0lreHNVeDJOZFhGWExialZIM3BBQQ?oc=5",
+      "title": "aT, ‘2027년 외식 트렌드’ 10대 키워드 발표 및 우수 국산 밀 생산단지 6곳 선정",
+      "published_at": "2026-12-29T04:10:00+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xWFd3MkZIUF9XamEzemYzaHk4c0s5WHR5ZDlFTXdJXzJJQjBoZnBtR3A4RkwzRGs3Z25QSU5haHhfVmwzOWItRTNscS1nVWVJb3p4TzY0NFJqdUhOWmtpdg?oc=5",
+      "title": "aT, ‘2027년 외식트렌드’...슬림 다이닝 등 10대 키워드 발표",
+      "published_at": "2026-12-29T03:01:16+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oOHVOWVZDdEZzLTE0M3FXVUR6VEVqb2ZlV29CNUZrUGRVcGhwOEc5LUpwd2dsUFg3QmZKdzRVX0pHcjZuTmN6Z1ZyZTZoQXY5MWlVTHZjOW9ESlpfUkc2Sk9sd0xkSGpH?oc=5",
+      "title": "[연말기획/식탁 물가②] 배달앱 비용 늘자…식당은 이중가격",
+      "published_at": "2026-12-29T03:00:00+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mOUJBbmo3Z2FYR2wtVnZkUFJxYTNkZ1k5Y0xOdlVjZzNCMFJKOXo0ZW5MZ1NMZXNMMVM5dHNQMVd1X0JMaGU0V2Z0OFBGbU5aTWJ2TXkxT25QblktTVhxNTRvZ3FydWM?oc=5",
+      "title": "내년 외식시장 \"슬림 다이닝·근본 소비\"",
+      "published_at": "2026-12-29T02:59:58+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5KYy1yWkpjWnBnOTQydXhFSTdvUHJJQnFjQ21mT3Y2d1Blc1h5MzdJcGpleGNtdkpHZmdn?oc=5",
+      "title": "외식도 ‘가성비 생존전’…2027년 소비 판 바뀐다",
+      "published_at": "2026-12-29T01:19:00+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ya0dIQmsyQVlfMS1uNnNxMHhtSVNVc2Z1c3lWU3dsQmpMd1ZDYUxJTFRZNlE5RzdjVTZKTF90RnU0RGdmbFcyUzA1QWZNeVRnaTB0U09tRnd1ek9HLUpPRnJIMHpSREd4U0VMNVd3?oc=5",
+      "title": "aT, 2027년 외식 트렌드 발표… 고물가 속 '실속 소비' 확산",
+      "published_at": "2026-12-29T05:53:12+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fWE1CQzlNUjF3bU5NbnRmNTB0dXNPODA2a0tqdzVGT1MzMjc2UXVZaWtxS0FlRnRiYmpidjNlWTctTk0wSjR6RlNhUFZOUWEydnNmS040dnZneC1ydzM1OXgyLS1sR1VtZ0hsOTNKNnBHdw?oc=5",
+      "title": "“외식은 가볍게, 맛은 확실하게”…aT, 2027 외식 트렌드 발표",
+      "published_at": "2026-12-29T05:35:20+00:00"
     }
   ],
-  "new_articles": 0
+  "new_articles": 2
 };
