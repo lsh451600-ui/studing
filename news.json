@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-30T05:22:16.804685+00:00",
+  "updated_at": "2026-12-30T19:09:15.225533+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
+    {
+      "title": "내년 식품·외식 트렌드 고물가에 소량·건강 소비 부상",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWNmI0SmgtTDVFMExVZDVLX0RhZjE0aE9kSE00aHZmSTJSWTNvWXIwaG9SZFZFWXdDR1JFVmNrU2t5bUJRandHTE5zWXBGWk5EdGZjVU5jQWJpc2FIN252T1M5Ry1SN0VCU1ROdVNaYk5UWUk?oc=5",
+      "source": "핀포인트뉴스",
+      "published_at": "2026-12-30T07:30:44+00:00",
+      "original_url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519316"
+    },
+    {
+      "title": "11월 생산 반등에도…고금리·고물가로 소비·외식 2개월 연속 뒷걸음",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFN2ZTekNSWmd4WlBlTXFCY2RVRGFPREkwWGpfejJub19EM29vQkFhbXN1WDdQaWlJLVVmYlpRRktLTTRFaHEyLXZWYVpsd2ZEMTQzVkpxS2xmYUpZbHpHLXlwSVlwdXJ2UUZ3UkFuU18tZw?oc=5",
+      "source": "한겨레",
+      "published_at": "2026-12-30T06:06:00+00:00",
+      "original_url": "https://www.hani.co.kr/arti/economy/economy_general/1294335.html"
+    },
     {
       "title": "외식물가 상승에 구내식당 운영 단체급식 업계 성장",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNzd0VXdhejJEbzVLVDBlTU9NZG41UFJ3TUl3cGVFNEFEWVBXbGNYZ1RBN2RuOFVWTlBUNzRFY2lfZWs5ZTVHYnBKQU41bWJMaGJGZENRNEpRM1VmVXRqTmxaemhrTFJscGxjLUE1ZFdoNml4U2NfSUZXVnkyeFNYLTZsN3dhMzJxYUVIdy1HMUdxcFdBanc?oc=5",
@@ -29,20 +43,6 @@
       "source": "대한급식신문",
       "published_at": "2026-12-29T23:15:36+00:00",
       "original_url": "https://www.fsnews.co.kr/news/articleView.html?idxno=63058"
-    },
-    {
-      "title": "aT, 내년 외식 트렌드로 슬림 다이닝 발표",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWlZoN0V0LWhhQWpiZHZuNXlFUVV3TjloWjNMWk1xRHNibnlILWw2N2NNbURnYzhsdmRUOXAydkNCLVJxYVpscGh4VlJEcXFwZlBXcnBRbWd2YU5GWURZMmVZLXN2YXQzV1R3SC1sQmFPNXZLWjI5cHlLallQcmhlZTJJZmRUUQ?oc=5",
-      "source": "데일리바이트",
-      "published_at": "2026-12-29T09:39:41+00:00",
-      "original_url": "https://www.mydailybyte.com/littlebit/news/0f9621e0-7716-4398-9d6e-93d2adf7de03"
-    },
-    {
-      "title": "[업계는지금]고물가에도 연말 외식은 뜨겁다…패밀리레스토랑 매출 '껑충'",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15Wi1Pa080RFMwQ2FVR3BMQVZMWXhZNVdUQjl1UkJubkhyM1BTRlZveTJOOUxvTXZPX0NjU0pidGdVNnZ0Z3BxUjM2UnVfaHhjVXhVSlg3R0RkYVdjbXlSd1c3a2RsUQ?oc=5",
-      "source": "푸드투데이",
-      "published_at": "2026-12-29T08:50:14+00:00",
-      "original_url": "https://www.foodtoday.or.kr/news/article.html?no=211025"
     }
   ],
   "history": [
@@ -1170,6 +1170,16 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlZll1RjdOSy1LOTNOcmhYNzNXTmplX1pJcGVQcWZPaGVuZi1aMFA5TEZuNFoycTIxUHl4aEN1bktERjI2YlRHUWp0RFVsdmtNYlV2VVhXNUVuS3Q0TllYY0xDamdXUUUta2c?oc=5",
       "title": "내년 외식시장, 건강·실속 소비 확대",
       "published_at": "2026-12-29T23:15:36+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWNmI0SmgtTDVFMExVZDVLX0RhZjE0aE9kSE00aHZmSTJSWTNvWXIwaG9SZFZFWXdDR1JFVmNrU2t5bUJRandHTE5zWXBGWk5EdGZjVU5jQWJpc2FIN252T1M5Ry1SN0VCU1ROdVNaYk5UWUk?oc=5",
+      "title": "내년 식품·외식 트렌드 고물가에 소량·건강 소비 부상",
+      "published_at": "2026-12-30T07:30:44+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFN2ZTekNSWmd4WlBlTXFCY2RVRGFPREkwWGpfejJub19EM29vQkFhbXN1WDdQaWlJLVVmYlpRRktLTTRFaHEyLXZWYVpsd2ZEMTQzVkpxS2xmYUpZbHpHLXlwSVlwdXJ2UUZ3UkFuU18tZw?oc=5",
+      "title": "11월 생산 반등에도…고금리·고물가로 소비·외식 2개월 연속 뒷걸음",
+      "published_at": "2026-12-30T06:06:00+00:00"
     }
   ],
   "new_articles": 0
