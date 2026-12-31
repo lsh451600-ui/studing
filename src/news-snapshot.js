@@ -1,48 +1,48 @@
 export const snapshot = {
-  "updated_at": "2026-12-30T19:09:15.225533+00:00",
+  "updated_at": "2026-12-31T05:24:29.530904+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
+    {
+      "title": "\"집에서 생선 덜 굽나\"…국산 농수산물 소비, 가공식품·외식으로 이동",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SZ3RpR1RxYkR5cTVZdkJydVh0SEdkZF9uaUhDY3czblFoY3l3cF9KeDJXZ2pzSnQ1dlV3VDBsbTVCLWNFZVp1d1RLeHNYQkg1emJ5YUJTdE9tdG02eXRqMdIBeEFVX3lxTE9RN3VHS3hzY3hpWE9aczBWVVBjd2NpcHN0XzVfeVF1Zng0dG5URDNMZE1BZEVqZXJheS04cU5WMWxMV3VqbGJUZUhOSjVpSG8tbVduWW5FblRudEhTcVhENktSR0l6ZUpHUUxQSWtlTTFjbE40V0Y3RQ?oc=5",
+      "source": "뉴시스",
+      "published_at": "2026-12-31T02:51:50+00:00",
+      "original_url": "https://www.newsis.com/view/NISX20261231_0003930408"
+    },
+    {
+      "title": "고물가에 바뀐 식탁...2027 외식 키워드는 '슬림 다이닝·근본 소비'",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MQ3Iwc21XUnlnRktxZl9TVnFQdUlQMmhOSldtU0hURTJWZ2tJNHMwM1FtUWtyMHZGMXdJQkEtMklnaHJqbm5uZXhuQ3VMU1lqelVsYlFrMGhiazQ5T1VqUg?oc=5",
+      "source": "KBC광주방송",
+      "published_at": "2026-12-31T02:45:02+00:00",
+      "original_url": "https://www.ikbc.co.kr/article/view/kbc202612310036"
+    },
+    {
+      "title": "가공식품·외식 물가 상승세…2027년 원재료비 부담 커진다",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KRmxyTDBqRGJTOXFTSjdsaVRuS2R1OHlsc2phR2JhRjBUVmNjREl6Rnk0VnpNVk5UQWthaS1LMTlXak5zT2pIMjNsU2N1SFNsaTNONXRkRUpDU2c3SEVoQl91RDdaS2s?oc=5",
+      "source": "한국식품의약신문",
+      "published_at": "2026-12-31T02:40:29+00:00",
+      "original_url": "https://www.kfmn.co.kr/news/articleView.html?idxno=45779"
+    },
+    {
+      "title": "고물가에도 외식은 유지…2027년 외식시장, ‘맛·품질’과 단골 확보가 핵심",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2cDlWYnhBcmplUkdtVmVOVGt2N3kyaUVlM3pONEJQUk5kbTI4NnhmQVNDVDV1V2ZaNE1lb3dBNnEzakIyMEIzU0ppaXNmc1lDQmZock00akQteDRISHptODhFcVdKNEZ6TmlyanNn?oc=5",
+      "source": "한국영농신문",
+      "published_at": "2026-12-31T01:35:35+00:00",
+      "original_url": "https://www.youngnong.co.kr/news/articleView.html?idxno=73274"
+    },
+    {
+      "title": "논산시, 논산딸기 외식산업과 잇는다…전국 100여 개 가맹점 소비시장 확대",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HWGtwVS1TeDg0aEpsOG1mcFdqTnItdndNcWE0SXRWNDFBeUJIbldxeVRjZGgtQ25kMkR0TGtudUl1d2NmLUdxOFBaUy1oMWF5MDB3QmdobzJYZXZMTUw0djI3V1RwWm5tSTMtbA?oc=5",
+      "source": "농수축산신문",
+      "published_at": "2026-12-30T09:26:05+00:00",
+      "original_url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334663"
+    },
     {
       "title": "내년 식품·외식 트렌드 고물가에 소량·건강 소비 부상",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWNmI0SmgtTDVFMExVZDVLX0RhZjE0aE9kSE00aHZmSTJSWTNvWXIwaG9SZFZFWXdDR1JFVmNrU2t5bUJRandHTE5zWXBGWk5EdGZjVU5jQWJpc2FIN252T1M5Ry1SN0VCU1ROdVNaYk5UWUk?oc=5",
       "source": "핀포인트뉴스",
       "published_at": "2026-12-30T07:30:44+00:00",
       "original_url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519316"
-    },
-    {
-      "title": "11월 생산 반등에도…고금리·고물가로 소비·외식 2개월 연속 뒷걸음",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFN2ZTekNSWmd4WlBlTXFCY2RVRGFPREkwWGpfejJub19EM29vQkFhbXN1WDdQaWlJLVVmYlpRRktLTTRFaHEyLXZWYVpsd2ZEMTQzVkpxS2xmYUpZbHpHLXlwSVlwdXJ2UUZ3UkFuU18tZw?oc=5",
-      "source": "한겨레",
-      "published_at": "2026-12-30T06:06:00+00:00",
-      "original_url": "https://www.hani.co.kr/arti/economy/economy_general/1294335.html"
-    },
-    {
-      "title": "외식물가 상승에 구내식당 운영 단체급식 업계 성장",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNzd0VXdhejJEbzVLVDBlTU9NZG41UFJ3TUl3cGVFNEFEWVBXbGNYZ1RBN2RuOFVWTlBUNzRFY2lfZWs5ZTVHYnBKQU41bWJMaGJGZENRNEpRM1VmVXRqTmxaemhrTFJscGxjLUE1ZFdoNml4U2NfSUZXVnkyeFNYLTZsN3dhMzJxYUVIdy1HMUdxcFdBanc?oc=5",
-      "source": "데일리바이트",
-      "published_at": "2026-12-30T01:44:26+00:00",
-      "original_url": "https://www.mydailybyte.com/littlebit/news/0dceeb8a-cf0f-4859-b190-e9e03078707b?iscd=051500"
-    },
-    {
-      "title": "2027 외식 트렌드 '슬림 다이닝'…고물가·비만약이 바꾼 식탁",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Ddjh2dzdCTXhGaEkzQm9iR0F3dFE0NzNLZy11dG1TM253SGtqRE1oUThBQTdoaHFLMGdRSFNtSGN2M1FGZkV6NkRFN3ZHdDJzUkRCaFE1MDZtRWt3Mk1rZ2tpZlQxVExMZ2c?oc=5",
-      "source": "SBS 뉴스",
-      "published_at": "2026-12-30T01:20:19+00:00",
-      "original_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915936"
-    },
-    {
-      "title": "회식 줄고 특별한 외식은 늘었다···달라진 연말 소비 풍경",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Bdks1RWJkNVF1akpYRGhYOVBncHhYWk1PSl9ScC1yR0hIa21kMnRnTmVFQWllQ0tscUlBTjJMUHhkY0lSUXNSd01tcU5Ib05rSExRWkZabDl6SDVaZ3F5cXVFS0ZqRXdoZlE?oc=5",
-      "source": "서울파이낸스",
-      "published_at": "2026-12-30T01:01:50+00:00",
-      "original_url": "https://www.seoulfn.com/news/articleView.html?idxno=647219"
-    },
-    {
-      "title": "내년 외식시장, 건강·실속 소비 확대",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlZll1RjdOSy1LOTNOcmhYNzNXTmplX1pJcGVQcWZPaGVuZi1aMFA5TEZuNFoycTIxUHl4aEN1bktERjI2YlRHUWp0RFVsdmtNYlV2VVhXNUVuS3Q0TllYY0xDamdXUUUta2c?oc=5",
-      "source": "대한급식신문",
-      "published_at": "2026-12-29T23:15:36+00:00",
-      "original_url": "https://www.fsnews.co.kr/news/articleView.html?idxno=63058"
     }
   ],
   "history": [
@@ -1180,6 +1180,31 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFN2ZTekNSWmd4WlBlTXFCY2RVRGFPREkwWGpfejJub19EM29vQkFhbXN1WDdQaWlJLVVmYlpRRktLTTRFaHEyLXZWYVpsd2ZEMTQzVkpxS2xmYUpZbHpHLXlwSVlwdXJ2UUZ3UkFuU18tZw?oc=5",
       "title": "11월 생산 반등에도…고금리·고물가로 소비·외식 2개월 연속 뒷걸음",
       "published_at": "2026-12-30T06:06:00+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SZ3RpR1RxYkR5cTVZdkJydVh0SEdkZF9uaUhDY3czblFoY3l3cF9KeDJXZ2pzSnQ1dlV3VDBsbTVCLWNFZVp1d1RLeHNYQkg1emJ5YUJTdE9tdG02eXRqMdIBeEFVX3lxTE9RN3VHS3hzY3hpWE9aczBWVVBjd2NpcHN0XzVfeVF1Zng0dG5URDNMZE1BZEVqZXJheS04cU5WMWxMV3VqbGJUZUhOSjVpSG8tbVduWW5FblRudEhTcVhENktSR0l6ZUpHUUxQSWtlTTFjbE40V0Y3RQ?oc=5",
+      "title": "\"집에서 생선 덜 굽나\"…국산 농수산물 소비, 가공식품·외식으로 이동",
+      "published_at": "2026-12-31T02:51:50+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MQ3Iwc21XUnlnRktxZl9TVnFQdUlQMmhOSldtU0hURTJWZ2tJNHMwM1FtUWtyMHZGMXdJQkEtMklnaHJqbm5uZXhuQ3VMU1lqelVsYlFrMGhiazQ5T1VqUg?oc=5",
+      "title": "고물가에 바뀐 식탁...2027 외식 키워드는 '슬림 다이닝·근본 소비'",
+      "published_at": "2026-12-31T02:45:02+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KRmxyTDBqRGJTOXFTSjdsaVRuS2R1OHlsc2phR2JhRjBUVmNjREl6Rnk0VnpNVk5UQWthaS1LMTlXak5zT2pIMjNsU2N1SFNsaTNONXRkRUpDU2c3SEVoQl91RDdaS2s?oc=5",
+      "title": "가공식품·외식 물가 상승세…2027년 원재료비 부담 커진다",
+      "published_at": "2026-12-31T02:40:29+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2cDlWYnhBcmplUkdtVmVOVGt2N3kyaUVlM3pONEJQUk5kbTI4NnhmQVNDVDV1V2ZaNE1lb3dBNnEzakIyMEIzU0ppaXNmc1lDQmZock00akQteDRISHptODhFcVdKNEZ6TmlyanNn?oc=5",
+      "title": "고물가에도 외식은 유지…2027년 외식시장, ‘맛·품질’과 단골 확보가 핵심",
+      "published_at": "2026-12-31T01:35:35+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HWGtwVS1TeDg0aEpsOG1mcFdqTnItdndNcWE0SXRWNDFBeUJIbldxeVRjZGgtQ25kMkR0TGtudUl1d2NmLUdxOFBaUy1oMWF5MDB3QmdobzJYZXZMTUw0djI3V1RwWm5tSTMtbA?oc=5",
+      "title": "논산시, 논산딸기 외식산업과 잇는다…전국 100여 개 가맹점 소비시장 확대",
+      "published_at": "2026-12-30T09:26:05+00:00"
     }
   ],
   "new_articles": 0
