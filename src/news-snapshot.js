@@ -1,48 +1,48 @@
 export const snapshot = {
-  "updated_at": "2026-12-31T19:36:50.047034+00:00",
+  "updated_at": "2027-01-01T05:46:00.521678+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
+    {
+      "title": "외식물가 고공행진…김밥 가격 상승률 1위·칼국수 1만원 돌파",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOOFBpNllaTEU2SWtoSF9seGdHUmU4THpHRGdXNTI0WllTYUtXSlhQSk5aOXRGYUpEbkFBVVhIN1JMVFd6RmVVclo5bG5GSkp2ejFkMzd6RFdHMDZ3MTZqY0U3Y0pHN2htOTNWM1dHNEhaS2M?oc=5",
+      "source": "핀포인트뉴스",
+      "published_at": "2027-01-01T04:21:11+00:00",
+      "original_url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519852"
+    },
+    {
+      "title": "만 원으론 먹을 게 없다?...무섭게 올라버린 외식물가 [자막뉴스]",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MYVQyaTBCMjFSTnJqTFNQMGE0TWZ4QTB1Mi1NRG9JTjBCS3ZsOXNDS3BlRGRaVFdiOGhZVWh3N2JUaHBmcnhjUnFzU3ZOZEVqSkYtTF9qUDZpWXNNTnc?oc=5",
+      "source": "YTN",
+      "published_at": "2027-01-01T04:20:00+00:00",
+      "original_url": "https://www.ytn.co.kr/_ln/0134_202701011320335497"
+    },
+    {
+      "title": "치솟는 외식물가…서울서 1만원 이하 메뉴 3개로 줄어",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jWjloajlHZlp4dnJ6WkpjSTB0OGZqcU94VzNaaFQ1Q3YwQ0pCYVgzRGtJTjFlUjA1SE9NVnJvOG5NcUJHR1hjTS1JaTg1ek1mWDFWRkduX3QxM3hoMWV1RlJJY2w?oc=5",
+      "source": "서울경제TV",
+      "published_at": "2027-01-01T01:41:22+00:00",
+      "original_url": "https://www.sentv.co.kr/article/view/sentv202701010015"
+    },
+    {
+      "title": "지난해 외식물가 상승률 1위는 '김밥'…서울 4천원 돌파 '눈앞'",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JRDdvNTBfdnVrMzdxQnZhX0xrX0E2Znd1QVA5dW1lVENXREVYbzZFVDFmdTRzd29NT1RISW16UmJCN1V0QWt4cktSSk1weWdYY1VwR2x3WlctS0VwUy1WZk5EcGVLNG8?oc=5",
+      "source": "청년일보",
+      "published_at": "2027-01-01T00:58:22+00:00",
+      "original_url": "https://www.youthdaily.co.kr/news/article.html?no=231897"
+    },
+    {
+      "title": "칼국수마저 1만원 돌파…외식물가 상승에 ‘만원 한 끼’ 옛말",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oTmFOaEgxTG1fZk1iTDlGOHpqaEdGd1BaV0EtckVIOXZHaVNZb29WRUp1VWw3QkxOekpRekxTY3dXS0lCOGYtNVNEQkp2bWY5Sm9oWGpTUzA3WW1kdjYwaTBTVE4?oc=5",
+      "source": "매일일보",
+      "published_at": "2027-01-01T00:45:59+00:00",
+      "original_url": "https://www.m-i.kr/news/articleView.html?idxno=2037485"
+    },
     {
       "title": "외식은 그대로, 주문은 가볍게…2027 외식 트렌드",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tWUQyWk9rUWlFbGtrRUFmTUJscHNHTFFlR2hrMjRTNlh5VFkybXVRQzJNWWZvZmFiVTdWR2MxNVBERjVGaDF6TFN3aEdhNXpmZEtGT0xQd1ViUTVDb0JSQXBHZTJWM01lY1FNYXZ30gFwQVVfeXFMTXdFdFFIZnpka2RtT2YxRU85am1GQ1haWWNzd3Iwb1JiVDFOTHcyNUdZaWpueDZlYmJXOVlPdlZ3SXBxN01uOUhkNkpnVC0xRGxaS1c5SjhrYVA0ZS1ZUkZ1S2R3UDhEVFFBek5sZzU3Rg?oc=5",
       "source": "한국농업신문",
       "published_at": "2026-12-31T09:32:44+00:00",
       "original_url": "https://www.newsfarm.co.kr/news/articleView.html?idxno=103448"
-    },
-    {
-      "title": "프랜차이즈M&A거래소, 2026년 외식 M&A 시장 결산…신규 매물 6곳 공개",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45RU0weHNGNzN3NlV0aHNleEpjbUhsLXJZX3RnREpyN2FOLVJvaVluSmlubmJOanJZeXo1ZGNmeEV6NXA5X296MUlRRVYwMXEtSUczZXhETDFJclhXdFFSZzRYZFBERDFvN0pZcdIBckFVX3lxTE1pa29wcWQxdEJwZFA5b0FuLVQ3MThSNnBkNUtFNXdXR0luV0Jvdm43dUNkMEFBaElTb0l1c3M0MVFLUVpkVEE3S1NMbHptWFd4YmFVMmc3b0xIT0Q2NER5d0hDM1gtQURVNVUyZG9abkR4QQ?oc=5",
-      "source": "머니투데이",
-      "published_at": "2026-12-31T09:09:46+00:00",
-      "original_url": "https://www.mt.co.kr/industry/2026/12/31/2026123114022927276"
-    },
-    {
-      "title": "외식 소비 한파 속 스테이크·치즈 플래터 인기…유통가, 연말 홈파티 특수",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53SmhqZkNlbVcwYjF2TTNkbHZHVXJXNlVhRXdpMHNBeXRIZmRNb01oY3JFVmFEZDk1SHVocEh6MHRuZ2liWm91QTJpeDVBMDJzbC1SR0hYc3JjRmRxcmZnU3REU2lyc3JUSVFGb0NZSFXSAXRBVV95cUxPSER0WjEwYm50Z3JDLWFoZzhpTTF0dFVhQkNSQVhvWVkxcWJFY3QwZFl0V21wUGU3QmZEbTg2Wl95U2hURG50LUotMzBISWlJYzRDbUFLVTM4RmxMcmZSRi1QazZCMmttNXdhZ1QyUDlNZmJ4eg?oc=5",
-      "source": "IT조선",
-      "published_at": "2026-12-31T07:16:27+00:00",
-      "original_url": "https://it.chosun.com/news/articleView.html?idxno=3000000004615"
-    },
-    {
-      "title": "오픈런과 폐업 사이, 생존을 위한 2027 외식 트렌드",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE93NTBrRzduLTVkcnlfWS1rWlljU2JOWUJkMUk3aGJnRV82R0dBSTZjVWpldldKMk1IelFNWmxMT3Bua0pUeERxREV2SzZHUVhlbHNFcFF3bDdvZ0dhUEJadjZ30gFaQVVfeXFMTWljbjdxdVZQTFMzcERhbWozVHA0d2tNcGI4STNzUWJ1TE43eFIwOVB6X1c3b1dzTDdSNUI5Q0oyQ0t5dlFyWDZEUVRLbklfR0VubTNLeEJ4cHBn?oc=5",
-      "source": "쿡앤셰프",
-      "published_at": "2026-12-31T06:02:13+00:00",
-      "original_url": "https://cooknchefnews.com/news/view/1065565508779093"
-    },
-    {
-      "title": "2027년 외식 키워드 ‘슬림 다이닝·멀티 텍스쳐’…‘가성비·취향’ 중요",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92RHpiSGUzSDQ3RHluNHFhSk43Y3hWbk0xNFhSb2s2dUsxYWNCYWZlcktBLXVPb296eHludS1ZQlhZdW85MHJiTV9iWGRUSDVPWExBaXVQMnRIVXhhbXNKbzBENHlGZnVuZk1vQg?oc=5",
-      "source": "식품외식경제",
-      "published_at": "2026-12-31T05:30:00+00:00",
-      "original_url": "https://www.foodbank.co.kr/news/articleView.html?idxno=69013"
-    },
-    {
-      "title": "\"집에서 생선 덜 굽나\"…국산 농수산물 소비, 가공식품·외식으로 이동",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SZ3RpR1RxYkR5cTVZdkJydVh0SEdkZF9uaUhDY3czblFoY3l3cF9KeDJXZ2pzSnQ1dlV3VDBsbTVCLWNFZVp1d1RLeHNYQkg1emJ5YUJTdE9tdG02eXRqMdIBeEFVX3lxTE9RN3VHS3hzY3hpWE9aczBWVVBjd2NpcHN0XzVfeVF1Zng0dG5URDNMZE1BZEVqZXJheS04cU5WMWxMV3VqbGJUZUhOSjVpSG8tbVduWW5FblRudEhTcVhENktSR0l6ZUpHUUxQSWtlTTFjbE40V0Y3RQ?oc=5",
-      "source": "뉴시스",
-      "published_at": "2026-12-31T02:51:50+00:00",
-      "original_url": "https://www.newsis.com/view/NISX20261231_0003930408"
     }
   ],
   "history": [
@@ -1230,7 +1230,32 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92RHpiSGUzSDQ3RHluNHFhSk43Y3hWbk0xNFhSb2s2dUsxYWNCYWZlcktBLXVPb296eHludS1ZQlhZdW85MHJiTV9iWGRUSDVPWExBaXVQMnRIVXhhbXNKbzBENHlGZnVuZk1vQg?oc=5",
       "title": "2027년 외식 키워드 ‘슬림 다이닝·멀티 텍스쳐’…‘가성비·취향’ 중요",
       "published_at": "2026-12-31T05:30:00+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOOFBpNllaTEU2SWtoSF9seGdHUmU4THpHRGdXNTI0WllTYUtXSlhQSk5aOXRGYUpEbkFBVVhIN1JMVFd6RmVVclo5bG5GSkp2ejFkMzd6RFdHMDZ3MTZqY0U3Y0pHN2htOTNWM1dHNEhaS2M?oc=5",
+      "title": "외식물가 고공행진…김밥 가격 상승률 1위·칼국수 1만원 돌파",
+      "published_at": "2027-01-01T04:21:11+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jWjloajlHZlp4dnJ6WkpjSTB0OGZqcU94VzNaaFQ1Q3YwQ0pCYVgzRGtJTjFlUjA1SE9NVnJvOG5NcUJHR1hjTS1JaTg1ek1mWDFWRkduX3QxM3hoMWV1RlJJY2w?oc=5",
+      "title": "치솟는 외식물가…서울서 1만원 이하 메뉴 3개로 줄어",
+      "published_at": "2027-01-01T01:41:22+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JRDdvNTBfdnVrMzdxQnZhX0xrX0E2Znd1QVA5dW1lVENXREVYbzZFVDFmdTRzd29NT1RISW16UmJCN1V0QWt4cktSSk1weWdYY1VwR2x3WlctS0VwUy1WZk5EcGVLNG8?oc=5",
+      "title": "지난해 외식물가 상승률 1위는 '김밥'…서울 4천원 돌파 '눈앞'",
+      "published_at": "2027-01-01T00:58:22+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oTmFOaEgxTG1fZk1iTDlGOHpqaEdGd1BaV0EtckVIOXZHaVNZb29WRUp1VWw3QkxOekpRekxTY3dXS0lCOGYtNVNEQkp2bWY5Sm9oWGpTUzA3WW1kdjYwaTBTVE4?oc=5",
+      "title": "칼국수마저 1만원 돌파…외식물가 상승에 ‘만원 한 끼’ 옛말",
+      "published_at": "2027-01-01T00:45:59+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MYVQyaTBCMjFSTnJqTFNQMGE0TWZ4QTB1Mi1NRG9JTjBCS3ZsOXNDS3BlRGRaVFdiOGhZVWh3N2JUaHBmcnhjUnFzU3ZOZEVqSkYtTF9qUDZpWXNNTnc?oc=5",
+      "title": "만 원으론 먹을 게 없다?...무섭게 올라버린 외식물가 [자막뉴스]",
+      "published_at": "2027-01-01T04:20:00+00:00"
     }
   ],
-  "new_articles": 0
+  "new_articles": 1
 };
