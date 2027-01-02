@@ -1,13 +1,27 @@
 export const snapshot = {
-  "updated_at": "2027-01-01T19:32:42.896353+00:00",
+  "updated_at": "2027-01-02T05:11:49.230134+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
+    {
+      "title": "외식 물가 상승률 1위 김밥",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PaUZwX2dtZUIzV2ZSRzNlbmF3WlB1RklQVFFoN1VMemcyUlRIVy10eVVhMHNMaUdEcVBialdzNlQ0aU44LWNsbWZ2eHMzSW5qZkhZSnYyOUdFYTEt?oc=5",
+      "source": "뉴스핌",
+      "published_at": "2027-01-02T04:37:00+00:00",
+      "original_url": "https://www.newspim.com/news/view/20270102000086"
+    },
     {
       "title": "김밥 한 줄 4000원 육박, 칼국수도 1만원 돌파…외식 물가 '비상'",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhMEFUbVVMZm9uUFBoS01KMHp5NFp6Z2xBTGNXUTFobkFGMjAxdHpaSHo4a1hDZkw3Y2toRjBmTms1c21UbmRrWUwzRC1HeGp0UVZHaXdhMmVfZzZKaHltbDZkdHMtaXJqYWJR?oc=5",
       "source": "머니투데이",
       "published_at": "2027-01-01T12:52:19+00:00",
       "original_url": "https://www.mt.co.kr/society/2027/01/01/2027010121020992189"
+    },
+    {
+      "title": "안 오르는 게 없다… 외식 물가 김밥 5.4%·국민연금 10% 인상",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45dVdkQ2NkWkQ0OEVRUzM1T2czRWNuWVlSSTlwMFFYX3hXQmYwZWduVzE5UXZLUlBQY2Q2aTBMU3ktRVJPaFAtUktQMjY5WmdDVDBQU0hiZ1JYUDY0N1ZybXJDbUNFT004LV9STklpUmPSAXRBVV95cUxOd1BfcjRKZzVDV083b3FWMnZ1U004aDVMbFY5UUZ1T1dUWTl4VTZRZUlFQ1FrLXpyWFZVR1BTemZIYzQ5di1QVWtfNzJwYV9oRkl6UTJmSFJoZUI1V2JlaTVBeE1SalViaDRxQ1VCazRMRm9ESg?oc=5",
+      "source": "뉴스클레임",
+      "published_at": "2027-01-01T09:39:33+00:00",
+      "original_url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089642"
     },
     {
       "title": "서울 김밥 가격 5.4% 급등…외식 물가 상승률 1위 기록",
@@ -29,58 +43,9 @@ export const snapshot = {
       "source": "YTN",
       "published_at": "2027-01-01T04:20:00+00:00",
       "original_url": "https://www.ytn.co.kr/_ln/0134_202701011320335497"
-    },
-    {
-      "title": "\"이러다 김밥도 만원 받겠네\"…무섭게 오른 외식 물가, 가장 많이 뛴 건",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWFNIRkJsWFc3OE14QUp6TlZYUm5NcXd1Vzk4VWhJN0lNUzFldTh0MVBiOWtGd2dQelA3MGdpSmRVanRMZGZSbTJOOUpTX0JobnRSaUpndFFmdlF3U0R3OUV0eG5JSFc5Tl9MYmF6aXdlTXBGX2wyZHA1d0toaHdGWEln?oc=5",
-      "source": "아시아경제",
-      "published_at": "2027-01-01T02:29:00+00:00",
-      "original_url": "https://www.asiae.co.kr/realtime/sokbo_viewNew.htm?idxno=2027010111555371035"
-    },
-    {
-      "title": "치솟는 외식물가…서울서 1만원 이하 메뉴 3개로 줄어",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jWjloajlHZlp4dnJ6WkpjSTB0OGZqcU94VzNaaFQ1Q3YwQ0pCYVgzRGtJTjFlUjA1SE9NVnJvOG5NcUJHR1hjTS1JaTg1ek1mWDFWRkduX3QxM3hoMWV1RlJJY2w?oc=5",
-      "source": "서울경제TV",
-      "published_at": "2027-01-01T01:41:22+00:00",
-      "original_url": "https://www.sentv.co.kr/article/view/sentv202701010015"
     }
   ],
   "history": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQnZ1bWRBM3Juejh4Rlg0MGx6YTZpNENQaXk5YXo3ZFJ2TnJlakJMdlZBWjRrY0lQS2J5ZnpXSGZsOS1ta1hCNC1RT0lBcXlKV3J6UkY4cWlEN1B5a2lvSUlpQkxQaWJpOHJydTcwNkp6LUtMbDZzU2NUakVGSnlLdmVsYmFGYXZVZm1lM1FiMNIBZkFVX3lxTE43amhsR2hYVmJKcDF1N3RZNk9FSmg5U1JVZ3ZDX3BjOVh6cEhqTVUyN2dpTGtyNzBnMHd5Qk5kNFRrM1UtaEEybEpXWW5WZVVfdTh3dTluWXhZM19YQTFwVTBmamtPZw?oc=5",
-      "title": "가공식품·외식 오름폭 커져…10월 소비자물가 2.8%↑",
-      "published_at": "2026-11-03T03:11:05+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nZ0JXa0J3V3h0UVdyM3lVcHpwUi12NldvWnM2QWRhVmZnSjFPY3Uwc21YOFBaVkNPbDU4ZldPMFZqc0NGWHNhS1NXV3RudDhzM3E1Zk95U1k?oc=5",
-      "title": "10월 소비자물가 2.8%로 둔화…가공식품·외식 물가는 오름폭 확대",
-      "published_at": "2026-11-03T03:10:37+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zMnRublcxeElKcnlPZkxoaWJXV3BWcmg1RURhU0VfWGtWWThJaGxUcHJhcC1IQzdNSGs0WkJ1VmhFUmF5U1dDX3U0bmt3NFFkOU9HbEpQcWMxUURJM3BuVDVmYUdaS2hMMlZxc0JsSDY?oc=5",
-      "title": "10월 물가 2.8% 상승…가공식품·외식 오름폭 확대",
-      "published_at": "2026-11-03T03:09:05+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MWHZMUjNOc21jYVJIdEdFUlRyOUpBOUJmazZwTFVJcEhXUGtJeXZ6eW9WM1dvRDBySUZiMm80M3kwTGp3ellSOGtVTVVoc0dxdUdYS0QtUFNHQnpWWDVkSUljZk5Yc3dlWFlBNg?oc=5",
-      "title": "채소값 내렸지만 기름값·외식비 올랐다…10월 소비자물가 2.8%↑",
-      "published_at": "2026-11-03T02:57:30+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ISEM5ekwwb1RWblkxU25hd1pnSGJ4d1JjaDQ0aEx0TFR5VTdyNnhYTVRnQlFNOVFOLUVsbEFLYkNQM2NaY1BTMHdlUFp3aDFYVi1nZV9uSGZBZElGaGkzY1M2Uk9tX1ZBd1ZkdmY4VlQ1ME0?oc=5",
-      "title": "10월 소비자물가 2.8% 상승, 농산물 떨어져도 석유류·가공식품·외식 올랐다",
-      "published_at": "2026-11-03T02:10:29+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85eUdGbkI2N3R2cmx5U3pEbFhSR2xIMUlnblpmd3Rmd3hoWTkwa0Q3aFBhMVNwMXdjZnIxR2NZLUl2NEx1LU5NaGhhUm1BMFhkZTdsZkFMUnlSTXZyaFpYVlZRRGZVM0Jv?oc=5",
-      "title": "채소값 내렸지만 기름·외식 치솟아…물가 2.8%의 씁쓸한 착시",
-      "published_at": "2026-11-03T01:58:45+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBuTGVSbHRUWU1GaElKYU5BUWFsMG40aFM3YVVmS1F1VHBuZDYyMVpXNTlxSERVWW1lSHJUTVZ5Q3owaUZhdnFEZGtEdTZCMlJfQ294TlBfQ2pmak1jM3hXbkhCS0I3Z1daM1dseGRzdlA4VjV10gF0QVVfeXFMUG5MZVJsdFRZTUZoSUphTkFRYWwwbjRoUzdhVWZLUXVUcG5kNjIxWlc1OXFIRFVZbWVIclRNVnlDejBpRmF2cURka0R1NkIyUl9Db3hOUF9DamZqTWMzeFduSEJLQjdnV1ozV2x4ZHN2UDhWNXU?oc=5",
-      "title": "채솟값 내려도 외식·가공식품 ‘껑충’···10월 물가 2.8% 상승",
-      "published_at": "2026-11-03T03:07:50+00:00"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42YzR3WEhjQkhJWWJ5ak9icVJ5RzM0TzlZZkRuMXhTSDhuXzBGckVKdG5iTkpaWWk4SHN0QXQ0WkJVUnlwTkJqMXhEWFNwVzJ5NDF5YWJGTXg1WG5hcFFLeHFYd0h0UmRCVUZyQ082a9IBc0FVX3lxTE5hR2RwYkFYRV9PUWdjU3p6M0x0QlZvb0VBSkQ3TWNfeHVhSXVCWVVOXzhOdi1fWjF0MzRWeHgyejVXMjJMQUgzZUg4MUtSc2tkdFBjWGNIeDE0OHMyazhqQnhNRGt0c3pwMXo2UlV2QTd2d1U?oc=5",
       "title": "가공식품·외식비 상승에 10월 물가 2.8%↑",
@@ -100,11 +65,6 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5taHpFVEloSmJvLWRXdzZJUkZJa21yRGFLclc3X29QM2h0R2w0V2xBNkNVQWRpTnRMcEVXQXdrcGdXUDJpNEF3SUZvSmtvSjVmb1l2YzNHR3NSc3dXcWVtWQ?oc=5",
       "title": "10월 물가 3% 밑돌았으나 석유·가공식품·외식 뜀박질",
       "published_at": "2026-11-03T06:32:14+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ocVBLcmZaLS1pUmIzUnNWSDBKcUYyVmFkOGljVk9wQWFuQTZSMTFoWC01ajZ0Znk5M1hreXhfMTFwbXFEaU16UjlNSV9NcTNld09lMXJxSmlyMmFxLWo0cFF6d1EybVRWNklr0gFrQVVfeXFMTWhxUEtyZlotLWlSYjNSc1ZIMEpxRjJWYWQ4aWNWT3BBYW5BNlIxMWhYLTVqNnRmeTkzWGt5eF8xMXBtcURpTXpSOU1JX01xM2V3T2UxcnFKaXIyYXEtajRwUXp3UTJtVFY2SWs?oc=5",
-      "title": "10월, 소비자물가지수 2.8% ‘껑충’…가공식품 11개월·외식 8개월 만에 ‘최고치’",
-      "published_at": "2026-11-03T03:21:48+00:00"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RR0x6OVdPa3lXbDhpMGdwWXJua1U0d0Z4OF9wd1dzZ1NjU0VuMFo3U1lnZElZRWloejNVZkhzdjNJeVBnNV9UUzA2VUZVcjAxUUtSa1F6OXBPTHdCN3ctMDhtUm1aMDRsWkNRdg?oc=5",
@@ -1265,7 +1225,17 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWFNIRkJsWFc3OE14QUp6TlZYUm5NcXd1Vzk4VWhJN0lNUzFldTh0MVBiOWtGd2dQelA3MGdpSmRVanRMZGZSbTJOOUpTX0JobnRSaUpndFFmdlF3U0R3OUV0eG5JSFc5Tl9MYmF6aXdlTXBGX2wyZHA1d0toaHdGWEln?oc=5",
       "title": "\"이러다 김밥도 만원 받겠네\"…무섭게 오른 외식 물가, 가장 많이 뛴 건",
       "published_at": "2027-01-01T02:29:00+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45dVdkQ2NkWkQ0OEVRUzM1T2czRWNuWVlSSTlwMFFYX3hXQmYwZWduVzE5UXZLUlBQY2Q2aTBMU3ktRVJPaFAtUktQMjY5WmdDVDBQU0hiZ1JYUDY0N1ZybXJDbUNFT004LV9STklpUmPSAXRBVV95cUxOd1BfcjRKZzVDV083b3FWMnZ1U004aDVMbFY5UUZ1T1dUWTl4VTZRZUlFQ1FrLXpyWFZVR1BTemZIYzQ5di1QVWtfNzJwYV9oRkl6UTJmSFJoZUI1V2JlaTVBeE1SalViaDRxQ1VCazRMRm9ESg?oc=5",
+      "title": "안 오르는 게 없다… 외식 물가 김밥 5.4%·국민연금 10% 인상",
+      "published_at": "2027-01-01T09:39:33+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PaUZwX2dtZUIzV2ZSRzNlbmF3WlB1RklQVFFoN1VMemcyUlRIVy10eVVhMHNMaUdEcVBialdzNlQ0aU44LWNsbWZ2eHMzSW5qZkhZSnYyOUdFYTEt?oc=5",
+      "title": "외식 물가 상승률 1위 김밥",
+      "published_at": "2027-01-02T04:37:00+00:00"
     }
   ],
-  "new_articles": 0
+  "new_articles": 1
 };
