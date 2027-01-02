@@ -1,5 +1,5 @@
 export const snapshot = {
-  "updated_at": "2027-01-02T05:11:49.230134+00:00",
+  "updated_at": "2027-01-02T17:57:37.087659+00:00",
   "source": "https://news.google.com/rss/search?q=%EC%99%B8%EC%8B%9D+%28%ED%8A%B8%EB%A0%8C%EB%93%9C+OR+%EC%86%8C%EB%B9%84+OR+%EA%B0%80%EC%84%B1%EB%B9%84+OR+%ED%98%BC%EB%B0%A5+OR+%EB%AC%BC%EA%B0%80+OR+%EC%8B%9C%EC%9E%A5%29+-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8+-%EA%B5%90%EC%9C%A1+-%EB%AA%A8%EC%A7%91+when%3A7d&hl=ko&gl=KR&ceid=KR%3Ako",
   "articles": [
     {
@@ -10,11 +10,25 @@ export const snapshot = {
       "original_url": "https://www.newspim.com/news/view/20270102000086"
     },
     {
+      "title": "[산업풍향계] 덜 먹고 더 따진다…고물가·비만약에 외식업계 생존 공식 바뀐다",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uYXpCRjlsczVSM20xTGM2cWRLbm9UZ1RmTURTalcySEJvTktrelVFWGN4VlVQcHpIcWZRWC1yRWRXSUFSMXJlTTlGM2RxT0RMQVEyY1Vtcnk2UWVaWnlrYlc0Z09zT0lnMVBMQdIBcEFVX3lxTE1rV1ljUG8yWjM5Y0dBSW8xQ1BMeXd5aWtscDlZTG8tcmhMS1VuX09nbHB2SzRNdGNnU3lsN3dNNFlPWnJobXFkeTgxcWdGSi13ZWNyVmZ0dFVZZ0FMZUVNN3BGblZZblhqbnF6cUJEVWE?oc=5",
+      "source": "우리뉴스(민영뉴스통신사)",
+      "published_at": "2027-01-02T01:00:00+00:00",
+      "original_url": "https://www.woorinews.co.kr/news/articleView.html?idxno=77710"
+    },
+    {
       "title": "김밥 한 줄 4000원 육박, 칼국수도 1만원 돌파…외식 물가 '비상'",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhMEFUbVVMZm9uUFBoS01KMHp5NFp6Z2xBTGNXUTFobkFGMjAxdHpaSHo4a1hDZkw3Y2toRjBmTms1c21UbmRrWUwzRC1HeGp0UVZHaXdhMmVfZzZKaHltbDZkdHMtaXJqYWJR?oc=5",
       "source": "머니투데이",
       "published_at": "2027-01-01T12:52:19+00:00",
       "original_url": "https://www.mt.co.kr/society/2027/01/01/2027010121020992189"
+    },
+    {
+      "title": "서울 외식 물가 상승에 1만원 이하 대표 메뉴 3개로 줄어",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRkFPNzEtWTQxMTMwamdtMWgyMVpWZ2QybUk2QkdBWDhGSWcybE9tTURCRU9sUnJVM19jb083bVNOZlJZT1BBcHpaX21Yemw4ZzZuNG1xMDZBLW5QMGhEUUlFOFI3a2kxbEE4b1AwQWZ1SjZleWxZQ3ZUaDZPSGRFdlo4cmdEWXhoYkh3SzB6dmt6dl90UUZrcHBKOUs?oc=5",
+      "source": "Traders Union",
+      "published_at": "2027-01-01T10:21:36+00:00",
+      "original_url": "https://tradersunion.com/ko/news/economic-data/show/4932182-seoul-dining-prices-under-10000-won/"
     },
     {
       "title": "안 오르는 게 없다… 외식 물가 김밥 5.4%·국민연금 10% 인상",
@@ -29,43 +43,9 @@ export const snapshot = {
       "source": "Dosya Haber",
       "published_at": "2027-01-01T09:00:00+00:00",
       "original_url": "https://dosyahaber.com/post/5-4-1-340420bd-17537384634680"
-    },
-    {
-      "title": "외식물가 고공행진…김밥 가격 상승률 1위·칼국수 1만원 돌파",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOOFBpNllaTEU2SWtoSF9seGdHUmU4THpHRGdXNTI0WllTYUtXSlhQSk5aOXRGYUpEbkFBVVhIN1JMVFd6RmVVclo5bG5GSkp2ejFkMzd6RFdHMDZ3MTZqY0U3Y0pHN2htOTNWM1dHNEhaS2M?oc=5",
-      "source": "핀포인트뉴스",
-      "published_at": "2027-01-01T04:21:11+00:00",
-      "original_url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519852"
-    },
-    {
-      "title": "만 원으론 먹을 게 없다?...무섭게 올라버린 외식물가 [자막뉴스]",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MYVQyaTBCMjFSTnJqTFNQMGE0TWZ4QTB1Mi1NRG9JTjBCS3ZsOXNDS3BlRGRaVFdiOGhZVWh3N2JUaHBmcnhjUnFzU3ZOZEVqSkYtTF9qUDZpWXNNTnc?oc=5",
-      "source": "YTN",
-      "published_at": "2027-01-01T04:20:00+00:00",
-      "original_url": "https://www.ytn.co.kr/_ln/0134_202701011320335497"
     }
   ],
   "history": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42YzR3WEhjQkhJWWJ5ak9icVJ5RzM0TzlZZkRuMXhTSDhuXzBGckVKdG5iTkpaWWk4SHN0QXQ0WkJVUnlwTkJqMXhEWFNwVzJ5NDF5YWJGTXg1WG5hcFFLeHFYd0h0UmRCVUZyQ082a9IBc0FVX3lxTE5hR2RwYkFYRV9PUWdjU3p6M0x0QlZvb0VBSkQ3TWNfeHVhSXVCWVVOXzhOdi1fWjF0MzRWeHgyejVXMjJMQUgzZUg4MUtSc2tkdFBjWGNIeDE0OHMyazhqQnhNRGt0c3pwMXo2UlV2QTd2d1U?oc=5",
-      "title": "가공식품·외식비 상승에 10월 물가 2.8%↑",
-      "published_at": "2026-11-03T08:43:49+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwbC1JQmh0Z1F4bXNfdHVpajBTbzhBTDJPM240UEtjNE1CcTNvZlFQb0JNMHFIZHhtUklPdFpjTzRmMWg1dXNRUzBtMl9zT3g5ZGRVZGtxWDB2RXRzQW1ON0cyNUp1UFhaTFE?oc=5",
-      "title": "가공식품·외식 비용 올랐다…경남 소비자물가 3.2% 상승",
-      "published_at": "2026-11-03T08:25:00+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBINjNZZ1JTWTFvalNoYkpHV29DRUJKZFBoczFOTzU4TWE2Y2xvbVVvc0RGOUROWUhZRlF6czZScXlHeUFTVElDS0lMX3Fhb2VKQUgxdA?oc=5",
-      "title": "가공식품 11개월, 외식 물가 9개월만 최고…10월 물가 2.8%↑",
-      "published_at": "2026-11-03T07:14:00+00:00"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5taHpFVEloSmJvLWRXdzZJUkZJa21yRGFLclc3X29QM2h0R2w0V2xBNkNVQWRpTnRMcEVXQXdrcGdXUDJpNEF3SUZvSmtvSjVmb1l2YzNHR3NSc3dXcWVtWQ?oc=5",
-      "title": "10월 물가 3% 밑돌았으나 석유·가공식품·외식 뜀박질",
-      "published_at": "2026-11-03T06:32:14+00:00"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RR0x6OVdPa3lXbDhpMGdwWXJua1U0d0Z4OF9wd1dzZ1NjU0VuMFo3U1lnZElZRWloejNVZkhzdjNJeVBnNV9UUzA2VUZVcjAxUUtSa1F6OXBPTHdCN3ctMDhtUm1aMDRsWkNRdg?oc=5",
       "title": "가공식품·외식비 상승에 10월 물가 2.8%↑…반년째 3% 안팎",
@@ -1235,6 +1215,16 @@ export const snapshot = {
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PaUZwX2dtZUIzV2ZSRzNlbmF3WlB1RklQVFFoN1VMemcyUlRIVy10eVVhMHNMaUdEcVBialdzNlQ0aU44LWNsbWZ2eHMzSW5qZkhZSnYyOUdFYTEt?oc=5",
       "title": "외식 물가 상승률 1위 김밥",
       "published_at": "2027-01-02T04:37:00+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRkFPNzEtWTQxMTMwamdtMWgyMVpWZ2QybUk2QkdBWDhGSWcybE9tTURCRU9sUnJVM19jb083bVNOZlJZT1BBcHpaX21Yemw4ZzZuNG1xMDZBLW5QMGhEUUlFOFI3a2kxbEE4b1AwQWZ1SjZleWxZQ3ZUaDZPSGRFdlo4cmdEWXhoYkh3SzB6dmt6dl90UUZrcHBKOUs?oc=5",
+      "title": "서울 외식 물가 상승에 1만원 이하 대표 메뉴 3개로 줄어",
+      "published_at": "2027-01-01T10:21:36+00:00"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uYXpCRjlsczVSM20xTGM2cWRLbm9UZ1RmTURTalcySEJvTktrelVFWGN4VlVQcHpIcWZRWC1yRWRXSUFSMXJlTTlGM2RxT0RMQVEyY1Vtcnk2UWVaWnlrYlc0Z09zT0lnMVBMQdIBcEFVX3lxTE1rV1ljUG8yWjM5Y0dBSW8xQ1BMeXd5aWtscDlZTG8tcmhMS1VuX09nbHB2SzRNdGNnU3lsN3dNNFlPWnJobXFkeTgxcWdGSi13ZWNyVmZ0dFVZZ0FMZUVNN3BGblZZblhqbnF6cUJEVWE?oc=5",
+      "title": "[산업풍향계] 덜 먹고 더 따진다…고물가·비만약에 외식업계 생존 공식 바뀐다",
+      "published_at": "2027-01-02T01:00:00+00:00"
     }
   ],
   "new_articles": 1
